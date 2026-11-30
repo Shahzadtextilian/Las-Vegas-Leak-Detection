@@ -161,7 +161,7 @@ export default function App({ initialSlug }: AppProps) {
     }
     const fullCanonicalUrl = currentBlogPost
       ? `${DOMAIN_URL}${getBlogPostUrlPath(currentBlogPost)}`
-      : `${DOMAIN_URL}${currentPage.urlPath === '/' ? '' : currentPage.urlPath}`;
+      : `${DOMAIN_URL}${currentPage.urlPath === '/' ? '/' : (currentPage.urlPath.endsWith('/') ? currentPage.urlPath : `${currentPage.urlPath}/`)}`;
     canonical.setAttribute('href', fullCanonicalUrl);
 
     let ogUrl = document.querySelector('meta[property="og:url"]');

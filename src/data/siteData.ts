@@ -66,7 +66,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "home",
     name: "Las Vegas Leak Detection Services — Water, Gas, Slab & Pool Specialists",
     navTitle: "Home",
-    metaTitle: "Las Vegas Leak Detection Services | Water, Slab & Gas (725) 313-0108",
+    metaTitle: "Las Vegas Leak Detection | Water, Slab & Gas (725) 313-0108",
     metaDescription: "Hidden water, slab, pool or gas leak in Las Vegas, NV? Connect 24/7 with NSCB-licensed specialists serving 89129 & metro Las Vegas. Call (725) 313-0108.",
     primaryKeyword: "leak detection Las Vegas NV",
     secondaryKeywords: [
@@ -229,7 +229,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "service",
     name: "Water Leak Detection & Repair",
     navTitle: "Water Leaks",
-    metaTitle: "Water Leak Detection Las Vegas, NV | No Digging (725) 313-0108",
+    metaTitle: "Water Leak Detection Las Vegas, NV | No-Dig (725) 313-0108",
     metaDescription: "High LVVWD bill or wet spots in Las Vegas, NV? Acoustic & thermal imaging pinpoints wall, yard & slab leaks without tearing up floors. Call (725) 313-0108.",
     primaryKeyword: "water leak detection Las Vegas NV",
     secondaryKeywords: [
@@ -335,7 +335,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "service",
     name: "Gas Leak Detection & Emergency Repair",
     navTitle: "Gas Leaks",
-    metaTitle: "Gas Leak Detection Las Vegas, NV | 24/7 Emergency (725) 313-0108",
+    metaTitle: "Gas Leak Detection Las Vegas, NV | 24/7 (725) 313-0108",
     metaDescription: "Smell gas in Las Vegas, NV? Leave home and call 911 or Southwest Gas first. Call (725) 313-0108 for licensed gas leak testing in 89129 & Las Vegas.",
     primaryKeyword: "gas leak detection Las Vegas NV",
     secondaryKeywords: [
@@ -440,7 +440,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "service",
     name: "Precision Slab Leak Detection & Repair",
     navTitle: "Slab Leaks",
-    metaTitle: "Slab Leak Detection Las Vegas, NV | No Digging (725) 313-0108",
+    metaTitle: "Slab Leak Detection Las Vegas, NV | No-Dig (725) 313-0108",
     metaDescription: "Warm floor spot or high LVVWD bill in Las Vegas, NV? Non-invasive acoustic & thermal slab leak detection in 89129 & metro Las Vegas. Call (725) 313-0108.",
     primaryKeyword: "slab leak detection Las Vegas NV",
     secondaryKeywords: [
@@ -553,7 +553,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "service",
     name: "Swimming Pool Leak Detection & Repair",
     navTitle: "Pool Leaks",
-    metaTitle: "Pool Leak Detection Las Vegas, NV | Dye & Hydrophone (725) 313-0108",
+    metaTitle: "Pool Leak Detection Las Vegas NV | Dye Test (725) 313-0108",
     metaDescription: "Losing pool or spa water in Las Vegas, NV? Call (725) 313-0108 for hydrophone acoustic sensors, pressure testing & dye testing without draining your pool.",
     primaryKeyword: "pool leak detection Las Vegas NV",
     secondaryKeywords: [
@@ -651,7 +651,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "service",
     name: "Underground Pipe, Yard & Irrigation Leak Detection",
     navTitle: "Underground Leaks",
-    metaTitle: "Underground & Yard Leak Detection Las Vegas, NV | (725) 313-0108",
+    metaTitle: "Underground Leak Detection Las Vegas, NV | (725) 313-0108",
     metaDescription: "Buried main water line, street meter pipe or irrigation leak in Las Vegas, NV? Call (725) 313-0108 for tracer gas & acoustic underground leak locating.",
     primaryKeyword: "underground leak detection Las Vegas NV",
     secondaryKeywords: [
@@ -744,7 +744,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "service",
     name: "24/7 Emergency Leak Repair Dispatch",
     navTitle: "Emergency Repair",
-    metaTitle: "24/7 Emergency Leak Repair Las Vegas, NV | Rapid Dispatch (725) 313-0108",
+    metaTitle: "24/7 Emergency Leak Repair Las Vegas NV | (725) 313-0108",
     metaDescription: "Active water flood, burst slab pipe or gas emergency in Las Vegas, NV? Call (725) 313-0108 24/7 for rapid dispatch across 89129 & metro Las Vegas.",
     primaryKeyword: "emergency leak repair Las Vegas NV",
     secondaryKeywords: [
@@ -824,7 +824,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "location",
     name: "Spring Valley Core & Central Corridor",
     navTitle: "Spring Valley Core",
-    metaTitle: "Leak Detection Spring Valley NV | Rainbow & Flamingo Corridor (725) 313-0108",
+    metaTitle: "Leak Detection Spring Valley NV | 24/7 (725) 313-0108",
     metaDescription: "Leak detection in central Spring Valley, NV 89103, 89147. Water, gas, slab & pool leak repair near Rainbow Blvd & Flamingo Rd. Call (725) 313-0108.",
     primaryKeyword: "leak detection Spring Valley NV 89103",
     secondaryKeywords: [
@@ -898,7 +898,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "location",
     name: "The Lakes & Peccole Ranch Leak Detection",
     navTitle: "The Lakes",
-    metaTitle: "Leak Detection The Lakes NV | Peccole Ranch Water & Pool Leak Repair",
+    metaTitle: "Leak Detection The Lakes NV | Water & Pool (725) 313-0108",
     metaDescription: "Water, gas, slab & pool leak detection in The Lakes & Peccole Ranch, NV 89117. Call (725) 313-0108 for non-invasive acoustic & dye testing dispatch.",
     primaryKeyword: "leak detection The Lakes Las Vegas",
     secondaryKeywords: [
@@ -972,7 +972,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "location",
     name: "Spanish Trail Luxury Estate Leak Detection",
     navTitle: "Spanish Trail",
-    metaTitle: "Leak Detection Spanish Trail Las Vegas NV | Estate Pool, Slab & Gas Leaks",
+    metaTitle: "Leak Detection Spanish Trail Las Vegas NV | (725) 313-0108",
     metaDescription: "Guard-gated luxury leak detection in Spanish Trail, NV 89113. Pool plumbing, large slab foundations & gas lines. Call (725) 313-0108 for discreet dispatch.",
     primaryKeyword: "leak detection Spanish Trail Las Vegas",
     secondaryKeywords: [
@@ -1045,7 +1045,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "location",
     name: "Summerlin South Leak Detection & Repair",
     navTitle: "Summerlin South",
-    metaTitle: "Leak Detection Summerlin South NV | Water, Slab, Gas & Pool Leaks",
+    metaTitle: "Leak Detection Summerlin South NV | 24/7 (725) 313-0108",
     metaDescription: "Leak detection in Summerlin South, NV 89135, 89148. Water, gas, slab & pool leaks. Non-invasive acoustic & dye diagnostics. Call (725) 313-0108.",
     primaryKeyword: "leak detection Summerlin South NV",
     secondaryKeywords: [
@@ -1118,7 +1118,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "location",
     name: "Rhodes Ranch & Southwest Las Vegas Leak Detection",
     navTitle: "Rhodes Ranch",
-    metaTitle: "Leak Detection Rhodes Ranch NV | Southwest Las Vegas Water & Pool Leaks",
+    metaTitle: "Leak Detection Rhodes Ranch Las Vegas NV | (725) 313-0108",
     metaDescription: "Precision water, gas, slab & pool leak detection in Rhodes Ranch, NV 89148. 24/7 emergency dispatch. Call (725) 313-0108.",
     primaryKeyword: "leak detection Rhodes Ranch NV",
     secondaryKeywords: [
@@ -1192,7 +1192,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "location",
     name: "Northwest Las Vegas & Lone Mountain Leak Detection",
     navTitle: "Northwest Las Vegas (89129)",
-    metaTitle: "Leak Detection Las Vegas NV 89129 | Northwest & Lone Mountain (725) 313-0108",
+    metaTitle: "Northwest Las Vegas Leak Detection 89129 | (725) 313-0108",
     metaDescription: "Water, slab, pool or gas leak in Northwest Las Vegas or Lone Mountain (89129 / 89108)? Dispatched from 3320 N Pioneer Way. Call (725) 313-0108 24/7.",
     primaryKeyword: "leak detection Las Vegas NV 89129",
     secondaryKeywords: [
@@ -1271,7 +1271,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "location",
     name: "Centennial Hills & Skye Canyon Leak Detection",
     navTitle: "Centennial Hills (89131 / 89149)",
-    metaTitle: "Leak Detection Centennial Hills & Skye Canyon Las Vegas NV | (725) 313-0108",
+    metaTitle: "Leak Detection Centennial Hills NV | (725) 313-0108",
     metaDescription: "Water, slab, pool or gas leak in Centennial Hills, Providence or Skye Canyon (89131 / 89149)? 24/7 acoustic & tracer gas locating. Call (725) 313-0108.",
     primaryKeyword: "leak detection Centennial Hills Las Vegas NV",
     secondaryKeywords: [
@@ -1349,7 +1349,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "location",
     name: "Downtown Las Vegas & Charleston Corridor Leak Detection",
     navTitle: "Downtown Las Vegas (89101)",
-    metaTitle: "Leak Detection Downtown Las Vegas NV 89101 | Charleston & Arts District (725) 313-0108",
+    metaTitle: "Leak Detection Downtown Las Vegas 89101 | (725) 313-0108",
     metaDescription: "Water, slab, main line or gas leak in Downtown Las Vegas, Charleston Blvd or Huntridge (89101/89102/89104)? 24/7 licensed diagnostics. Call (725) 313-0108.",
     primaryKeyword: "leak detection Downtown Las Vegas NV 89101",
     secondaryKeywords: [
@@ -1427,7 +1427,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "location",
     name: "Paradise, Silverado Ranch & Enterprise Leak Detection",
     navTitle: "Paradise & Enterprise (89123)",
-    metaTitle: "Leak Detection Paradise, Silverado Ranch & Enterprise NV | (725) 313-0108",
+    metaTitle: "Leak Detection Paradise & Enterprise NV | (725) 313-0108",
     metaDescription: "Water, slab, pool or gas leak in Paradise, Silverado Ranch or Enterprise (89119/89123/89139)? 24/7 licensed non-invasive diagnostics. Call (725) 313-0108.",
     primaryKeyword: "leak detection Paradise Enterprise Las Vegas NV",
     secondaryKeywords: [
@@ -1505,7 +1505,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "about",
     name: "How Leak Detection & Repair Works",
     navTitle: "How It Works",
-    metaTitle: "How It Works | Las Vegas Non-Invasive Leak Detection (725) 313-0108",
+    metaTitle: "How It Works | Las Vegas Leak Detection (725) 313-0108",
     metaDescription: "Our 5-step non-invasive leak detection for water, gas, slab & pool leaks in Las Vegas, NV. Acoustic, thermal & hydrophone testing. Call (725) 313-0108.",
     primaryKeyword: "how leak detection works Las Vegas NV",
     secondaryKeywords: [
@@ -1613,7 +1613,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "about",
     name: "About Las Vegas Leak Detection Services | Licensed Specialist Network",
     navTitle: "About Us",
-    metaTitle: "About Las Vegas Leak Detection Services | Licensed Plumber Network",
+    metaTitle: "About Las Vegas Leak Detection Services | NSCB Licensed",
     metaDescription: "We connect Las Vegas, NV property owners with pre-screened, NSCB-licensed leak detection specialists serving 89129 & metro Las Vegas. Call (725) 313-0108.",
     primaryKeyword: "Las Vegas Leak Detection Services",
     secondaryKeywords: [
@@ -1689,7 +1689,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "contact",
     name: "Contact & Dispatch | Las Vegas Leak Detection Services",
     navTitle: "Contact & NAP",
-    metaTitle: "Contact Las Vegas Leak Detection Services | 24/7 Dispatch (725) 313-0108",
+    metaTitle: "Contact Las Vegas Leak Detection | 24/7 (725) 313-0108",
     metaDescription: "Request 24/7 leak detection in Las Vegas, NV (89129 & metro valley). Call (725) 313-0108 anytime for fast acoustic, slab, pool & gas leak dispatch.",
     primaryKeyword: "contact Las Vegas Leak Detection Services",
     secondaryKeywords: [
@@ -1765,7 +1765,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "about",
     name: "Leak Detection Blog & Knowledge Base",
     navTitle: "Blog",
-    metaTitle: "Leak Detection Cost & Homeowner Guides (2026) | Las Vegas Leak Detection Services",
+    metaTitle: "Las Vegas Leak Detection Guides & Cost Tips (2026)",
     metaDescription: "How much does leak detection cost in Las Vegas? See 2026 price ranges, DIY meter checks, bucket test steps, gas safety & LVVWD leak credit guides.",
     primaryKeyword: "Las Vegas leak detection blog",
     secondaryKeywords: [
@@ -1882,7 +1882,7 @@ export const sitePages: Record<string, PageContent> = {
     type: "about",
     name: "Legal Disclaimer & Licensing",
     navTitle: "Disclaimer",
-    metaTitle: "Legal Disclaimer & Licensing | Las Vegas Leak Detection Services",
+    metaTitle: "Disclaimer & Licensing | Las Vegas Leak Detection",
     metaDescription: "Las Vegas Leak Detection Services is a referral service. Work in Las Vegas, NV is performed by independent licensed contractors. Read our service terms.",
     primaryKeyword: "Las Vegas Leak Detection Services disclaimer licensing",
     secondaryKeywords: [

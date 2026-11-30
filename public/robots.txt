@@ -1,4 +1,4 @@
-# robots.txt for Spring Valley Leak Detection & Repair
+# robots.txt for Las Vegas Leak Detection Services
 # Domain: https://www.leakdetectionnv.com
 # Allow full indexing for search engine crawlers (Google, Bing, Applebot, DuckDuckGo)
 
