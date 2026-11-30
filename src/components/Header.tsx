@@ -84,13 +84,16 @@ export const Header: React.FC<HeaderProps> = ({
               className="flex items-center gap-2.5 sm:gap-3 group min-w-0"
               aria-label="Las Vegas Leak Detection Services - Las Vegas, Nevada Home"
             >
-              <img
-                src="/assets/aistudio/Las_Vegas_Leak_Detection_Badge_eed65358.png"
-                alt="Las Vegas Leak Detection Services Logo"
-                width={48}
-                height={48}
-                className="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-contain shrink-0 group-hover:scale-105 transition-transform"
-              />
+              <picture className="shrink-0">
+                <source srcSet="/images/las_vegas_leak_detection_badge.webp" type="image/webp" />
+                <img
+                  src="/assets/aistudio/Las_Vegas_Leak_Detection_Badge_eed65358.png"
+                  alt="Las Vegas Leak Detection Services Logo"
+                  width={48}
+                  height={48}
+                  className="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-contain shrink-0 group-hover:scale-105 transition-transform"
+                />
+              </picture>
 
               <div className="leading-tight min-w-0">
                 <span className="font-extrabold text-sm sm:text-[15px] lg:text-sm xl:text-[15px] 2xl:text-lg text-slate-900 tracking-tight block font-display lg:max-w-[165px] xl:max-w-none xl:whitespace-nowrap">

@@ -18,13 +18,16 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           {/* Brand & Mission Column */}
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center gap-3">
-              <img
-                src="/assets/aistudio/Las_Vegas_Leak_Detection_Badge_eed65358.png"
-                alt="Las Vegas Leak Detection Services Logo"
-                width={44}
-                height={44}
-                className="w-11 h-11 rounded-full object-contain shrink-0"
-              />
+              <picture className="shrink-0">
+                <source srcSet="/images/las_vegas_leak_detection_badge.webp" type="image/webp" />
+                <img
+                  src="/assets/aistudio/Las_Vegas_Leak_Detection_Badge_eed65358.png"
+                  alt="Las Vegas Leak Detection Services Logo"
+                  width={44}
+                  height={44}
+                  className="w-11 h-11 rounded-full object-contain shrink-0"
+                />
+              </picture>
               <span className="text-lg font-bold text-white tracking-tight font-display">
                 {BRAND_NAME}
               </span>
