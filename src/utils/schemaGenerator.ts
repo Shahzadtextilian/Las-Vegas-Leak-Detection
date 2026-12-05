@@ -4,7 +4,7 @@ import { BlogPost, getBlogPostUrlPath } from '../data/blogData';
 export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | null) {
   const pageUrl = blogPost
     ? `${DOMAIN_URL}${getBlogPostUrlPath(blogPost)}`
-    : `${DOMAIN_URL}${page.urlPath === '/' ? '' : page.urlPath}`;
+    : `${DOMAIN_URL}${page.urlPath === '/' ? '/' : page.urlPath}`;
 
   const schemas: any[] = [];
 
@@ -246,8 +246,18 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
         ? "2026-11-18T08:00:00-08:00"
         : blogPost.slug === 'spring-valley-leak-detection-guide'
         ? "2026-11-05T07:00:00-08:00"
-        : "2026-10-08T08:00:00-07:00",
-      "dateModified": "2026-11-27T08:00:00-08:00",
+        : blogPost.slug === 'how-to-get-lvvwd-leak-credit-water-bill'
+        ? "2026-10-19T08:00:00-07:00"
+        : blogPost.slug === 'signs-of-slab-leak-in-las-vegas-homes'
+        ? "2026-10-08T08:00:00-07:00"
+        : blogPost.slug === 'how-swimming-pool-bucket-test-works'
+        ? "2026-10-05T08:00:00-07:00"
+        : blogPost.slug === 'what-to-do-when-you-smell-gas'
+        ? "2026-10-01T08:00:00-07:00"
+        : blogPost.slug === 'desert-caliche-soil-pipe-damage'
+        ? "2026-09-26T08:00:00-07:00"
+        : "2026-09-20T08:00:00-07:00",
+      "dateModified": "2026-12-05T08:00:00-08:00",
       "author": {
         "@type": "Organization",
         "name": blogPost.author,

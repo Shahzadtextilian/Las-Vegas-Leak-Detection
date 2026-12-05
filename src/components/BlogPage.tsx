@@ -175,7 +175,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
 
               {/* Introduction Box */}
               <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs text-base text-slate-800 leading-relaxed font-normal">
-                {selectedPost.content.introduction}
+                {linkifyText(selectedPost.content.introduction, getBlogPostNavSlug(selectedPost), onNavigate, 2)}
               </div>
 
               {/* Sections */}
@@ -269,7 +269,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
                   <span>Las Vegas Diagnostic Team Conclusion</span>
                 </div>
                 <p className="text-sm sm:text-base text-slate-200 leading-relaxed">
-                  {selectedPost.content.conclusion}
+                  {linkifyText(selectedPost.content.conclusion, getBlogPostNavSlug(selectedPost), onNavigate, 2)}
                 </p>
 
                 <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
@@ -309,15 +309,19 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
 
               {/* Reciprocal Internal Cross-Links (Prevents Orphan Pages) */}
               <div className="mt-12 pt-8 border-t border-slate-200">
-                <h3 className="text-xl font-bold text-slate-900 mb-2 font-display">
+                <h2 className="text-xl font-bold text-slate-900 mb-2 font-display">
                   Explore More Diagnostic & Prevention Guides
-                </h3>
+                </h2>
                 <p className="text-xs text-slate-500 mb-6">
                   Recommended reading from our leak detection specialists serving Las Vegas, NV:
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  {BLOG_POSTS.filter((p) => p.id !== selectedPost.id).slice(0, 4).map((other) => (
+                  {[...BLOG_POSTS]
+                    .filter((p) => p.id !== selectedPost.id)
+                    .sort((a, b) => (a.category === selectedPost.category ? -1 : 0) - (b.category === selectedPost.category ? -1 : 0))
+                    .slice(0, 4)
+                    .map((other) => (
                     <a
                       key={other.id}
                       href={getBlogPostUrlPath(other)}
@@ -354,9 +358,9 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
                   <Droplets className="w-4 h-4 text-[#1E70B8]" />
                   <span>24/7 Leak Assistance</span>
                 </div>
-                <h3 className="text-lg font-bold text-slate-900 font-display">
+                <h2 className="text-lg font-bold text-slate-900 font-display">
                   Have an Active Leak in Las Vegas?
-                </h3>
+                </h2>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Don't let hidden moisture damage your slab, flooring, or foundation. Connect 24/7 with NSCB-licensed specialists serving Las Vegas, NV.
                 </p>
@@ -371,9 +375,9 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
 
               {/* Core Service Pillars (Cluster -> Pillar Authority Links) */}
               <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-xs space-y-3">
-                <h4 className="text-xs font-bold uppercase tracking-wider text-slate-700 font-display">
+                <h3 className="text-xs font-bold uppercase tracking-wider text-slate-700 font-display">
                   Las Vegas Service Pillars
-                </h4>
+                </h3>
                 <div className="space-y-2">
                   {[
                     { slug: 'slab-leak-detection', title: 'Slab Leak Detection & PEX Re-Routes' },
@@ -400,9 +404,9 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
 
               {/* Other Articles (Sidebar Inlinks) */}
               <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-xs space-y-4">
-                <h4 className="text-xs font-bold uppercase tracking-wider text-slate-700 font-display">
+                <h3 className="text-xs font-bold uppercase tracking-wider text-slate-700 font-display">
                   Related Leak Guides
-                </h4>
+                </h3>
                 <div className="space-y-3">
                   {BLOG_POSTS.filter((p) => p.id !== selectedPost.id).map((other) => (
                     <a
@@ -509,11 +513,54 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
       </header>
 
       {/* Blog Cards Grid */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 space-y-12">
+        {/* Core Topic Cluster Service Pillars Strip */}
+        <section className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-xs">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            <h2 className="text-sm font-bold uppercase tracking-wider text-slate-800 font-display">
+              Explore Core Las Vegas Leak Detection Services
+            </h2>
+            <a
+              href="/how-it-works/"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate('how-it-works');
+              }}
+              className="text-xs font-bold text-[#1E70B8] hover:underline flex items-center gap-1"
+            >
+              <span>See Our 5-Step Diagnostic Process</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </a>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+            {[
+              { slug: 'water-leak-detection', label: 'Water Leaks' },
+              { slug: 'slab-leak-detection', label: 'Slab Leaks' },
+              { slug: 'gas-leak-detection', label: 'Gas Leaks' },
+              { slug: 'pool-leak-detection', label: 'Pool & Spa Leaks' },
+              { slug: 'underground-leak-detection', label: 'Yard & Drip Mains' },
+              { slug: 'emergency-leak-repair', label: '24/7 Emergency' },
+            ].map((item) => (
+              <a
+                key={item.slug}
+                href={`/${item.slug}/`}
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigate(item.slug);
+                }}
+                className="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-[#0F2942] border border-slate-200 hover:border-[#0F2942] text-xs font-bold text-slate-800 hover:text-white transition-colors flex items-center justify-between gap-1.5 no-underline"
+              >
+                <span>{item.label}</span>
+                <ArrowRight className="w-3.5 h-3.5 shrink-0 opacity-70" />
+              </a>
+            ))}
+          </div>
+        </section>
+
         {filteredPosts.length === 0 ? (
           <div className="text-center py-16 bg-white rounded-2xl border border-slate-200 p-8">
             <BookOpen className="w-12 h-12 text-slate-400 mx-auto mb-3" />
-            <h3 className="text-lg font-bold text-slate-800">No articles found</h3>
+            <h2 className="text-lg font-bold text-slate-800">No articles found</h2>
             <p className="text-sm text-slate-500 mt-1">Try adjusting your search terms or category filter.</p>
             <button
               onClick={() => {
@@ -543,7 +590,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
                   <div className="relative h-48 w-full overflow-hidden bg-slate-100">
                     <img
                       src={post.featuredImage}
-                      alt={post.title}
+                      alt={post.featuredImageAlt || post.title}
                       width={400}
                       height={192}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -572,9 +619,9 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
 
                 {/* Article Info */}
                 <div className="px-6 flex-1 flex flex-col">
-                  <h3 className="text-lg font-bold text-slate-950 font-display group-hover:text-[#1E70B8] transition-colors leading-snug mb-3">
+                  <h2 className="text-lg font-bold text-slate-950 font-display group-hover:text-[#1E70B8] transition-colors leading-snug mb-3">
                     {post.title}
-                  </h3>
+                  </h2>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 line-clamp-3 flex-1">
                     {post.excerpt}
                   </p>
@@ -609,9 +656,9 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
             <span className="text-xs font-bold uppercase tracking-wider text-amber-400 font-display">
               Direct Local Assistance
             </span>
-            <h3 className="text-2xl font-bold font-display">
+            <h2 className="text-2xl font-bold font-display">
               Suspect an Active Leak on Your Property?
-            </h3>
+            </h2>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
               Don't wait for moisture to damage foundations or spike your utility bills. Speak directly with our 24/7 Las Vegas dispatch desk today.
             </p>

@@ -24,9 +24,9 @@ export const SidebarDispatchForm: React.FC<SidebarDispatchFormProps> = ({
         </div>
         
         <div>
-          <h4 className="text-lg font-bold font-display text-white">
+          <h2 className="text-lg font-bold font-display text-white">
             Need Immediate Assistance?
-          </h4>
+          </h2>
           <p className="text-xs text-slate-300 mt-1 leading-relaxed">
             Call our 24/7 dispatch line directly for fast local service in {currentLocationName}:
           </p>
@@ -48,9 +48,9 @@ export const SidebarDispatchForm: React.FC<SidebarDispatchFormProps> = ({
 
       {/* Service Highlights / Dispatch Specifications */}
       <div className="space-y-3 pt-1">
-        <h5 className="text-xs font-bold uppercase tracking-wider text-slate-700 font-display">
+        <h3 className="text-xs font-bold uppercase tracking-wider text-slate-700 font-display">
           Active Dispatch Capabilities
-        </h5>
+        </h3>
         <div className="space-y-2 text-xs text-slate-600">
           <div className="flex items-start gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100">
             <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />

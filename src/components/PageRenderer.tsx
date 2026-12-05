@@ -321,7 +321,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                       <div className="w-14 h-14 rounded-2xl bg-white/10 backdrop-blur-xs flex items-center justify-center mx-auto mb-4 border border-white/20">
                         <Wrench className="w-7 h-7 text-amber-400" />
                       </div>
-                      <h3 className="font-bold text-xl font-display text-white mb-1.5">{page.name}</h3>
+                      <div className="font-bold text-xl font-display text-white mb-1.5">{page.name}</div>
                       <p className="text-xs text-slate-200 mb-4">Precision Non-Invasive Leak Detection & Repair</p>
                       <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-semibold border border-amber-400/30">
                         <ShieldCheck className="w-3.5 h-3.5 text-amber-400" />
@@ -409,9 +409,9 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                     <Phone className="w-4 h-4 text-amber-500" />
                     <span>Direct Telephone Communication & 24/7 Dispatch</span>
                   </div>
-                  <h3 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
+                  <h2 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
                     Immediate Phone Dispatch — No Waiting on Web Forms
-                  </h3>
+                  </h2>
                   <p className="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
                     Active water leaks, sub-slab ruptures, and combustible gas odors require instantaneous human triage. Call our 24/7 dispatch desk at <a href={PHONE_HREF} className="text-[#1E70B8] font-bold underline font-mono">{PHONE_NUMBER}</a> for rapid contractor matching in Las Vegas, NV.
                   </p>
@@ -423,7 +423,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                       <Phone className="w-5 h-5" />
                     </div>
                     <div>
-                      <h4 className="text-sm font-bold text-slate-900 font-display">24/7 Emergency Line</h4>
+                      <h3 className="text-sm font-bold text-slate-900 font-display">24/7 Emergency Line</h3>
                       <p className="text-xs text-slate-500 mt-0.5">Staffed 24/7/365 for Las Vegas</p>
                     </div>
                     <a
@@ -439,7 +439,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                       <MapPin className="w-5 h-5" />
                     </div>
                     <div>
-                      <h4 className="text-sm font-bold text-slate-900 font-display">Business Office</h4>
+                      <h3 className="text-sm font-bold text-slate-900 font-display">Business Office</h3>
                       <p className="text-xs text-slate-500 mt-0.5">Operations &amp; dispatch desk</p>
                     </div>
                     <div className="text-xs font-semibold text-slate-800 leading-snug">
@@ -452,7 +452,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                       <Clock className="w-5 h-5" />
                     </div>
                     <div>
-                      <h4 className="text-sm font-bold text-slate-900 font-display">Target Service Area</h4>
+                      <h3 className="text-sm font-bold text-slate-900 font-display">Target Service Area</h3>
                       <p className="text-xs text-slate-500 mt-0.5">Las Vegas, Nevada</p>
                     </div>
                     <div className="text-xs font-semibold text-emerald-700">
@@ -472,9 +472,9 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                       <MapPin className="w-4 h-4 text-amber-500" />
                       <span>Las Vegas Coverage &amp; Office Location</span>
                     </div>
-                    <h3 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
+                    <h2 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
                       Las Vegas Office &amp; Service Location Map
-                    </h3>
+                    </h2>
                   </div>
                   <div className="text-xs text-slate-600 sm:text-right">
                     <span className="font-semibold text-slate-900 block font-mono">3320 N Pioneer Way</span>
@@ -543,9 +543,9 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                       </svg>
                     </div>
                     <div>
-                      <h4 className="text-base font-bold text-slate-900 font-display">
+                      <h2 className="text-base font-bold text-slate-900 font-display">
                         Official Facebook Page
-                      </h4>
+                      </h2>
                       <p className="text-xs text-slate-500">
                         Follow {BRAND_NAME} for Las Vegas emergency prevention tips and desert slab/pool leak alerts.
                       </p>
@@ -572,9 +572,9 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                     <Navigation className="w-4 h-4 text-amber-500" />
                     <span>Las Vegas, Nevada Coverage • 89129 HQ &amp; Metro Valley</span>
                   </div>
-                  <h3 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
+                  <h2 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
                     Las Vegas Neighborhood Leak Detection &amp; Dispatch Explorer
-                  </h3>
+                  </h2>
                   <p className="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
                     Select any Las Vegas area below to inspect local desert caliche soil conditions, post-tension slab pipe risks, and LVVWD excess-leak credit documentation support:
                   </p>
@@ -710,9 +710,9 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                     <Radio className="w-4 h-4 text-amber-500" />
                     <span>Emergency Diagnostic Triage</span>
                   </div>
-                  <h3 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
+                  <h2 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
                     What Type of Leak Are You Experiencing in Las Vegas?
-                  </h3>
+                  </h2>
                   <p className="text-xs sm:text-sm text-slate-600 mt-1">
                     Select your symptoms below for immediate diagnostic protocols, safety steps, and pricing guidance:
                   </p>
@@ -751,7 +751,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-200">
                         <div>
                           <span className="text-xs font-semibold text-slate-500 block">Identified Condition:</span>
-                          <h4 className="text-base font-bold text-slate-900 font-display">{sym.diagnosis}</h4>
+                          <h3 className="text-base font-bold text-slate-900 font-display">{sym.diagnosis}</h3>
                         </div>
                         <span className="inline-flex items-center px-3 py-1 rounded-full bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold">
                           {sym.urgency}
@@ -806,9 +806,9 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                     <Award className="w-4 h-4 text-amber-500" />
                     <span>The Non-Invasive Advantage</span>
                   </div>
-                  <h3 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
+                  <h2 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
                     {BRAND_NAME} Specialists vs. Conventional General Plumbers
-                  </h3>
+                  </h2>
                   <p className="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
                     Why working with a dedicated electronic leak detection specialist protects Las Vegas homeowners from destructive exploratory demolition:
                   </p>
@@ -863,9 +863,9 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                     <Radio className="w-4 h-4 text-amber-500" />
                     <span>Las Vegas Plumbing Engineering Reference</span>
                   </div>
-                  <h3 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
+                  <h2 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
                     Pipe Material, Desert Soil &amp; Non-Invasive Diagnostic Protocol Matrix
-                  </h3>
+                  </h2>
                   <p className="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
                     Different pipe materials across Las Vegas neighborhoods fail for distinct chemical and mechanical reasons. Dispatched technicians match instrumentation directly to each line type:
                   </p>
@@ -937,9 +937,9 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                       <ShieldCheck className="w-4 h-4 text-emerald-600" />
                       <span>Verifiable Licensing, Dispatch &amp; Equipment Standards</span>
                     </div>
-                    <h3 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
+                    <h2 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
                       Las Vegas Diagnostic Benchmarks &amp; NSCB Compliance
-                    </h3>
+                    </h2>
                   </div>
                 </div>
 
@@ -993,27 +993,27 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                 <ShieldCheck className="w-4 h-4 text-amber-400" />
                 <span>Professional Quality Standards</span>
               </div>
-              <h3 className="text-xl sm:text-2xl font-bold font-display">
+              <h2 className="text-xl sm:text-2xl font-bold font-display">
                 Licensed Leak Detection &amp; Repair {page.type === 'location' ? `in ${page.navTitle}` : 'in Las Vegas, Nevada'}
-              </h3>
+              </h2>
               <p className="text-sm text-slate-300 leading-relaxed">
                 {BRAND_NAME} connects Las Vegas property owners with independent, licensed professionals adhering to Nevada State Contractors Board (NSCB) standards and City of Las Vegas municipal plumbing codes.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                 <div className="p-4 rounded-xl bg-slate-800/80 border border-slate-700 space-y-2">
-                  <h4 className="text-sm font-bold text-white font-display">
+                  <h3 className="text-sm font-bold text-white font-display">
                     Nevada State Licensure
-                  </h4>
+                  </h3>
                   <p className="text-xs text-slate-300 leading-relaxed">
                     Dispatched contractors hold active C-1 Plumbing &amp; Heating or specialized leak detection licenses issued and verified by the Nevada State Contractors Board (NSCB).
                   </p>
                 </div>
 
                 <div className="p-4 rounded-xl bg-slate-800/80 border border-slate-700 space-y-2">
-                  <h4 className="text-sm font-bold text-white font-display">
+                  <h3 className="text-sm font-bold text-white font-display">
                     Upfront Itemized Estimates
-                  </h4>
+                  </h3>
                   <p className="text-xs text-slate-300 leading-relaxed">
                     Technicians inspect and pinpoint the leak accurately, providing clear itemized quotes before beginning any water, gas, slab, or pool leak repair.
                   </p>
@@ -1029,9 +1029,9 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                     <HelpCircle className="w-4 h-4" />
                     <span>Frequently Asked Questions</span>
                   </div>
-                  <h3 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
+                  <h2 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
                     Questions About {page.name}
-                  </h3>
+                  </h2>
                   <p className="text-xs text-slate-500 mt-1">
                     Specific answers to common technical, diagnostic, utility, and pricing inquiries.
                   </p>
@@ -1324,25 +1324,35 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
               </section>
             ) : page.type === 'service' ? (
               <section className="bg-amber-50/80 rounded-2xl p-6 sm:p-8 border border-amber-200 space-y-5">
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                  <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-900 font-display">
-                    <BookOpen className="w-4 h-4 text-amber-700" />
-                    <span>Supporting Diagnostic &amp; Cost Guides (Topic Cluster)</span>
+                <div>
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-900 font-display">
+                      <BookOpen className="w-4 h-4 text-amber-700" />
+                      <span>Supporting Diagnostic &amp; Cost Guides (Topic Cluster)</span>
+                    </div>
+                    <a
+                      href="/blog/"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        onNavigate('blog');
+                      }}
+                      className="text-xs font-bold text-[#1E70B8] hover:underline flex items-center gap-1"
+                    >
+                      <span>All {BLOG_POSTS.length} Guides</span>
+                      <ArrowRight className="w-3 h-3" />
+                    </a>
                   </div>
-                  <a
-                    href="/blog/"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      onNavigate('blog');
-                    }}
-                    className="text-xs font-bold text-[#1E70B8] hover:underline flex items-center gap-1"
-                  >
-                    <span>All {BLOG_POSTS.length} Guides</span>
-                    <ArrowRight className="w-3 h-3" />
-                  </a>
+                  <h2 className="text-lg font-bold text-slate-900 font-display mt-1">
+                    Supporting Diagnostic &amp; Cost Guides
+                  </h2>
                 </div>
                 {(() => {
                   const clusterSlugsMap: Record<string, string[]> = {
+                    'water-leak-detection': [
+                      'how-to-read-water-meter-for-hidden-leaks',
+                      'how-to-get-lvvwd-leak-credit-water-bill',
+                      'desert-caliche-soil-pipe-damage',
+                    ],
                     'pool-leak-detection': [
                       'how-swimming-pool-bucket-test-works',
                       'pool-irrigation-leak-detection-spring-valley',
@@ -1421,9 +1431,9 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                 <span className="text-xs font-bold uppercase tracking-wider text-amber-400 font-display">
                   24/7 Las Vegas, NV Dispatch
                 </span>
-                <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight font-display">
+                <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight font-display">
                   Need Immediate Help With {page.name}?
-                </h3>
+                </h2>
                 <p className="text-sm text-slate-300 leading-relaxed">
                   Protect your Las Vegas property from costly water, gas, slab, or pool damage. Connect 24/7 with NSCB-licensed specialists equipped with non-invasive diagnostic tools.
                 </p>
@@ -1495,24 +1505,47 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                   </a>
                 ) : (
                   <div className="space-y-2 pt-1 border-t border-amber-200/60">
-                    {BLOG_POSTS.slice(0, 3).map((post) => (
-                      <a
-                        key={post.id}
-                        href={getBlogPostUrlPath(post)}
-                        onClick={(e) => {
-                          e.preventDefault();
-                          onNavigate(getBlogPostNavSlug(post));
-                        }}
-                        className="block p-2.5 rounded-lg bg-white/90 hover:bg-white border border-amber-200/70 hover:border-[#1E70B8] transition-colors group no-underline text-inherit"
-                      >
-                        <div className="text-[10px] font-bold text-amber-800 uppercase tracking-wider mb-0.5">
-                          {post.category}
-                        </div>
-                        <div className="text-xs font-bold text-slate-900 group-hover:text-[#1E70B8] transition-colors line-clamp-2 leading-snug">
-                          {post.title}
-                        </div>
-                      </a>
-                    ))}
+                    {(() => {
+                      const sidebarMap: Record<string, string[]> = {
+                        'water-leak-detection': ['how-to-read-water-meter-for-hidden-leaks', 'how-to-get-lvvwd-leak-credit-water-bill', 'desert-caliche-soil-pipe-damage'],
+                        'gas-leak-detection': ['what-to-do-when-you-smell-gas', 'southwest-gas-meter-red-tag-pressure-test-las-vegas', 'spring-valley-leak-detection-guide'],
+                        'slab-leak-detection': ['signs-of-slab-leak-in-las-vegas-homes', 'post-tension-slab-leak-repair-las-vegas-pex-reroute', 'how-to-get-lvvwd-leak-credit-water-bill'],
+                        'pool-leak-detection': ['how-swimming-pool-bucket-test-works', 'pool-irrigation-leak-detection-spring-valley', 'how-to-get-lvvwd-leak-credit-water-bill'],
+                        'underground-leak-detection': ['how-to-read-water-meter-for-hidden-leaks', 'desert-caliche-soil-pipe-damage', 'how-to-get-lvvwd-leak-credit-water-bill'],
+                        'emergency-leak-repair': ['what-to-do-when-you-smell-gas', 'how-to-read-water-meter-for-hidden-leaks', 'southwest-gas-meter-red-tag-pressure-test-las-vegas'],
+                        'spring-valley-center': ['spring-valley-leak-detection-guide', 'pool-irrigation-leak-detection-spring-valley', 'signs-of-slab-leak-in-las-vegas-homes'],
+                        'the-lakes': ['how-swimming-pool-bucket-test-works', 'pool-irrigation-leak-detection-spring-valley', 'how-to-get-lvvwd-leak-credit-water-bill'],
+                        'summerlin-south': ['post-tension-slab-leak-repair-las-vegas-pex-reroute', 'desert-caliche-soil-pipe-damage', 'how-to-get-lvvwd-leak-credit-water-bill'],
+                        'spanish-trail': ['post-tension-slab-leak-repair-las-vegas-pex-reroute', 'how-swimming-pool-bucket-test-works', 'southwest-gas-meter-red-tag-pressure-test-las-vegas'],
+                        'rhodes-ranch': ['how-swimming-pool-bucket-test-works', 'post-tension-slab-leak-repair-las-vegas-pex-reroute', 'how-to-get-lvvwd-leak-credit-water-bill'],
+                      };
+                      const chosenSlugs = sidebarMap[page.slug] || [
+                        'how-to-read-water-meter-for-hidden-leaks',
+                        'how-to-get-lvvwd-leak-credit-water-bill',
+                        'post-tension-slab-leak-repair-las-vegas-pex-reroute',
+                      ];
+                      const sidebarPosts = chosenSlugs
+                        .map((s) => BLOG_POSTS.find((p) => p.slug === s))
+                        .filter((p): p is NonNullable<typeof p> => Boolean(p));
+                      return sidebarPosts.map((post) => (
+                        <a
+                          key={post.id}
+                          href={getBlogPostUrlPath(post)}
+                          onClick={(e) => {
+                            e.preventDefault();
+                            onNavigate(getBlogPostNavSlug(post));
+                          }}
+                          className="block p-2.5 rounded-lg bg-white/90 hover:bg-white border border-amber-200/70 hover:border-[#1E70B8] transition-colors group no-underline text-inherit"
+                        >
+                          <div className="text-[10px] font-bold text-amber-800 uppercase tracking-wider mb-0.5">
+                            {post.category}
+                          </div>
+                          <div className="text-xs font-bold text-slate-900 group-hover:text-[#1E70B8] transition-colors line-clamp-2 leading-snug">
+                            {post.title}
+                          </div>
+                        </a>
+                      ));
+                    })()}
                   </div>
                 )}
               </div>
@@ -1520,9 +1553,9 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
               {/* Related Sub-Services Contextual Box */}
               {page.relatedServices && page.relatedServices.length > 0 && (
                 <div className="space-y-3">
-                  <h5 className="text-xs font-bold uppercase tracking-wider text-slate-700 font-display">
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-slate-700 font-display">
                     Related Leak Services
-                  </h5>
+                  </h3>
                   <div className="space-y-2">
                     {page.relatedServices.map((rs) => (
                       <a
@@ -1548,9 +1581,9 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
               {/* Related Las Vegas Service Areas Box */}
               {page.relatedLocations && page.relatedLocations.length > 0 && (
                 <div className="pt-4 border-t border-slate-100 space-y-3">
-                  <h5 className="text-xs font-bold uppercase tracking-wider text-slate-700 font-display">
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-slate-700 font-display">
                     Las Vegas Service Areas
-                  </h5>
+                  </h3>
                   <div className="space-y-1.5">
                     {page.relatedLocations.map((rl) => (
                       <a

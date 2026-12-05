@@ -249,66 +249,66 @@ export const sitePages: Record<string, PageContent> = {
     heroKicker: "Serving Las Vegas, Nevada • Protect Walls, Tile Floors & Concrete Slabs",
     heroSubheadline: "Pressurized potable water leaks inside walls, ceilings, slabs, and buried yard lines trigger costly structural damage and LVVWD bill spikes. Connect 24/7 with licensed Las Vegas leak specialists.",
     directAnswer: "Water leak detection in Las Vegas uses ultrasonic listening devices, FLIR thermal imaging, and digital pressure-decay testing to pinpoint hidden leaks without unnecessary drywall cutting or floor demolition. Dispatched specialists locate the rupture anywhere across 89129 and metro Las Vegas and perform durable copper, PEX, or main line repairs.",
-    featuredImage: "/images/hero_emergency_plumbing_1791566119640.webp",
-    imageAlt: "Service technician performing non-invasive water leak diagnostics in Las Vegas Nevada",
-    imageCaption: "Mobile leak detection units carry acoustic locators and digital line-pressurizing equipment across Las Vegas.",
+    featuredImage: "/images/acoustic_meter_inspection.webp",
+    imageAlt: "Technician using acoustic listening ground microphone and digital meter gauge for Las Vegas water leak detection",
+    imageCaption: "Mobile leak detection specialists use ultrasonic acoustic sensors and FLIR thermal imaging across Las Vegas, NV.",
     sections: [
       {
         heading: "Detecting Hidden Potable Water Leaks in Las Vegas",
-        subheading: "Advanced non-destructive diagnostic methodology for desert homes and slabs",
+        subheading: "Non-destructive diagnostics for walls, ceilings, bathrooms, kitchens & supply mains",
         paragraphs: [
           "A pinhole leak measuring just 1/16th of an inch wastes over 25,000 gallons of water per month—driving up tiered municipal water bills from the Las Vegas Valley Water District (LVVWD) and saturating drywall cavities, framing, or sub-slab soils.",
-          "Dispatched technicians never tear open walls blindly. By combining digital acoustic ground microphones that capture the high-frequency hiss of pressurized water with FLIR thermal imaging cameras that reveal hidden moisture trails, technicians pinpoint leaks within inches."
+          "Dispatched specialists never tear open textured drywall or cabinets blindly. By combining digital acoustic ground microphones that capture the high-frequency hiss of pressurized water with FLIR thermal imaging cameras that trace moisture trails behind tile, stucco, and ceilings, technicians isolate leaks within inches before targeted repair access."
         ],
         bulletPoints: [
-          "Pinpoint leaks behind stucco or drywall, under cabinets, and inside ceilings",
-          "Pressure isolation testing separating indoor piping from exterior yard or irrigation lines",
-          "Digital inspection documentation for homeowners insurance property claims",
-          "Durable repairs using commercial-grade copper fittings or scale-resilient PEX piping"
+          "Wall, ceiling, bathroom shower pan, and kitchen manifold leak localization",
+          "Pressure isolation testing separating indoor supply piping from yard or irrigation mains",
+          "Digital inspection documentation for homeowners insurance and LVVWD 50% leak credits",
+          "Durable repairs using Type-L copper sleeves or scale-resilient PEX-A piping"
         ]
       },
       {
-        heading: "Common Sources of Water Leaks in Las Vegas Homes",
-        subheading: "Mineral hard water scaling, caliche movement, and high municipal pressure",
+        heading: "Residential vs. Commercial Water Leak Detection in Las Vegas",
+        subheading: "Serving single-family homes, HOA multi-family buildings & commercial properties",
         paragraphs: [
-          "Established neighborhoods across Downtown Las Vegas, Paradise, and Spring Valley often contain older copper or galvanized supply lines worn thin by decades of hard desert water and elevated mineral deposits.",
-          "Meanwhile, high-elevation booster zones in Northwest Las Vegas (89129), Centennial Hills, and Summerlin frequently push static municipal water pressure above 80 PSI—stressing PRVs (Pressure Reducing Valves), water heaters, and exterior hose bibs."
+          "Residential water leaks typically strike copper elbows behind bathroom fixtures, refrigerator ice-maker feeds, upstairs shower valves, or buried yard mains running from the LVVWD street box. Commercial retail plazas, offices, and multi-unit complexes along Charleston Blvd, Sahara Ave, and Las Vegas Blvd rely on higher-volume copper and ductile mains, backflow preventers, and roof-mounted supply manifolds that demand rapid after-hours isolation.",
+          "Our 24/7 dispatch network matches both residential homeowners and commercial facility managers with independent Nevada State Contractors Board (NSCB) C-1 licensed contractors carrying commercial acoustic correlators and line-pressure gauges."
         ]
       },
       {
-        heading: "LVVWD Water Meter Alignment & 50% Leak Credits",
-        subheading: "Resolving continuous meter spin and unexpected utility bill spikes",
+        heading: "Common Sources & Water Leak Warning Signs in Desert Homes",
+        subheading: "Mineral hard water scaling, caliche movement, and elevated municipal PSI",
         paragraphs: [
-          "If the low-flow indicator on your LVVWD water meter keeps spinning while every indoor faucet and appliance is turned off, water is escaping between the curb box and your home or underneath your slab.",
-          "Dispatched technicians isolate whether the leak sits on your customer service main or indoors and issue an itemized repair invoice suitable for Las Vegas Valley Water District 50% leak credit review."
+          "Established neighborhoods across Downtown Las Vegas, Paradise, and Spring Valley often contain older copper or galvanized supply lines worn thin by decades of 16–22 GPG mineral-heavy water. Meanwhile, high-elevation booster zones in Northwest Las Vegas (89129), Centennial Hills, and Summerlin frequently push static municipal water pressure above 80 PSI—stressing PRVs (Pressure Reducing Valves), water heaters, and exterior hose bibs.",
+          "Watch for faint hissing at night, unexplained ceiling rings, swollen baseboards, dripping toilet flappers, or a continuously spinning low-flow dial on your street water meter."
         ]
       },
       {
-        heading: "Las Vegas Static Pressure (PRV) & Smart Meter Isolation Testing",
-        subheading: "Preventing repeat pipe failures in high-PSI valley zones",
+        heading: "Las Vegas Static Pressure (PRV), Meter Isolation & Cost Factors",
+        subheading: "Transparent upfront pricing and LVVWD 50% leak credit support",
         paragraphs: [
-          "Municipal elevation changes across Northwest Las Vegas, Summerlin, and Centennial Hills drive residential street pressures above 80–110 PSI. When a home's Pressure Reducing Valve (PRV) fails, excess pressure hammers water-heater relief valves, ice-maker lines, and sub-slab copper elbows.",
-          "Every comprehensive water leak detection inspection includes static hose-bib pressure checks and street-meter low-flow clock tests—separating indoor supply leaks from exterior drip manifolds cleanly."
+          "Water leak detection pricing in Las Vegas depends on accessibility and line complexity—a straightforward isolation test on a single exposed feed or yard main costs less than multi-floor acoustic and FLIR thermal mapping across finished stone tile or commercial suites.",
+          "Every dispatched inspection checks static hose-bib PSI (safe Las Vegas target: 55–65 PSI) and performs zero-consumption street meter isolation so contractors can hand you an upfront written quote for spot repair, PRV replacement, or PEX repiping, plus an itemized report ready for LVVWD leak credit review."
         ],
         bulletPoints: [
-          "Digital static PSI verification (safe Las Vegas target: 55–65 PSI)",
-          "Thermal imaging scans across tiled shower pans, kitchen islands, and ceiling joists",
-          "Same-day copper spot repairs, PEX-A sections, or failing PRV replacement"
+          "Digital static PSI verification to catch failed residential PRVs before new pinholes form",
+          "Thermal moisture mapping behind bathroom tile, cabinetry, and two-story ceilings",
+          "Itemized NSCB-licensed repair invoices supporting LVVWD excess water credit requests"
         ]
       }
     ],
     faqs: [
       {
         question: "How much does water leak detection cost in Las Vegas, NV?",
-        answer: "Standard electronic water leak detection in Las Vegas depends on home size and whether the leak is inside walls/ceilings, under a concrete slab, or underground. Dispatched contractors provide upfront written pricing before beginning testing."
+        answer: "Standard electronic water leak detection in Las Vegas typically ranges from $195 to $395 depending on property size and whether the leak is inside walls/ceilings, in a yard main, or beneath a concrete slab. Dispatched contractors provide upfront written pricing before beginning work."
       },
       {
-        question: "Can an acoustic locator find a leak underneath porcelain tile or hardwood flooring?",
-        answer: "Yes. Amplified acoustic sensors detect sound waves traveling through concrete slabs, tile, and subfloors without damaging finished flooring surfaces."
+        question: "Can an acoustic locator find a leak behind drywall or underneath porcelain tile?",
+        answer: "Yes. Amplified acoustic sensors and FLIR thermal imaging detect sound frequencies and moisture temperature gradients through drywall, stucco, concrete slabs, tile, and subfloors without exploratory demolition."
       },
       {
-        question: "How long does a typical water leak inspection take in Las Vegas?",
-        answer: "Most residential water leak inspections take 1.5 to 3 hours, including pressure decay testing and exact target marking."
+        question: "Do you handle commercial water leaks and multi-unit properties in Las Vegas?",
+        answer: "Yes. Our 24/7 dispatch network connects both residential homeowners and commercial/HOA properties across Las Vegas with NSCB-licensed contractors for domestic mains, backflow lines, and multi-unit supply isolation."
       },
       {
         question: "How do I tell if a high water bill is caused by a running toilet or a hidden pipe leak?",
@@ -382,18 +382,26 @@ export const sitePages: Record<string, PageContent> = {
         ]
       },
       {
-        heading: "Indoor Appliances, Pool Heaters & Outdoor Kitchen Piping",
-        subheading: "Serving Las Vegas residential heating, restaurants, and backyard fire features",
+        heading: "Does the Gas Company Check Leaks for Free vs. Customer House-Line Repairs?",
+        subheading: "Understanding Southwest Gas emergency response vs. licensed plumbing repairs",
         paragraphs: [
-          "Whether servicing commercial kitchens in Downtown Las Vegas and Paradise or buried backyard gas lines for pool heaters, fire bowls, and built-in grills in Northwest Las Vegas (89129), Centennial Hills, and Summerlin, dispatched technicians pressure-verify every run to strict Nevada code standards."
+          "If you smell gas in Las Vegas, Southwest Gas responds at no charge to investigate safety hazards, sniff for active natural gas, and inspect utility-owned piping up to the meter. However, if the leak is on the customer-owned house line downstream of the meter—such as attic black iron, CSST tubing, garage water heater flex lines, or buried backyard lines to a pool heater or BBQ—Southwest Gas will shut off and red-tag the meter and cannot perform private house-line repairs.",
+          "At that stage, an independent NSCB C-1 licensed plumber must isolate the exact breach with calibrated PPM sniffers and digital manometers, repair the piping to code, pass any required municipal green-tag pressure test, and coordinate utility meter unlock."
+        ]
+      },
+      {
+        heading: "Indoor Appliances, Commercial Kitchens & Outdoor Patio Piping",
+        subheading: "Serving Las Vegas residences, restaurants, and backyard fire features",
+        paragraphs: [
+          "Whether conducting multi-drop commercial gas leak surveys for restaurants in Downtown Las Vegas and Paradise or tracing corroded underground coated-steel lines feeding pool heaters, fire bowls, and built-in grills in Northwest Las Vegas (89129), Centennial Hills, and Summerlin, dispatched technicians test every run to strict Nevada code standards."
         ]
       },
       {
         heading: "Digital Manometer Pressure-Decay Testing & CSST Bonding",
-        subheading: "Isolating residential distribution trees for Clark County & City green-tag clearance",
+        subheading: "Isolating distribution trees for Clark County & City green-tag clearance",
         paragraphs: [
-          "Tracing elusive gas leaks requires isolating the meter outlet riser, garage water-heater drop, attic furnace leg, and patio risers section by section using calibrated manometers and electronic PPM sniffers.",
-          "Technicians also inspect Corrugated Stainless Steel Tubing (CSST) electrical bonding clamps, sediment drip legs, and exterior black-iron corrosion so your entire system passes City of Las Vegas or Clark County green-tag inspection on the first check."
+          "Tracing elusive gas leaks requires isolating the meter outlet riser, garage water-heater drop, attic furnace leg, and patio risers section by section using calibrated manometers and electronic PPM sniffers. Never attempt DIY soap-only testing on hidden lines or bypass an outdoor gas odor.",
+          "Technicians also inspect Corrugated Stainless Steel Tubing (CSST) electrical bonding clamps, sediment drip legs, and exterior black-iron corrosion so your system passes City of Las Vegas or Clark County green-tag inspection cleanly."
         ],
         bulletPoints: [
           "Electronic combustible gas sniffing calibrated down to 5–10 parts per million (PPM)",
@@ -404,20 +412,20 @@ export const sitePages: Record<string, PageContent> = {
     ],
     faqs: [
       {
+        question: "Does Southwest Gas charge to check for a gas leak in Las Vegas?",
+        answer: "Southwest Gas investigates emergency gas odor calls and checks utility-side meters without charging for the safety check, but if a leak is found on your homeowner or commercial house line after the meter, Southwest Gas red-tags the meter and requires you to hire a licensed contractor for testing and repairs."
+      },
+      {
         question: "Can I use soapy water to check for a gas leak myself?",
-        answer: "While soap solution can bubble on an accessible exposed union, hidden leaks inside walls, attic chases, or underground trenches require calibrated PPM combustible gas sniffers and manometer pressure-drop testing."
+        answer: "While soap solution can bubble on an accessible exposed union, never rely on DIY methods inside a building where gas is smelled—evacuate immediately and call 911 or Southwest Gas first. Hidden attic, wall, and underground leaks require professional PPM sniffers and manometer pressure-drop testing."
       },
       {
         question: "How long does gas line repair take after Southwest Gas locks my Las Vegas meter?",
-        answer: "Most residential gas leak isolations, pipe repairs, and manometer pressure tests are completed the same day so Southwest Gas can unlock service promptly."
-      },
-      {
-        question: "Are technicians licensed to work on gas lines in Las Vegas?",
-        answer: "Yes. All gas piping diagnostics and repairs are routed to independent contractors holding active Nevada State Contractors Board (NSCB) C-1 plumbing/heating credentials."
+        answer: "Many residential gas leak isolations, pipe repairs, and manometer pressure tests are completed the same day, with municipal green-tag inspection scheduled promptly so Southwest Gas can unlock service."
       },
       {
         question: "Do I need a municipal permit to clear a Southwest Gas red-tag in Las Vegas?",
-        answer: "System-wide gas line repairs and pressure tests generally require a City of Las Vegas or Clark County green-tag inspection before Southwest Gas unlocks the meter; your licensed contractor coordinates testing and gauge setup."
+        answer: "System-wide gas line repairs and pressure tests generally require a City of Las Vegas or Clark County green-tag inspection before Southwest Gas unlocks the meter; your dispatched NSCB-licensed contractor coordinates testing and gauge setup."
       }
     ],
     relatedServices: [
@@ -494,19 +502,19 @@ export const sitePages: Record<string, PageContent> = {
         ]
       },
       {
-        heading: "Repair Solutions: Direct Spot Repair vs. Overhead PEX Bypass",
-        subheading: "Choosing the right long-term fix for your Las Vegas property",
+        heading: "Repair Solutions & Cost Factors: Spot Repair vs. Overhead PEX Bypass",
+        subheading: "Choosing the right long-term fix for Summerlin, Northwest LV & Spring Valley slabs",
         paragraphs: [
-          "Once acoustic sensors isolate the break within inches, contractors review clear options with you. A Direct Spot Repair opens a small localized patch above the pipe segment to braze or replace the damaged section.",
-          "If your home has aging copper prone to repeat pinholes beneath a post-tension slab, an Overhead PEX Re-Route abandons the under-slab line and runs durable PEX through conditioned attic or interior wall chases—avoiding tension cables entirely."
+          "Once acoustic sensors isolate the break within inches, contractors walk you through written options and transparent pricing factors. Slab leak repair costs depend on floor finish, concrete depth, pipe accessibility, and whether a single elbow failed or multiple under-slab runs show thinning.",
+          "A Direct Spot Repair opens one small localized patch directly over the marked pinhole to replace the damaged segment. If your Las Vegas, Summerlin, or Spring Valley home has aging copper prone to repeat pinholes beneath a post-tension slab, an Overhead PEX-A Re-Route permanently caps the buried loop and runs durable PEX through attic or drywall chases—avoiding steel tension cables and future caliche corrosion altogether."
         ]
       },
       {
-        heading: "Post-Tension Tendon Safety & Copper Type-L vs. PEX-A Diagnostics",
+        heading: "Post-Tension Tendon Safety & Step-by-Step Diagnostic Protocol",
         subheading: "Protecting structural tension cables across Las Vegas single-family slabs",
         paragraphs: [
           "Modern and 1990s-era Las Vegas subdivisions sit atop post-tensioned concrete slabs laced with steel cables carrying 30,000+ pounds of force. Guessing with a jackhammer risks snapping a structural cable or ruining continuous porcelain tile.",
-          "By combining electromagnetic pipe line-tracing, FLIR thermal imaging of hot-water loops, and acoustic listening discs, specialists pinpoint whether the leak sits on a manifold, hot supply, or cold drop before recommending a surgical spot repair or permanent overhead PEX-A reroute."
+          "Step-by-step non-invasive testing begins by isolating hot vs. cold pressure drops at the water heater and main manifold, then sweeping the floor with FLIR infrared imaging and amplified ultrasonic ground microphones before marking the exact rupture zone."
         ],
         bulletPoints: [
           "Zero exploratory concrete breaking across post-tension garage or living-room slabs",
@@ -517,8 +525,12 @@ export const sitePages: Record<string, PageContent> = {
     ],
     faqs: [
       {
+        question: "Who specializes in slab leak detection and repair in Summerlin and Las Vegas?",
+        answer: "Las Vegas Leak Detection Services connects homeowners across Summerlin South (89135 / 89148), Northwest Las Vegas (89129), Centennial Hills, and Spring Valley with independent NSCB C-1 licensed contractors equipped with acoustic slab geophones, FLIR thermal imaging, and overhead PEX-A reroute specialists."
+      },
+      {
         question: "Does homeowners insurance cover slab leak repair in Las Vegas?",
-        answer: "Most Nevada homeowners policies cover access tear-out and restoration of flooring and concrete required to reach the leak, plus resultant water damage, while actual pipe repair varies by policy. Dispatched technicians provide detailed diagnostic reports for adjusters."
+        answer: "Many Nevada homeowners policies cover access tear-out and restoration of flooring and concrete required to reach the leak, plus resultant water damage, while actual pipe repair varies by policy. Dispatched technicians provide detailed diagnostic reports for adjusters."
       },
       {
         question: "How accurate is electronic acoustic slab leak detection?",
@@ -604,7 +616,7 @@ export const sitePages: Record<string, PageContent> = {
         subheading: "Pinpointing buried pool plumbing beneath travertine, cool-deck, and pavers",
         paragraphs: [
           "Pool leaks behave differently depending on whether your filtration pump is running or off. Higher water loss with the pump running points to pressurized return jets, water features, or heater bypass manifolds; water loss with the pump shut off points to suction lines, skimmer seals, light conduits, or structural plaster cracks.",
-          "Dispatched specialists test each underground PVC loop individually with rubber test plugs, air-water acoustic injection, and submersible hydrophones so any deck repair stays limited to one small marked paver."
+          "Dispatched specialists test each underground PVC loop individually with rubber test plugs, air-water acoustic injection, and submersible hydrophones so any deck repair stays limited to one small marked paver. Cost depends on pool shell size, attached spas or waterfalls, and how many plumbing lines require pressure isolation—always confirmed upfront in writing."
         ],
         bulletPoints: [
           "Isolated pressure testing on skimmer suction, main drain, sweep, and return lines",
@@ -615,8 +627,12 @@ export const sitePages: Record<string, PageContent> = {
     ],
     faqs: [
       {
+        question: "How much does swimming pool leak detection cost in Las Vegas?",
+        answer: "Complete residential pool leak detection—covering pressure testing on underground lines, submersible hydrophone scanning, and underwater dye testing—typically ranges from $275 to $395 depending on attached spas, water features, and equipment complexity."
+      },
+      {
         question: "How do I perform a bucket test to verify a pool leak in Las Vegas?",
-        answer: "Fill a 5-gallon bucket with pool water, set it on a top pool step, and mark water lines inside and outside the bucket. Check after 24 hours—if the pool dropped noticeably more than the water inside the bucket, a leak is present."
+        answer: "Fill a 5-gallon bucket with pool water, set it on a top pool step, turn off the autofill valve, and mark water lines inside and outside the bucket. Check after 24 hours—if the pool dropped noticeably more than the water inside the bucket, a leak is present."
       },
       {
         question: "Do you have to drain my pool to find the leak?",
@@ -671,9 +687,9 @@ export const sitePages: Record<string, PageContent> = {
     heroKicker: "Locate Buried Pipe Leaks • Zero Unnecessary Yard Trenching",
     heroSubheadline: "Leaks in street-to-home water mains and buried desert drip irrigation lines waste thousands of gallons beneath rock landscaping and driveways before surfacing. Connect with underground line locators in Las Vegas.",
     directAnswer: "Underground leak detection in Las Vegas uses electromagnetic pipe locators, acoustic ground microphones, and non-toxic tracer gas to pinpoint breaks in buried water service mains and drip irrigation manifolds without trenching your driveway or desert landscaping.",
-    featuredImage: "/images/diagnostic_tech_1791662650738.webp",
-    imageAlt: "Technician tracing buried water lines in Las Vegas Nevada neighborhood",
-    imageCaption: "Electromagnetic line locators and tracer gas sniffers identify buried water main and irrigation leaks in Las Vegas.",
+    featuredImage: "/images/sprinkler_valve_leak_check.webp",
+    imageAlt: "Specialist testing underground irrigation valve manifold and yard supply main with pressure gauge in Las Vegas",
+    imageCaption: "Tracer gas sniffers and pressure gauges locate buried yard mains and desert irrigation breaks cleanly.",
     sections: [
       {
         heading: "Street Meter Mains vs. Desert Drip Irrigation Leaks",
@@ -788,12 +804,29 @@ export const sitePages: Record<string, PageContent> = {
           "Even in arid Las Vegas heat, trapped water beneath vinyl plank flooring, cabinets, or drywall paper creates rapid microbial growth within 24 to 48 hours and can soften clay pockets beneath foundation footings.",
           "On-call NSCB-licensed contractors carry heavy curb-meter keys, full-port quarter-turn ball valves, copper/PEX press fittings, and emergency isolation manifolds to stop active leaks immediately—day, night, weekends, or holidays."
         ]
+      },
+      {
+        heading: "24/7 Residential & Commercial After-Hours Emergency Leak Dispatch",
+        subheading: "Urgent water main, ceiling pipe & commercial facility containment across Las Vegas",
+        paragraphs: [
+          "Plumbing ruptures and gas leaks rarely happen during weekday business hours. Whether a homeowner in Northwest Las Vegas (89129) or Summerlin faces a late-night supply burst or a commercial retail center, restaurant, or HOA manager needs after-hours emergency leak repair to protect inventory and tenant suites, our 24/7 dispatch line connects you immediately with on-call Nevada licensed technicians.",
+          "Technicians arrive prepared to shut down affected risers, isolate multi-unit loops without shutting off entire buildings when valves allow, pinpoint hidden slab or ceiling splits acoustically, and present clear upfront written repair pricing before work begins."
+        ],
+        bulletPoints: [
+          "After-hours residential burst supply lines, failed water heaters & slab floods",
+          "Emergency commercial leak repair for offices, restaurants & HOA multi-unit buildings",
+          "24/7 combustible gas shutoff coordination & Southwest Gas red-tag pressure testing"
+        ]
       }
     ],
     faqs: [
       {
-        question: "Are technicians available 24/7 in Las Vegas for late-night water or gas emergencies?",
-        answer: "Yes. Our dispatch line at (725) 313-0108 and on-call contractor network operate 24 hours a day, 7 days a week, 365 days a year—including overnight emergencies, weekends, and holidays."
+        question: "Are technicians available 24/7 in Las Vegas for after-hours water, slab, or gas emergencies?",
+        answer: "Yes. Our dispatch line at (725) 313-0108 and on-call contractor network operate 24 hours a day, 7 days a week, 365 days a year—including after-hours residential emergencies, weekends, and holidays."
+      },
+      {
+        question: "Do you handle emergency commercial leak repair after hours in Las Vegas?",
+        answer: "Yes. Dispatched NSCB-licensed contractors respond 24/7 for commercial water mains, ceiling supply leaks, backflow failures, and restaurant or facility gas leak testing across metro Las Vegas."
       },
       {
         question: "Which Las Vegas areas do you cover for emergency service?",
@@ -843,16 +876,16 @@ export const sitePages: Record<string, PageContent> = {
     heroKicker: "Serving 89103, 89147, Rainbow Blvd & Flamingo Rd",
     heroSubheadline: "From established residential subdivisions to busy commercial corridors along Rainbow and Sahara, dispatched technicians provide non-invasive water, gas, slab, and swimming pool leak diagnostics across central Spring Valley.",
     directAnswer: "If you need leak detection in central Spring Valley, our dispatch desk connects you with local technicians experienced with local residential slab foundations, older copper piping, commercial strip malls, and backyard swimming pools. Call (725) 313-0108 for fast dispatch.",
-    featuredImage: "/images/hero_emergency_plumbing_1791566119640.webp",
-    imageAlt: "Technician performing leak detection in Spring Valley neighborhood",
-    imageCaption: "Rapid service response across Rainbow Blvd, Flamingo Rd, and surrounding Spring Valley neighborhoods.",
+    featuredImage: "/images/acoustic_meter_inspection.webp",
+    imageAlt: "Water meter and acoustic slab leak inspection in central Spring Valley NV 89103",
+    imageCaption: "Rapid acoustic, thermal, and meter-isolation diagnostics along Rainbow Blvd, Flamingo Rd, and Sahara Ave.",
     sections: [
       {
         heading: "Plumbing Infrastructure in Central Spring Valley",
         subheading: "Managing 1980s–2000s residential plumbing and pool systems",
         paragraphs: [
-          "Central Spring Valley features a dense mix of established single-family neighborhoods built predominantly between 1980 and 2005. Homes in this area often feature original copper water lines that have endured decades of hard Las Vegas water.",
-          "Dispatched specialists regularly resolve slab leaks under tile floors, hidden leaks behind drywall, aging swimming pool skimmer cracks, and underground gas lines serving pool heaters and kitchen ranges."
+          "Central Spring Valley features a dense mix of established single-family neighborhoods built predominantly between 1980 and 2005 along Rainbow Boulevard, Flamingo Road, Jones Boulevard, and West Sahara Avenue. Homes in this corridor often retain original Type M or Type L copper water lines that have endured decades of hard Las Vegas Valley water.",
+          "Dispatched specialists regularly resolve slab leaks under porcelain or travertine tile floors, hidden riser leaks behind laundry drywall, aging swimming pool skimmer throats, and underground gas lines serving backyard heaters and kitchen ranges."
         ]
       },
       {
@@ -860,7 +893,20 @@ export const sitePages: Record<string, PageContent> = {
         subheading: "Non-invasive diagnostics along Rainbow Blvd, Flamingo Rd & Tropicana Ave",
         paragraphs: [
           "Because many Spring Valley homes built in the late 1980s and 1990s have buried hot-water copper loops resting on cemented caliche shelves, spot patches alone can leave neighboring copper segments vulnerable. Acoustic listening and thermal imaging isolate the exact failure so contractors can advise transparently between a targeted spot fix and a permanent overhead PEX-A reroute.",
-          "We also verify post-repair meter stillness and supply NSCB-licensed invoices ready for LVVWD 50% leak credit filing."
+          "Technicians also verify post-repair curb meter stillness and supply NSCB-licensed invoices formatted for Las Vegas Valley Water District (LVVWD) 50% leak credit filing."
+        ]
+      },
+      {
+        heading: "Commercial Corridors, Strip Malls & Dual Pool-Domestic Meter Testing",
+        subheading: "Supporting Spring Valley storefronts, HOA townhomes, and residences",
+        paragraphs: [
+          "Beyond single-family subdivisions near Desert Breeze Park and Spring Valley Community Park, the Rainbow, Flamingo, and Spring Mountain corridors house dense commercial retail plazas, restaurants, and townhome HOAs. Multi-unit properties and restaurant suites often suffer from concealed slab runs, failed backflow assemblies, or after-hours hot-water recirculation line breaks.",
+          "Dispatched technicians isolate domestic meter branches from irrigation manifolds and swimming pool autofill lines during a single visit, ensuring property managers and homeowners receive an accurate map of every source of water or gas loss."
+        ],
+        bulletPoints: [
+          "Rainbow Blvd, Flamingo Rd, Sahara Ave & Decatur/Jones residential and commercial dispatch",
+          "LVVWD curb-meter zero-flow testing separating home supply from backyard pools",
+          "Restaurant & retail gas pressure-decay testing and Southwest Gas red-tag clearance"
         ]
       }
     ],
@@ -936,6 +982,19 @@ export const sitePages: Record<string, PageContent> = {
           "Homes bordering Lake Sahara and the Peccole Ranch greenbelts contend with mature root systems, poolside concrete decking, and moist subsurface soils that can mask early domestic main and pool-return leaks.",
           "Using submersible hydrophones, fluorescent dye testing around skimmer throats and light niches, and pressure-decay testing on autofill and return lines, dispatched specialists locate leaks while keeping your pool completely full."
         ]
+      },
+      {
+        heading: "1980s–1990s Copper Manifolds, Gas Pool Heaters & Greenbelt Irrigation Lines",
+        subheading: "Serving West Sahara Ave, Durango Dr, Desert Inn Rd & Grand Canyon Dr",
+        paragraphs: [
+          "Many original residences in The Lakes and Peccole Ranch combine late-1980s copper domestic manifolds with mature front-yard drip timers and gas-heated backyard spas. Root intrusion along Durango Drive and Sahara Avenue commonly pinches buried PVC yard mains, while thermal cycling stresses underground pool-heater gas lines.",
+          "Dispatched NSCB-licensed contractors bring nitrogen tracer gas, FLIR infrared cameras, and calibrated PPM combustible gas sniffers so waterfront and greenbelt properties resolve hidden leaks cleanly without tearing up mature trees or patio stone."
+        ],
+        bulletPoints: [
+          "Full-pool hydrophone and dye inspection without draining during summer heat",
+          "Peccole Ranch & Lake Sahara root-zone main line and drip irrigation tracing",
+          "Outdoor kitchen, fire pit & pool heater gas line leak pinpointing"
+        ]
       }
     ],
     faqs: [
@@ -991,9 +1050,9 @@ export const sitePages: Record<string, PageContent> = {
     heroKicker: "Discreet White-Glove Service • Guard-Gated Estate Dispatch",
     heroSubheadline: "Spanish Trail's custom luxury estates, championship golf course homes, and architectural infinity pools require skilled, discreet technicians equipped for complex multi-line plumbing systems.",
     directAnswer: "If you need leak detection in Spanish Trail, our dispatch network connects you directly with top-tier plumbing and leak detection contractors experienced with high-end estate plumbing, custom swimming pool hydraulics, large concrete slabs, and outdoor gas fire features. Call (725) 313-0108.",
-    featuredImage: "/images/slab_leak_inspection_1791566136409.webp",
-    imageAlt: "Technician servicing luxury estate pool in Spanish Trail Las Vegas",
-    imageCaption: "Specialized diagnostics for custom estate pools and expansive post-tension slab foundations.",
+    featuredImage: "/images/pool_backyard_leak_guide.webp",
+    imageAlt: "Custom estate swimming pool and post-tension slab leak inspection in Spanish Trail 89113",
+    imageCaption: "Discreet non-invasive diagnostics for custom estate pools and post-tension slabs in Spanish Trail.",
     sections: [
       {
         heading: "Complex Estate Plumbing in Spanish Trail",
@@ -1008,6 +1067,19 @@ export const sitePages: Record<string, PageContent> = {
         subheading: "Comprehensive diagnostics for multi-heater residences and resort pools",
         paragraphs: [
           "Large Spanish Trail estates frequently operate zoned domestic hot-water recirculation loops, dual water heaters, outdoor misting lines, and natural-gas fire features. When pressure drops occur, ultrasonic correlators and FLIR infrared cameras isolate the exact hot loop or patio riser without disturbing stone flooring or custom millwork."
+        ]
+      },
+      {
+        heading: "Architectural Courtyard Pools, Waterfalls & Guard-Gated Coordination",
+        subheading: "Serving Tropicana Ave, Rainbow Blvd & Spanish Trail Country Club enclaves",
+        paragraphs: [
+          "Custom rock waterfalls, negative-edge spillways, raised spas, and concealed courtyard autofill valves around Spanish Trail Country Club can lose dozens of gallons per hour without obvious puddles on tumbled travertine decking. Technicians isolate independent pump, return, and water-feature circuits acoustically and with dye without draining estate pools.",
+          "For post-tension concrete slabs, non-invasive marking allows property owners to evaluate targeted spot access versus clean overhead PEX-A re-routing to keep tension cables and interior marble untouched."
+        ],
+        bulletPoints: [
+          "Guard-gated security check-in and discreet floor/surface protection protocol",
+          "Waterfall, raised spa, skimmer & dual-pump pool circuit pressure isolation",
+          "Overhead PEX-A reroute options protecting imported stone, wood & post-tension cables"
         ]
       }
     ],
@@ -1064,9 +1136,9 @@ export const sitePages: Record<string, PageContent> = {
     heroKicker: "Serving 89135, 89148, The Ridges & Desert Foothills",
     heroSubheadline: "Bordering the scenic Spring Mountains, Summerlin South features premier residential neighborhoods, modern custom pools, and rocky caliche soil. Dispatched specialists solve complex leak challenges quickly.",
     directAnswer: "If you need leak detection in Summerlin South, our dispatch network connects you directly with local technicians equipped for modern residential plumbing, post-tension slabs, swimming pool return lines, and domestic gas systems. Call (725) 313-0108.",
-    featuredImage: "/images/water_heater_repair_1791566167061.webp",
-    imageAlt: "Technician inspecting pool and water lines in Summerlin South Nevada",
-    imageCaption: "Fast leak detection response across Summerlin South and West Las Vegas Valley.",
+    featuredImage: "/images/sprinkler_valve_leak_check.webp",
+    imageAlt: "Non-invasive irrigation main and residential valve leak inspection in Summerlin South NV",
+    imageCaption: "Precision acoustic and tracer-gas diagnostics across Summerlin South, The Ridges, and Desert Foothills.",
     sections: [
       {
         heading: "Caliche and Rock Formations in Summerlin South",
@@ -1081,6 +1153,19 @@ export const sitePages: Record<string, PageContent> = {
         subheading: "Managing elevated booster zone PSI and rocky caliche trenches",
         paragraphs: [
           "Higher elevation neighborhoods toward Red Rock Canyon and The Ridges receive boosted LVVWD delivery pressure that rapidly strains aging residential Pressure Reducing Valves (PRVs) and copper manifolds. Dispatched specialists check static PSI alongside acoustic and nitrogen tracer-gas testing across backyard pools, travertine decks, and concealed drip irrigation lines."
+        ]
+      },
+      {
+        heading: "Post-Tension Concrete Slabs, Custom Pools & Town Center Corridors",
+        subheading: "Serving Hualapai Way, Town Center Dr, Sahara Ave & Red Rock foothills",
+        paragraphs: [
+          "From custom estates in The Ridges and Mesa Village to family residences along Hualapai Way and Town Center Drive, Summerlin South homes rely heavily on post-tensioned slabs, multi-zone desert drip controllers, and heated infinity spas. High-elevation pressure surges combined with coarse gravel backfill mean a split drip lateral or hot-water pinhole can waste thousands of gallons before any surface moisture appears.",
+          "Dispatched specialists test indoor static PSI, isolate LVVWD curb meters from pool autofills, and pinpoint buried breaks non-invasively—giving homeowners clear documentation for both permanent repair and LVVWD high-bill credit review."
+        ],
+        bulletPoints: [
+          "Static PSI & Pressure Reducing Valve (PRV) audits for foothill booster zones",
+          "Nitrogen tracer-gas locating through decorative desert rock & travertine pavers",
+          "Non-invasive post-tension slab pinpointing protecting tensioned steel tendons"
         ]
       }
     ],
@@ -1155,6 +1240,19 @@ export const sitePages: Record<string, PageContent> = {
         paragraphs: [
           "Homes across Rhodes Ranch and Nevada Trails combine post-tension concrete slabs with high-demand backyard pools, heated spas, and desert drip manifolds. Unchecked pool autofill or sub-slab pinholes can trigger dramatic Tier-3 and Tier-4 LVVWD water bill spikes within one month.",
           "Dispatched specialists test pool hydraulics, indoor copper/PEX runs, and Southwest Gas heater risers on a single diagnostic visit."
+        ]
+      },
+      {
+        heading: "Durango, Warm Springs & Fort Apache Rapid Southwest Dispatch",
+        subheading: "Coordinated HOA gate access, irrigation valve leaks & PRV inspections",
+        paragraphs: [
+          "Along the Southwest growth corridors of South Durango Drive, Warm Springs Road, Fort Apache Road, and West Sunset Road, 2000s–2010s stucco homes commonly experience brittle PVC irrigation pressure-vacuum breakers, stuck pool autofill floats, and failing garage Pressure Reducing Valves.",
+          "Contractors dispatched to Rhodes Ranch coordinate security gate entry cleanly, verify static water pressure at the home, isolate every suspected circuit, and issue clear itemized repair estimates before work begins."
+        ],
+        bulletPoints: [
+          "Smooth guard-gated clearance for Rhodes Ranch & Southwest HOA communities",
+          "Autofill valve, main drain, skimmer & underground pool return diagnostics",
+          "LVVWD high-bill isolation distinguishing pool loss from irrigation & slab lines"
         ]
       }
     ],
@@ -1233,6 +1331,14 @@ export const sitePages: Record<string, PageContent> = {
         subheading: "Diagnosing 1990s copper manifolds and newer PEX residential developments",
         paragraphs: [
           "From 1990s copper-plumbed subdivisions near Cheyenne & Buffalo to newer master-planned blocks off Lone Mountain & Durango, Northwest Las Vegas homes face both mineral scaling and elevated delivery pressure. Dispatched technicians check static PSI, inspect yard main lines from the LVVWD curb box, and locate pool or spa pipe ruptures cleanly without trenching pavers."
+        ]
+      },
+      {
+        heading: "24/7 Dispatch from 3320 N Pioneer Way for Homes, Pools & Businesses",
+        subheading: "Fast local coverage across 89129, 89108, Smoke Ranch & Craig Rd",
+        paragraphs: [
+          "Coordinated from our Northwest Las Vegas office at 3320 N Pioneer Way, Las Vegas, NV 89129, dispatched NSCB-licensed technicians serve both single-family properties and commercial plazas along West Craig Road, Smoke Ranch Road, and North Rainbow Boulevard.",
+          "Whether an after-hours supply manifold bursts in a Lone Mountain garage, a hot-water slab line warms bedroom tile near Cheyenne, or a commercial gas line needs Southwest Gas red-tag pressure clearance, one call to (725) 313-0108 puts non-invasive diagnostics in motion 24/7."
         ]
       }
     ],
@@ -1313,6 +1419,14 @@ export const sitePages: Record<string, PageContent> = {
         paragraphs: [
           "Larger backyard footprints in Centennial Hills, Providence, and Skye Canyon pair custom pools and travertine decking with multi-zone desert irrigation timers. Dispatched technicians isolate pool return lines, autofill valves, and exterior PRV risers using hydrophone listening and tracer gas—pinpointing leaks cleanly without uprooting landscaping."
         ]
+      },
+      {
+        heading: "US-95 & CC-215 Beltway Corridor: Expansion, Booster PSI & Gas Lines",
+        subheading: "Serving Centennial Pkwy, Farm Rd, Elkhorn Rd & Kyle Canyon approaches",
+        paragraphs: [
+          "Because north-valley elevations along US-95 and the northern 215 Beltway rely on multi-stage LVVWD booster zones, worn Pressure Reducing Valves routinely allow nocturnal supply surges above 85 PSI—stressing PEX crimps, water heaters, and outdoor irrigation solenoids.",
+          "Technicians inspect static PSI, perform non-destructive ultrasonic and thermal slab scans, and certify gas lines serving outdoor kitchens and tankless heaters across 89131, 89149, and 89166."
+        ]
       }
     ],
     faqs: [
@@ -1391,6 +1505,14 @@ export const sitePages: Record<string, PageContent> = {
         paragraphs: [
           "Aging steel and thin-wall copper mains beneath historic Downtown Las Vegas lawns and paved alleys frequently develop slow pinholes along threaded couplings and curb meter tails. Likewise, commercial hospitality and restaurant operators along Fremont Street and Charleston Blvd rely on rapid manometer pressure-decay testing whenever Southwest Gas issues a safety lock."
         ]
+      },
+      {
+        heading: "Mid-Century Drainage, Multi-Unit Backflow & Surgical Access in 89101–89104",
+        subheading: "Preserving vintage architectural tile, terrazzo & active storefronts",
+        paragraphs: [
+          "Properties built between the 1940s and 1970s near Oakey Boulevard, Sahara Avenue, Maryland Parkway, and Alta Drive often hide supply manifolds beneath original terrazzo or concrete slabs without accessible intermediate shutoffs.",
+          "Dispatched specialists map concealed routes electronically before touching a surface—helping homeowners choose clean overhead PEX-A repiping or surgical spot access, while minimizing downtime for Downtown Las Vegas small businesses."
+        ]
       }
     ],
     faqs: [
@@ -1468,6 +1590,14 @@ export const sitePages: Record<string, PageContent> = {
         subheading: "Comprehensive South Las Vegas non-invasive water, pool & gas support",
         paragraphs: [
           "Whether tracing a leaking pool autofill line in Enterprise, isolating a pressurized riser in a Paradise multi-unit complex, or marking a sub-slab copper rupture in Silverado Ranch, dispatched NSCB-licensed specialists deliver surgical pinpointing and clean documentation for insurers and LVVWD."
+        ]
+      },
+      {
+        heading: "Eastern Ave, Warm Springs, Windmill & Blue Diamond Corridor Diagnostics",
+        subheading: "Fast 24/7 dispatch for South Valley HOAs, restaurants & residences",
+        paragraphs: [
+          "High-density residential and commercial corridors spanning Eastern Avenue, Warm Springs Road, Windmill Lane, South Las Vegas Boulevard, and Blue Diamond Road combine older 1980s–1990s apartments with modern 2000s+ stucco homes atop sulfate-heavy soils.",
+          "Dispatched contractors isolate domestic vs. irrigation branches cleanly at backflow assemblies or curb boxes, pinpoint under-slab copper corrosion acoustically, and provide code-compliant gas safety testing for both homeowners and commercial managers."
         ]
       }
     ],
@@ -1576,6 +1706,36 @@ export const sitePages: Record<string, PageContent> = {
         paragraphs: [
           "All repairs conform to Nevada State Contractors Board (NSCB) regulations and Clark County / City of Las Vegas plumbing codes. Post-repair static pressure testing verifies airtight and watertight integrity, with itemized repair documentation prepared for insurance or Las Vegas Valley Water District (LVVWD) credit review."
         ]
+      },
+      {
+        heading: "Diagnostic Equipment Selection: Matching the Right Sensor to Every Leak",
+        subheading: "How specialists combine acoustic, thermal, tracer-gas, hydrophone, and PPM instruments",
+        paragraphs: [
+          "No single device detects every leak in Las Vegas construction. Pressurized cold lines under concrete transmit clear acoustic vibration; slow hot-water leaks show sharp infrared temperature halos; dry PVC drip lines buried in desert gravel respond best to rising tracer gas; submerged pool shells require hydrophones and dye.",
+          "Dispatched specialists bring calibrated multi-instrument vans so they cross-verify the leak signal with two independent methods before marking an access point."
+        ],
+        bulletPoints: [
+          "Ultrasonic Acoustic Geophones: Ideal for pressurized domestic water & slab pinholes beneath concrete or tile",
+          "FLIR Thermal Infrared Cameras: Map heat dispersion & hidden moisture behind drywall, ceilings & under-slab hot loops",
+          "Nitrogen-Hydrogen Tracer Gas: Safely traces silent leaks under driveways, pavers, desert rock & caliche soil",
+          "Submersible Pool Hydrophones & Dye: Pinpoint skimmer, light-niche, main-drain & underground pool pipe leaks",
+          "Calibrated Electronic PPM Gas Sniffers & Manometers: Detect trace natural gas / propane parts-per-million & certify pressure holds"
+        ]
+      },
+      {
+        heading: "Questions to Ask Before Hiring a Leak Specialist in Las Vegas",
+        subheading: "Protecting your home, budget, and post-tension slab before work begins",
+        paragraphs: [
+          "Not every general plumber carries electronic slab or hydrophone equipment—and breaking open concrete without pinning down the leak first is the single biggest driver of unnecessary home repair costs in Clark County.",
+          "Before authorizing diagnostic or repair work on any Las Vegas property, verify these essentials with your servicing contractor:"
+        ],
+        bulletPoints: [
+          "Are they actively licensed & bonded with the Nevada State Contractors Board (verify at nscb.nv.gov)?",
+          "Do they locate acoustically or thermally first instead of cutting exploratory holes in drywall or concrete?",
+          "Is the diagnostic fee itemized separately or partially credited toward permanent repair?",
+          "For post-tension slabs, will they compare targeted spot patching against an overhead PEX-A bypass?",
+          "Does the final paid invoice clearly list leak location, repair date & licensed verification for LVVWD 50% leak credit?"
+        ]
       }
     ],
     faqs: [
@@ -1590,6 +1750,14 @@ export const sitePages: Record<string, PageContent> = {
       {
         question: "Are technicians licensed and insured for Las Vegas work?",
         answer: "Yes. Work is performed by independent licensed contractors complying with Nevada State Contractors Board (NSCB) standards and Las Vegas / Clark County municipal codes."
+      },
+      {
+        question: "Why use two diagnostic methods—like acoustic listening plus thermal imaging or tracer gas?",
+        answer: "Cross-verifying an acoustic sound spike with a thermal temperature signature or tracer-gas reading narrows the target zone to inches, protecting post-tension slab cables and designer tile from exploratory cutting."
+      },
+      {
+        question: "What documentation do I receive after the leak is fixed for LVVWD or home insurance?",
+        answer: "Servicing contractors issue an itemized invoice documenting the failed pipe location, corrective repair completed, contractor license details, and post-repair meter zero-flow verification."
       }
     ],
     relatedServices: [
@@ -1632,8 +1800,8 @@ export const sitePages: Record<string, PageContent> = {
     heroKicker: "Precision Non-Invasive Diagnostics • Serving Las Vegas, Nevada",
     heroSubheadline: "Coordinating 24/7 emergency water, gas, slab, yard-line, and swimming pool leak detection across Northwest Las Vegas (89129), Centennial Hills, Summerlin, Spring Valley, Downtown, and Enterprise.",
     directAnswer: "Las Vegas Leak Detection Services connects residential and commercial property owners in Las Vegas, Nevada with pre-screened, independent Nevada State Contractors Board (NSCB) licensed leak detection specialists. Coordinated 24/7 from our office at 3320 N Pioneer Way, Las Vegas, NV 89129, USA, our network matches Las Vegas calls with acoustic, thermal, tracer-gas, and hydrophone diagnostics. Call (725) 313-0108.",
-    featuredImage: "/images/hero_emergency_plumbing_1791566119640.webp",
-    imageAlt: "Las Vegas Leak Detection Services diagnostic equipment and technical standards",
+    featuredImage: "/images/desert_home_leak_guide.webp",
+    imageAlt: "Las Vegas Leak Detection Services diagnostic equipment and local residential standards",
     imageCaption: "Matching Las Vegas property owners 24/7 with NSCB-licensed acoustic and thermal leak specialists.",
     sections: [
       {
@@ -1657,6 +1825,14 @@ export const sitePages: Record<string, PageContent> = {
           "From our coordination office at 3320 N Pioneer Way, Las Vegas, NV 89129, USA, our intake desk routes urgent and scheduled inspections directly to qualified contractors serving Las Vegas.",
           "All servicing contractors are responsible for adhering to City of Las Vegas / Clark County building codes and providing transparent written quotes before repair work commences."
         ]
+      },
+      {
+        heading: "How Our Referral Network Protects Las Vegas Property Owners",
+        subheading: "Full contractor transparency, clear service scope & safety-first triage",
+        paragraphs: [
+          "As disclosed clearly on our Legal Disclaimer page, Las Vegas Leak Detection Services operates as a local referral and dispatch coordination hub—not a substitute for licensed trade execution. Every field inspection, pressure test, and pipe repair is carried out independently by qualified contractors holding active Nevada State Contractors Board (NSCB) standing and commercial liability coverage.",
+          "Consumers can confirm any dispatched contractor's license number, classification (such as C-1 Plumbing and Heating), and bond status at any time directly on nscb.nv.gov before authorizing repair work."
+        ]
       }
     ],
     faqs: [
@@ -1667,6 +1843,10 @@ export const sitePages: Record<string, PageContent> = {
       {
         question: "How can I verify a plumber's license in Las Vegas, Nevada?",
         answer: "You can verify any contractor's license and bond status through the official Nevada State Contractors Board public database at nscb.nv.gov."
+      },
+      {
+        question: "Is Las Vegas Leak Detection Services a direct plumbing company or a referral network?",
+        answer: "We operate as a local Las Vegas referral and 24/7 dispatch hub matching property owners with pre-screened, independent NSCB-licensed leak detection contractors across 89129 and metro Las Vegas."
       }
     ],
     relatedServices: [
@@ -2065,151 +2245,5 @@ export const sitePages: Record<string, PageContent> = {
       { name: "Centennial Hills (89131)", slug: "centennial-hills", context: "North valley hub." }
     ],
     schemaType: "WebPage"
-  },
-
-  // 19. SPRING VALLEY LEAK DETECTION: A DESERT HOMEOWNER'S GUIDE
-  "spring-valley-leak-detection-guide": {
-    slug: "spring-valley-leak-detection-guide",
-    urlPath: "/blog/spring-valley-leak-detection-guide/",
-    type: "about",
-    name: "Spring Valley Leak Detection: A Desert Homeowner’s Guide",
-    navTitle: "Desert Leak Guide",
-    metaTitle: "Spring Valley Leak Detection: A Desert Homeowner’s Guide",
-    metaDescription: "Rising water bill in Spring Valley, Las Vegas? Learn where desert homes hide leaks, what a pro visit involves, and pricing factors. Call (725) 313-0108.",
-    primaryKeyword: "Spring Valley leak detection guide",
-    secondaryKeywords: [
-      "desert home leak detection",
-      "Las Vegas slab leak cost",
-      "water bill spike Spring Valley NV",
-      "leak detection cost estimate"
-    ],
-    semanticEntities: [
-      "Spring Valley Nevada residential plumbing",
-      "Clark County caliche soil and slab leaks",
-      "Non-invasive ultrasonic acoustic diagnostics",
-      "Las Vegas Valley Water District high bill credits"
-    ],
-    h1: "Spring Valley Leak Detection: Finding Hidden Water Problems in a Desert Home",
-    heroKicker: "Desert Homeowner’s Guide • Spring Valley, NV",
-    heroSubheadline: "Practical advice on finding hidden water, slab, and gas leaks in Southern Nevada homes before structural damage and high bills occur.",
-    directAnswer: "Rising water bill in Spring Valley, Las Vegas? Learn where desert homes hide leaks, what a pro visit involves, and what shapes pricing. Call (725) 313-0108.",
-    sections: [
-      {
-        heading: "Why Desert Homes Hide Leaks So Well",
-        subheading: "Evaporative climate, slab foundations, and mineral-heavy hard water",
-        paragraphs: [
-          "Dry air and hot soil can make a leak harder to spot. Moisture evaporates quickly in Southern Nevada’s arid climate, so the telltale puddle or dark wall stain may never show up on the surface.",
-          "Add slab foundations, copper lines buried under poured concrete patios, and complex drip irrigation systems running underground through hard caliche, and a severe leak can quietly run for months with zero visible clues.",
-          "Furthermore, Clark County tap water has high mineral content (calcium and magnesium), leaving heavy mineral buildup that wears on copper pipe walls, valves, and solder fittings over time."
-        ],
-        bulletPoints: [
-          "Arid desert air accelerates evaporation, masking subsurface water pooling",
-          "Slab-on-grade foundations route pressurized lines directly beneath structural concrete",
-          "Hard water mineral scaling and caliche friction thin pipes from the inside out"
-        ]
-      },
-      {
-        heading: "Five Quick Checks You Can Do Today",
-        subheading: "Simple DIY tests to verify your plumbing system before calling",
-        paragraphs: [
-          "Before calling anyone, a few simple checks can tell you whether a leak is likely active on your property:"
-        ],
-        bulletPoints: [
-          "Run a water meter test: Turn off every tap, faucet, ice maker, and appliance, then watch your front yard meter. If the low-flow dial or digital indicator keeps moving, pressurized water is escaping somewhere on your property.",
-          "Try a toilet dye test: Place 4–5 drops of food coloring or a dye tablet in the toilet tank without flushing. Wait 15 minutes; if colored water seeps into the bowl, your flapper or fill valve is leaking silently.",
-          "Walk your irrigation zones: Check your yard while the timer is running. Soggy patches in desert gravel, geysers, bubbling emitter lines, or unusually weak spray heads often point to a broken underground lateral line.",
-          "Watch the pool level: Normal Las Vegas evaporation accounts for 1/4 to 1/2 inch per day. A drop that exceeds normal evaporation can signal a leak in the pool skimmer, return plumbing, or gunite shell.",
-          "Compare recent utility bills: A steady climb in CCFs or gallons on your Las Vegas Valley Water District (LVVWD) bill with no change in household habits is a strong hint of a subterranean rupture."
-        ]
-      },
-      {
-        heading: "What a Professional Visit Looks Like",
-        subheading: "Non-invasive electronic acoustic, thermal, and pressure decay diagnostic stages",
-        paragraphs: [
-          "A licensed technician usually begins with questions: when did your water bill change, and where have you noticed anything odd such as warm tiles, running water sounds, or damp baseboards? From there, the diagnostic work moves systematically through non-invasive stages:",
-          "1. Pressure Testing: Isolates whether the pressure drop is occurring on the potable cold supply, hot water recirculating loop, or dedicated irrigation lines.",
-          "2. Acoustic Listening: Electronic ground microphones and amplified listening discs pick up the faint ultrasonic frequency of water escaping a pinhole pipe breach beneath tile or concrete.",
-          "3. Thermal Imaging: High-resolution infrared cameras reveal subtle temperature differentials caused by concealed hot water slab leaks or moisture accumulation inside drywall cavities.",
-          "4. Tracer Gas or Camera Inspection: Non-toxic safe helium/nitrogen tracer gas or fiber-optic micro-cameras are deployed to trace stubborn, deeply buried lines."
-        ],
-        bulletPoints: [
-          "Non-invasive tools pinpoint the rupture within inches without exploratory trenching",
-          "Repairs require opening only a minimal, targeted patch rather than whole floors",
-          "You receive an audit-ready written diagnostic report for insurance and LVVWD credits"
-        ]
-      },
-      {
-        heading: "Water, Slab, or Gas: Knowing the Difference",
-        subheading: "Distinguishing potable, structural slab, and combustible gas line issues",
-        paragraphs: [
-          "Water leaks inside walls, under slabs, and in landscaping call for fundamentally different diagnostic equipment. Slab leaks sit beneath the concrete floor and often show up as localized warm spots underfoot, unexplained indoor humidity, or the sound of hissing water at night.",
-          "Gas is a separate, critical life-safety matter entirely. Larger commercial properties and multi-unit complexes frequently hire specialized gas leak survey companies to inspect every line and document the findings with calibrated parts-per-million (PPM) sensors.",
-          "EMERGENCY GAS PROTOCOL: If you ever smell rotten eggs (mercaptan) or hear loud hissing near a gas furnace, water heater, or meter, leave the building immediately on foot. Do not use light switches, phones, or garage door openers. Call Southwest Gas at (877) 860-6020 or 911 from outside, then call our licensed gas testing team for code-compliant pressure testing."
-        ],
-        bulletPoints: [
-          "Slab leaks create warm floor tiles, sound of rushing water, and foundation dampness",
-          "Combustible gas leaks require immediate evacuation and emergency notification"
-        ]
-      },
-      {
-        heading: "Understanding the Price Tag & Leak Detection Cost Factors",
-        subheading: "Access, scope, diagnostic equipment, and insurance report inclusions",
-        paragraphs: [
-          "Most homeowners start with one question: how much does leak detection cost? There’s no single flat number because no two Spring Valley houses or plumbing layouts are alike. Leak detection costs generally follow how complicated the physical search is. A quick diagnostic check on an exposed fixture line is a small, straightforward job, while tracing a concealed line under a finished post-tension slab takes specialized acoustic gear and technician time.",
-          "Key factors that move the price include:",
-          "• Access: Slab leak detection cost rises when pipes sit beneath thick structural concrete, hardwood flooring, or imported stone tile.",
-          "• Scope: Gas leak detection cost depends on property square footage, pipe length, and how many appliance drops require pressure decay isolation.",
-          "• Time & Depth: Leak locating cost grows when irrigation lines are buried deep in rocky caliche soil or run beneath paved driveways.",
-          "Always ask for a written leak detection cost estimate before work begins. Find out what the cost of leak detection includes, such as an itemized diagnostic report for your homeowners insurance, and whether surgical repairs or pipe reroutes are billed separately. Before approving any cost for leak detection, ask the technician to walk you through each line item.",
-          "Whatever the initial leak detection cost turns out to be, finding and isolating a leak early is almost always thousands of dollars cheaper than repairing catastrophic sub-slab foundation shifting or black mold damage later."
-        ],
-        bulletPoints: [
-          "Surgical acoustic detection saves thousands compared to exploratory demolition",
-          "Reputable providers provide written upfront estimates before beginning work",
-          "Detailed diagnostic reports can be submitted to LVVWD for 50% leak bill credits"
-        ]
-      },
-      {
-        heading: "A Note for Landlords and Property Managers",
-        subheading: "Protecting tenants, mitigating mold liabilities, and securing utility rebates",
-        paragraphs: [
-          "Rental property owners and HOA managers in Spring Valley have extra reasons to act fast: tenant comfort, water-damage liability, and escalating turnover costs.",
-          "Documented findings and digital pressure decay logs from a licensed professional visit make insurance claim conversations, LVVWD high bill adjustments, and contractor scheduling much smoother and dispute-free."
-        ],
-        bulletPoints: [
-          "Written inspection certificates satisfy tenant habitability requirements",
-          "Immediate response prevents expensive drywall mold remediation disputes"
-        ]
-      }
-    ],
-    faqs: [
-      {
-        question: "How long does a professional leak detection visit take?",
-        answer: "Many standard residential inspections take between 1 to 3 hours, depending on the property size, number of plumbing fixtures, and how stubborn the underground leak is."
-      },
-      {
-        question: "Will walls or floors be opened during the detection process?",
-        answer: "No. Professional leak detection is 100% non-invasive. Acoustic listening discs, infrared thermal imaging, and pressure decay gauges locate the leak through floors and drywall. Only the confirmed spot needs to be opened for the actual repair."
-      },
-      {
-        question: "Does homeowners insurance help cover the cost?",
-        answer: "Many Nevada homeowners policies cover resulting water damage repairs and access to tear out and replace flooring for a covered plumbing peril, though policies vary. Always request an itemized diagnostic report to submit to your insurer."
-      },
-      {
-        question: "What should I do before the technician arrives at my Spring Valley home?",
-        answer: "Secure all pets, ensure unobstructed access to the main water shutoff valve (garage or front hose bib) and the front yard street water meter box, and have a copy of your recent LVVWD water bill handy."
-      }
-    ],
-    relatedServices: [
-      { title: "Slab Leak Detection & Repair", slug: "slab-leak-detection", description: "Sub-concrete copper pipe locating without floor tear-out." },
-      { title: "Water Leak Detection & Repair", slug: "water-leak-detection", description: "Potable supply line and acoustic pinhole tracing." },
-      { title: "Gas Leak Detection & Repair", slug: "gas-leak-detection", description: "Emergency combustible gas sniffing and safety testing." }
-    ],
-    relatedLocations: [
-      { name: "Spring Valley Core (89103)", slug: "spring-valley-center", context: "Rapid 30-min dispatch." },
-      { name: "The Lakes (89117)", slug: "the-lakes", context: "Desert community plumbing." },
-      { name: "Spanish Trail (89113)", slug: "spanish-trail", context: "Estate home slab diagnostics." }
-    ],
-    schemaType: "TechArticle"
   }
 };

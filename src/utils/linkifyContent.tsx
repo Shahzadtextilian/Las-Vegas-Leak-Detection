@@ -13,9 +13,13 @@ const LINK_RULES: LinkRule[] = [
   // Core Service Pillars
   { phrase: 'swimming pool leak detection', targetSlug: 'pool-leak-detection', href: '/pool-leak-detection/' },
   { phrase: 'water leak detection', targetSlug: 'water-leak-detection', href: '/water-leak-detection/' },
+  { phrase: 'water leak repair', targetSlug: 'water-leak-detection', href: '/water-leak-detection/' },
   { phrase: 'slab leak detection', targetSlug: 'slab-leak-detection', href: '/slab-leak-detection/' },
+  { phrase: 'slab leak repair', targetSlug: 'slab-leak-detection', href: '/slab-leak-detection/' },
   { phrase: 'pool leak detection', targetSlug: 'pool-leak-detection', href: '/pool-leak-detection/' },
+  { phrase: 'pool leak repair', targetSlug: 'pool-leak-detection', href: '/pool-leak-detection/' },
   { phrase: 'gas leak detection', targetSlug: 'gas-leak-detection', href: '/gas-leak-detection/' },
+  { phrase: 'gas leak repair', targetSlug: 'gas-leak-detection', href: '/gas-leak-detection/' },
   { phrase: 'underground leak detection', targetSlug: 'underground-leak-detection', href: '/underground-leak-detection/' },
   { phrase: 'emergency leak repair', targetSlug: 'emergency-leak-repair', href: '/emergency-leak-repair/' },
 

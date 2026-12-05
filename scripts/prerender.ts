@@ -208,6 +208,7 @@ const redirectAliases: { from: string; to: string }[] = [
   { from: 'mesquite', to: '/las-vegas/' },
   { from: 'boulder-city', to: '/las-vegas/' },
   { from: 'elko-rural-nevada', to: '/las-vegas/' },
+  { from: 'spring-valley-leak-detection-guide', to: '/blog/spring-valley-leak-detection-guide/' },
 ];
 
 for (const alias of redirectAliases) {
@@ -273,7 +274,6 @@ notFoundHtml = notFoundHtml.replace(
   `<div id="root">${notFoundBody}</div>`
 );
 fs.writeFileSync(path.join(distDir, '404.html'), notFoundHtml, 'utf8');
-fs.writeFileSync(path.join(distDir, '404/index.html') ? path.join(distDir, '404.html') : '', notFoundHtml, 'utf8');
 const notFoundDir = path.join(distDir, '404');
 fs.mkdirSync(notFoundDir, { recursive: true });
 fs.writeFileSync(path.join(notFoundDir, 'index.html'), notFoundHtml, 'utf8');

@@ -81,7 +81,7 @@ export default function App({ initialSlug }: AppProps) {
   // Resolve page content
   const getActivePage = (): PageContent => {
     if (isBlogRoute) {
-      return sitePages['spring-valley-leak-detection-guide'] || sitePages['blog'] || sitePages['home'];
+      return sitePages['blog'] || sitePages['home'];
     }
     if (currentSlug === 'how-it-works') {
       return sitePages['how-it-works'] || sitePages['about'] || sitePages['home'];

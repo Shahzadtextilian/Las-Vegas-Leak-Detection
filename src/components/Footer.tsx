@@ -74,9 +74,9 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
 
           {/* Column 2: Leak Detection Services */}
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-100 mb-4 font-display">
+            <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-100 mb-4 font-display">
               Target Leak Services
-            </h4>
+            </h2>
             <ul className="space-y-2.5 text-sm">
               <li>
                 <a
@@ -137,9 +137,9 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
 
           {/* Column 3: Las Vegas Areas Served */}
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-100 mb-4 font-display">
+            <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-100 mb-4 font-display">
               Las Vegas Areas
-            </h4>
+            </h2>
             <ul className="space-y-2 text-sm">
               <li>
                 <a
@@ -156,7 +156,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   onClick={(e) => { e.preventDefault(); onNavigate('centennial-hills'); }}
                   className="hover:text-white transition-colors"
                 >
-                  Centennial Hills (89131 / 89149)
+                  Centennial Hills (89131)
                 </a>
               </li>
               <li>
@@ -165,7 +165,16 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   onClick={(e) => { e.preventDefault(); onNavigate('summerlin-south'); }}
                   className="hover:text-white transition-colors"
                 >
-                  Summerlin South &amp; The Lakes
+                  Summerlin South (89135)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/the-lakes/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('the-lakes'); }}
+                  className="hover:text-white transition-colors"
+                >
+                  The Lakes &amp; Peccole (89117)
                 </a>
               </li>
               <li>
@@ -174,7 +183,34 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   onClick={(e) => { e.preventDefault(); onNavigate('spring-valley-center'); }}
                   className="hover:text-white transition-colors"
                 >
-                  Spring Valley &amp; Spanish Trail
+                  Spring Valley Core (89103)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/spanish-trail/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('spanish-trail'); }}
+                  className="hover:text-white transition-colors"
+                >
+                  Spanish Trail (89113)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/rhodes-ranch/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('rhodes-ranch'); }}
+                  className="hover:text-white transition-colors"
+                >
+                  Rhodes Ranch (89148)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/paradise-enterprise/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('paradise-enterprise'); }}
+                  className="hover:text-white transition-colors"
+                >
+                  Paradise &amp; Enterprise (89123)
                 </a>
               </li>
               <li>
@@ -183,7 +219,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   onClick={(e) => { e.preventDefault(); onNavigate('downtown-las-vegas'); }}
                   className="hover:text-white transition-colors"
                 >
-                  Downtown &amp; Paradise (89101)
+                  Downtown Las Vegas (89101)
                 </a>
               </li>
             </ul>
@@ -191,9 +227,9 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
 
           {/* Column 4: Company & Knowledge Base */}
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-100 mb-4 font-display">
+            <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-100 mb-4 font-display">
               Company &amp; Guides
-            </h4>
+            </h2>
             <ul className="space-y-2.5 text-sm">
               <li>
                 <a

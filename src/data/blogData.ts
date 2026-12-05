@@ -76,9 +76,10 @@ export const BLOG_POSTS: BlogPost[] = [
     author: 'Las Vegas Leak Detection Diagnostic Team',
     authorRole: 'Master Leak Specialists',
     featuredImage: '/images/slab_leak_inspection_1791566136409.webp',
+    featuredImageAlt: 'Technician scanning ceramic tile floor with acoustic ground microphone and FLIR thermal camera for Las Vegas slab leak',
     tags: ['Slab Leak', 'Foundation', 'Las Vegas Plumbing', 'Caliche Soil'],
     content: {
-      introduction: 'In Spring Valley and the Las Vegas Valley, most single-family residences are built directly on concrete slab-on-grade foundations. Pressurized hot and cold potable copper water lines are routed beneath the concrete slab before emerging at fixtures. When these lines develop leaks, the symptoms can remain hidden for weeks until severe damage occurs.',
+      introduction: 'Across the Las Vegas Valley—from Northwest Las Vegas and Summerlin to Spring Valley and Paradise—most single-family residences sit directly on concrete slab-on-grade or post-tension foundations. Pressurized hot and cold potable copper water lines run beneath the concrete slab before emerging at fixtures. When these lines develop leaks, the symptoms can remain hidden for weeks until severe damage occurs.',
       sections: [
         {
           heading: '1. Unexplained Warm or Hot Spots on Flooring',
@@ -118,9 +119,16 @@ export const BLOG_POSTS: BlogPost[] = [
             'When a significant line rupture occurs underneath the slab, hydraulic line pressure drops across downstream fixtures. You may notice sluggish shower spray or faucets taking twice as long to fill a basin.',
             'Professional non-invasive acoustic listening discs and ultrasonic sensors can isolate the exact location of the pipe rupture within inches without destructive exploratory jackhammering.'
           ]
+        },
+        {
+          heading: '6. Post-Tension Slab Risk & Next Step: Acoustic Pinpointing vs. PEX Re-Route',
+          body: [
+            'Because many homes in Las Vegas, Summerlin, and Northwest Las Vegas sit on post-tensioned slabs laced with steel cables carrying tens of thousands of pounds of tension, blindly breaking concrete risks severe structural damage.',
+            'Request non-invasive acoustic ground microphones and FLIR thermal imaging first to pinpoint the leak cleanly. Depending on pipe age, an NSCB-licensed contractor can then quote a surgical spot repair or an overhead PEX re-route that bypasses under-slab copper permanently.'
+          ]
         }
       ],
-      conclusion: 'If you recognize any of these symptoms in your Las Vegas or Spring Valley property, shut off your main water valve and call Las Vegas Leak Detection Services immediately at (725) 313-0108 for non-invasive acoustic localization and same-day repair.',
+      conclusion: 'If you recognize any of these symptoms in your Las Vegas property, shut off your main water valve and call Las Vegas Leak Detection Services immediately at (725) 313-0108 for non-invasive acoustic localization and same-day slab leak repair.',
       faqs: [
         {
           question: 'Why does a slab leak make my Las Vegas tile floor feel warm?',
@@ -150,6 +158,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: 'Las Vegas Leak Detection Diagnostic Team',
     authorRole: 'Pool Hydraulics Specialist',
     featuredImage: '/images/pool_leak_detection_1791567711591.webp',
+    featuredImageAlt: 'Pool leak detection technician testing skimmer throat with underwater dye syringe in Las Vegas backyard pool',
     tags: ['Pool Leak Detection', 'Bucket Test', 'Evaporation', 'Las Vegas Pools'],
     content: {
       introduction: 'During Southern Nevada summers, intense dry desert winds and ambient temperatures exceeding 105°F cause rapid swimming pool evaporation. Homeowners often wonder: is my pool water drop normal evaporation, or do I have a crack in my pool plumbing or shell? The simple 24-Hour Bucket Test provides the answer.',
@@ -214,6 +223,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: 'Las Vegas Leak Detection Diagnostic Team',
     authorRole: 'Certified Gas Piping Inspector',
     featuredImage: '/images/gas_leak_detection_1791567732913.webp',
+    featuredImageAlt: 'Gas technician testing residential natural gas regulator and meter union with electronic PPM detector in Las Vegas',
     tags: ['Gas Leak', 'Home Safety', 'Southwest Gas', 'Emergency Protocol'],
     content: {
       introduction: 'Natural gas is naturally colorless and odorless. For safety, utility suppliers infuse mercaptan—a harmless chemical additive that produces a distinct, pungent sulfur or rotten-egg odor—so leaks can be detected quickly before dangerous gas accumulation creates an explosion hazard.',
@@ -232,21 +242,28 @@ export const BLOG_POSTS: BlogPost[] = [
           ]
         },
         {
-          heading: 'Shutting Off the Main Gas Meter (If Safe)',
+          heading: 'Shutting Off the Main Gas Meter (Only If Safe Outdoors)',
           body: [
-            'If the gas meter is located outdoors and you can safely access it without entering an odor-filled room, use an adjustable crescent wrench to turn the gas valve perpendicular (90 degrees) to the pipe. This shuts off the flow of natural gas to the entire property.',
+            'If the gas meter is located outdoors and you can safely access it without entering an odor-filled room or risking a spark, use a non-sparking wrench to turn the gas shutoff valve perpendicular (90 degrees) to the pipe. When in doubt, do not delay evacuation—leave immediately and wait for Southwest Gas or first responders.',
             'Once shut off, never attempt to turn the gas back on yourself. Gas lines must undergo pressure decay testing by a certified technician before service restoration.'
+          ]
+        },
+        {
+          heading: 'Who Checks & Pays for Gas Leaks in Las Vegas (Utility vs. House Line)',
+          body: [
+            'When you call Southwest Gas for a rotten-egg smell from a safe outdoor location, utility technicians check for natural gas hazards and lock/red-tag the meter if a drop is detected—at no fee for the safety investigation. Utility crews repair leaks on the street service side up to the meter.',
+            'Any leak downstream of the meter—including indoor black iron or CSST lines, garage water heaters, attic furnaces, and buried backyard risers to BBQ islands or pool heaters—is the property owner’s responsibility and requires an NSCB C-1 licensed contractor for pinpoint sniffing, code repair, and pressure certification.'
           ]
         },
         {
           heading: 'How Technicians Pinpoint and Repair Combustible Gas Leaks',
           body: [
-            'Dispatched technicians utilize sensitive electronic combustible gas sniffers calibrated in parts per million (PPM), bubble leak detection solutions, and digital manometer pressure gauges.',
-            'Once the compromised pipe joint, rusted black iron nipple, or damaged appliance flex line is identified, technicians perform code-compliant repairs and full pressure tests before safely restoring gas flow.'
+            'Dispatched technicians utilize sensitive electronic combustible gas sniffers calibrated in parts per million (PPM) and digital manometer pressure-decay gauges to trace leaks inside attics, walls, and underground patio lines.',
+            'Once the compromised pipe joint, rusted black iron nipple, or damaged appliance flex line is identified, technicians perform code-compliant repairs, coordinate municipal green-tag inspection if required, and clear the path for Southwest Gas to restore service safely.'
           ]
         }
       ],
-      conclusion: 'For gas leak emergencies in Las Vegas, evacuate immediately and call 911 or Southwest Gas from outside, then call Las Vegas Leak Detection Services 24/7 at (725) 313-0108 for code-compliant gas line testing and repair.',
+      conclusion: 'For gas leak emergencies in Las Vegas, evacuate immediately and call 911 or Southwest Gas at (877) 860-6020 from outside, then call Las Vegas Leak Detection Services 24/7 at (725) 313-0108 for licensed gas leak detection and code-compliant gas line repair.',
       faqs: [
         {
           question: 'Why should I avoid flipping light switches if I smell natural gas?',
@@ -275,16 +292,17 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt: 'Understand Las Vegas & Spring Valley desert geology and how dense caliche layers and hard water trigger subterranean plumbing failures.',
     author: 'Las Vegas Leak Detection Diagnostic Team',
     authorRole: 'Geological Plumbing Consultant',
-    featuredImage: '/images/drain_hydro_jetting_1791566153107.webp',
+    featuredImage: '/images/sprinkler_valve_leak_check.webp',
+    featuredImageAlt: 'Technician checking desert soil yard line and irrigation valve box in Las Vegas',
     tags: ['Caliche Soil', 'Clark County', 'Hard Water', 'Pipe Corrosion'],
     content: {
-      introduction: 'Homeowners in Spring Valley and the Las Vegas Valley experience pipe leaks at rates noticeably higher than national averages. The primary culprit is not defective plumbing—it is the brutal combination of dense subterranean caliche rock, alkaline desert soils, and high mineral content in Lake Mead tap water.',
+      introduction: 'Homeowners across the Las Vegas Valley—including Northwest Las Vegas, Centennial Hills, Summerlin, and Spring Valley—experience pipe leaks at rates noticeably higher than national averages. The primary culprit is not defective plumbing—it is the brutal combination of dense subterranean caliche rock, alkaline desert soils, and high mineral content in Lake Mead tap water.',
       sections: [
         {
           heading: 'What is Caliche and How Does it Crush Underground Pipes?',
           body: [
             'Caliche is a sedimentary rock layer formed when calcium carbonate cements desert gravel, sand, and clay into an impenetrable rock matrix as hard as concrete.',
-            'When single-family homes were constructed across Spring Valley in the 1980s, 1990s, and 2000s, copper water supply lines were laid in shallow foundation trenches directly against sharp caliche shelves.',
+            'When single-family homes were constructed across Las Vegas in the 1980s, 1990s, and 2000s, copper water supply lines were laid in shallow foundation trenches directly against sharp caliche shelves.',
             'As water flows through pipes and thermal expansion causes the metal to expand and contract, the copper repeatedly rubs against immovable caliche stone until friction wears away the pipe wall, creating a pinpoint rupture.'
           ]
         },
@@ -300,14 +318,21 @@ export const BLOG_POSTS: BlogPost[] = [
           ]
         },
         {
+          heading: 'High Booster Pressure (PRV Wear) & Underground Yard Pipe Shifts',
+          body: [
+            'Elevation changes across Las Vegas booster zones push street delivery pressure above 80–110 PSI in foothills neighborhoods. When a home Pressure Reducing Valve (PRV) fails, excess hydraulic shock accelerates both under-slab copper fatigue and underground Schedule-40 PVC irrigation splits.',
+            'Monitoring static pressure at a hose bib (targeting 55–65 PSI) protects copper manifolds, PEX transitions, water heaters, and backyard pool autofills.'
+          ]
+        },
+        {
           heading: 'Modern Solutions: Non-Invasive Reroutes vs. Direct Repairs',
           body: [
             'Rather than jackhammering through structural concrete slabs to patch a weak copper line that may leak again months later, modern leak technicians frequently recommend an overhead PEX reroute.',
-            'By threading durable, corrosion-proof PEX tubing through ceiling and attic cavities, technicians bypass the compromised subterranean pipe entirely, providing a permanent solution that caliche rock can never damage again.'
+            'By threading durable, corrosion-proof PEX-A tubing through ceiling and attic cavities, technicians bypass the compromised subterranean pipe entirely, providing a permanent solution that caliche rock can never damage again.'
           ]
         }
       ],
-      conclusion: 'If your Las Vegas home is over 15 years old and you suspect an underground line leak, call Las Vegas Leak Detection Services at (725) 313-0108 to diagnose your system and discuss durable overhead PEX reroute options.',
+      conclusion: 'If your Las Vegas home is over 15 years old and you suspect an underground line or slab leak, call Las Vegas Leak Detection Services at (725) 313-0108 to diagnose your system and discuss durable overhead PEX reroute options.',
       faqs: [
         {
           question: 'How hard is Las Vegas municipal tap water from Lake Mead?',
@@ -331,45 +356,53 @@ export const BLOG_POSTS: BlogPost[] = [
     metaTitle: 'How to Read Your Las Vegas Water Meter for Leaks',
     category: 'Prevention & Tips',
     date: 'September 20, 2026',
-    readTime: '4 min read',
+    readTime: '5 min read',
     metaDescription: 'Use your front yard LVVWD water meter box to test your home plumbing system for hidden indoor, slab, or yard leaks in under 15 minutes.',
     excerpt: 'Use your front yard LVVWD water meter box to test your home plumbing system for hidden indoor, slab, or yard leaks in under 15 minutes.',
     author: 'Las Vegas Leak Detection Diagnostic Team',
     authorRole: 'Water Conservation Specialist',
-    featuredImage: '/images/diagnostic_tech_1791662650738.webp',
+    featuredImage: '/images/acoustic_meter_inspection.webp',
+    featuredImageAlt: 'Technician checking water meter pressure and acoustic leak sensor on residential supply line in Las Vegas',
     tags: ['Water Meter', 'LVVWD', 'Leak Prevention', 'Water Conservation'],
     content: {
-      introduction: 'Your municipal water meter is an incredibly precise diagnostic tool. Because every drop of pressurized water entering your property passes through this meter, you can verify whether water is silently leaking anywhere inside your walls, under your slab, or across your yard in just a few minutes.',
+      introduction: 'Your municipal LVVWD water meter is an incredibly precise diagnostic tool. Because every drop of pressurized water entering your property passes through this meter, you can verify whether water is silently leaking anywhere inside your walls, under your slab, or across your yard in just a few minutes.',
       sections: [
         {
-          heading: 'Locating Your Meter Box',
+          heading: 'Locating Your LVVWD Meter Box',
           body: [
-            'In Spring Valley, your water meter is located inside a concrete or plastic ground box near the sidewalk or curb in your front yard.',
-            'Use a screwdriver or meter key to carefully lift the lid (watch for spiders or debris). Wipe away any dust on the glass meter face.'
+            'In Las Vegas, your municipal water meter sits inside a concrete or plastic ground box near the sidewalk or curb in your front yard.',
+            'Use a screwdriver or meter key to carefully lift the lid (watch for spiders or debris). Wipe away any dust on the glass meter face—and shine a flashlight on digital LCD registers to wake the solar-assisted display.'
           ]
         },
         {
           heading: 'The 15-Minute Zero-Consumption Test',
           body: [
-            'Step 1: Ensure absolutely no water is being used inside or outside your property. Turn off all faucets, washing machines, dishwashers, and pool autofills.',
-            'Step 2: Look at the meter face. Modern digital meters have a small triangular or star-shaped low-flow indicator (or a digital dripping faucet icon). If this indicator is spinning or flashing even slightly, water is moving through the meter.',
-            'Step 3: For older mechanical dials, write down the exact reading numbers, wait 15 to 20 minutes without using any water, and recheck. If the numbers increased, you have a leak.'
+            'Step 1: Ensure absolutely no water is being used inside or outside your property. Turn off all faucets, washing machines, dishwashers, reverse-osmosis filters, ice makers, and pool autofill valves.',
+            'Step 2: Look at the meter face. Newer LVVWD ultrasonic digital meters display active flow rate (GPM) plus a tiny faucet/plus icon if continuous flow persists over 24 hours. Mechanical dial meters have a small triangular or star-shaped low-flow indicator. If that triangle spins or the digital GPM readout shows non-zero flow, water is leaking.',
+            'Step 3: Write down the full odometer reading, wait 15 to 20 minutes with zero water use, and recheck. Even a 0.1 cubic foot gain (~0.75 gallons in 15 minutes) equals over 70 gallons wasted daily.'
           ],
           keyTakeaways: [
-            'A spinning low-flow indicator with all faucets off proves an active leak',
+            'A spinning low-flow indicator or active GPM readout with all taps off confirms a leak',
             'Shutting off your main house shutoff valve isolates whether the leak is inside or in the yard supply line'
           ]
         },
         {
-          heading: 'Isolating the Yard Main vs. Interior Plumbing',
+          heading: 'Isolating the Yard Main vs. Interior Slab & Toilets',
           body: [
-            'To find out if the leak is between the meter and the house (the main yard line) or inside the home: turn off the main house water shutoff valve (usually located in the garage or near the front hose bib).',
-            'Check the meter again. If the indicator STOPPED spinning, the leak is INSIDE the house (slab leak, toilet flapper, pipe pinhole).',
-            'If the indicator is STILL spinning with the house valve closed, the leak is located UNDERGROUND in your yard between the city meter and your home.'
+            'To pinpoint which side of your plumbing is leaking: shut off the main house water shutoff valve (usually located in the garage or near the front hose bib). Wait 60 seconds for line pressure to equalize.',
+            'Check the meter again. If the indicator STOPPED moving completely, the leak is INSIDE the house (toilet flapper, slab leak, wall pipe pinhole, or water softener bypass). Turn off toilet angle stops one by one to rule out silent toilet tank leaks.',
+            'If the meter indicator is STILL moving with the house main valve tightly closed, the leak is located UNDERGROUND in your yard supply line or irrigation tee between the street curb meter and your home.'
+          ]
+        },
+        {
+          heading: 'What to Do Once Your Meter Confirms a Leak',
+          body: [
+            'Document a photo or short video of your spinning meter and record your meter reading before shutting off the main valve if water is leaking indoors. Avoid breaking concrete slabs or trenching desert rock until non-invasive acoustic sensors or nitrogen tracer gas mark the exact rupture coordinate.',
+            'Once repaired by an NSCB-licensed contractor, check your meter again to verify zero-flow and save your itemized invoice to apply for an LVVWD leak credit on your high water bill.'
           ]
         }
       ],
-      conclusion: 'Whether your leak is buried in your front yard or hidden beneath your slab foundation in Las Vegas, our non-invasive acoustic locators can find it quickly. Call Las Vegas Leak Detection Services at (725) 313-0108 for emergency diagnostics.',
+      conclusion: 'Whether your leak is buried in your front yard or hidden beneath your slab foundation in Las Vegas, our non-invasive acoustic locators pinpoint it cleanly. Call Las Vegas Leak Detection Services at (725) 313-0108 for same-day water leak detection or underground leak detection.',
       faqs: [
         {
           question: 'What does a flashing faucet icon on an LVVWD digital water meter mean?',
@@ -395,6 +428,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: 'Las Vegas Leak Detection Diagnostic Team',
     authorRole: 'Utility Billing & Leak Specialist',
     featuredImage: '/images/diagnostic_tech_1791662650738.webp',
+    featuredImageAlt: 'Technician reviewing LVVWD water consumption data and digital pressure readings in Las Vegas',
     tags: ['LVVWD Leak Credit', 'High Water Bill', 'Water Rebate', 'Las Vegas Plumbing'],
     content: {
       introduction: 'Opening a monthly Las Vegas Valley Water District (LVVWD) bill to discover charges of $600, $1,200, or even $3,000 is a homeowner’s nightmare. In Clark County, tiered conservation water rates penalize high consumption severely. Fortunately, the LVVWD provides an official Leak Credit Adjustment Policy that can refund or credit up to 50% of the excessive water charges—provided you follow the correct verification and licensed contractor documentation procedure.',
@@ -427,34 +461,33 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           heading: '3. Step-by-Step Procedure to Claim Your Leak Credit',
           body: [
-            'Step 1: Stop the water loss immediately by locating and repairing the leak. Call a licensed non-invasive leak specialist at (725) 313-0108 to pinpoint the exact breach without destructive exploratory excavation.',
+            'Step 1: Stop the water loss immediately by locating and repairing the leak. Call (725) 313-0108 to connect with an NSCB-licensed leak specialist who pinpoints the exact breach without destructive exploratory excavation.',
             'Step 2: Verify zero-flow on your water meter. Once the repair is complete, examine the low-flow dial or digital LCD on your street meter to ensure all continuous flow has completely ceased.',
             'Step 3: Secure an official Itemized Diagnostic & Repair Invoice. The invoice must clearly state the date of repair, property address, physical location of the rupture (e.g. sub-slab hot supply line, main yard line, irrigation manifold), and the contractor’s active Nevada State Contractors Board (NSCB) license number.',
             'Step 4: Submit the Adjustment Request Form via the LVVWD online customer portal (lvvwd.com) or by calling customer service at (702) 870-4194. Upload digital copies of your contractor invoice and repair photos.'
           ]
         },
         {
-          heading: '4. What Documentation Does LVVWD Require on Contractor Invoices?',
+          heading: '4. What Documentation Does LVVWD Require & Why Claims Get Denied',
           body: [
-            'The number one reason LVVWD denies leak credit applications is inadequate or incomplete documentation. Hand-written receipts or generic handyman invoices that lack specific diagnostic details are routinely rejected.',
-            'Las Vegas Leak Detection Services contractors provide dedicated, standardized LVVWD Compliance Reports that include: Nevada State Contractors Board license number, technician certification, exact service address, pre-repair acoustic test readings, post-repair static pressure test verification, and itemized materials deployed.',
-            'Having this complete audit-ready documentation guarantees smooth approval through the water district review committee.'
+            'The number one reason LVVWD denies leak credit applications is inadequate or incomplete documentation—such as hand-written receipts lacking an NSCB license number, missing repair dates, or failing to stop continuous water meter spin afterward.',
+            'Another frequent pitfall is delaying repairs beyond 30 days after receiving an LVVWD high-usage notice, or failing to submit within 90 days of the statement date.',
+            'Dispatched contractors in our Las Vegas network provide itemized compliance invoices specifying service address, NSCB license number, pre-repair diagnostic isolation, and exact failed component repaired or capped off.'
           ],
           keyTakeaways: [
-            'Generic handyman receipts without license numbers are rejected by LVVWD',
-            'Standardized diagnostic reports include pressure decay tests and NSCB license credentials'
+            'Generic handyman receipts without NSCB license numbers risk rejection by LVVWD',
+            'Repair promptly, verify zero meter spin, and submit within 90 days of the statement'
           ]
         },
         {
           heading: '5. How Much Money Can You Expect to Recover?',
           body: [
             'Under LVVWD guidelines, qualifying residential accounts receive a credit equal to 50% of the water volume billed in excess of the customer’s normal historical consumption for that period.',
-            'More importantly, the adjustment recalculates the excess volume at the lowest baseline Tier-1 rate rather than the punitive Tier-3/4 rates, effectively wiping out hundreds or thousands of dollars in excess penalties.',
-            'For example, on a $1,400 bill caused by a 45,000-gallon underground main rupture, a successful leak credit adjustment frequently reduces the balance by $600 to $900.'
+            'More importantly, the adjustment recalculates the excess volume at lower baseline rates rather than punitive Tier-3/4 rates, reducing unexpected overage bills substantially—for example, cutting a $1,400 spike from a concealed yard main break significantly.'
           ]
         }
       ],
-      conclusion: 'If an unexpected high water bill arrived in your mailbox or LVVWD sent a continuous flow alert, don’t wait. Call Las Vegas Leak Detection Services 24/7 at (725) 313-0108. We coordinate non-invasive leak locating, emergency repairs, and the itemized contractor documentation needed to claim your LVVWD leak credit.',
+      conclusion: 'If an unexpected high water bill arrived in your mailbox or LVVWD sent a continuous flow alert, don’t wait. Call Las Vegas Leak Detection Services 24/7 at (725) 313-0108 to coordinate non-invasive leak detection, emergency repairs, and the itemized contractor documentation needed for LVVWD leak credit review.',
       faqs: [
         {
           question: 'How long do I have to file for an LVVWD leak credit in Las Vegas?',
