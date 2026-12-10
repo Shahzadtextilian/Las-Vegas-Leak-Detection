@@ -8,7 +8,7 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
 
   const schemas: any[] = [];
 
-  // 1. Breadcrumbs Schema (Nevada > Clark County > Las Vegas > Page)
+  // 1. Breadcrumbs Schema (Nevada > Clark County > Spring Valley, NV > Page)
   const breadcrumbItems: Array<{ "@type": string; position: number; name: string; item: string }> = [
     {
       "@type": "ListItem",
@@ -36,22 +36,22 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
       "@type": "ListItem",
       "position": 2,
       "name": "Clark County",
-      "item": `${DOMAIN_URL}/#las-vegas-areas`
+      "item": `${DOMAIN_URL}/#spring-valley-areas`
     });
     breadcrumbItems.push({
       "@type": "ListItem",
       "position": 3,
-      "name": "Las Vegas, NV",
-      "item": `${DOMAIN_URL}/las-vegas/`
+      "name": "Spring Valley, NV",
+      "item": `${DOMAIN_URL}/spring-valley-center/`
     });
   } else if (page.type === "location") {
     breadcrumbItems.push({
       "@type": "ListItem",
       "position": 2,
-      "name": "Las Vegas, NV",
-      "item": `${DOMAIN_URL}/las-vegas/`
+      "name": "Spring Valley, NV",
+      "item": `${DOMAIN_URL}/`
     });
-    if (page.slug !== "las-vegas") {
+    if (page.slug !== "spring-valley-center") {
       breadcrumbItems.push({
         "@type": "ListItem",
         "position": 3,
@@ -63,7 +63,7 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
     breadcrumbItems.push({
       "@type": "ListItem",
       "position": 2,
-      "name": "Las Vegas, NV",
+      "name": "Spring Valley, NV",
       "item": `${DOMAIN_URL}/`
     });
     breadcrumbItems.push({
@@ -80,25 +80,25 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
     "itemListElement": breadcrumbItems
   });
 
-  // 2. Base Plumber / LocalBusiness Schema targeting Las Vegas, Nevada
+  // 2. Base Plumber / LocalBusiness Schema targeting Spring Valley & Las Vegas, Nevada
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": ["Plumber", "LocalBusiness"],
     "@id": `${DOMAIN_URL}/#organization`,
     "name": BRAND_NAME,
     "alternateName": [
-      "Las Vegas Leak Detection",
-      "Las Vegas Water, Slab & Gas Leak Specialists"
+      "Spring Valley Leak Detection",
+      "Spring Valley Water, Slab & Gas Leak Specialists"
     ],
     "url": `${DOMAIN_URL}/`,
-    "logo": `${DOMAIN_URL}/assets/aistudio/Las_Vegas_Leak_Detection_Badge_eed65358.png`,
+    "logo": `${DOMAIN_URL}/assets/aistudio/Spring_Valley_Leak_Detection_Logo_2bb06c60.png`,
     "image": `${DOMAIN_URL}/images/hero_emergency_plumbing_1791566119640.webp`,
     "telephone": BUSINESS_ADDRESS.telephone,
     "priceRange": "$$",
     "sameAs": [
       FACEBOOK_URL,
-      "https://en.wikipedia.org/wiki/Las_Vegas",
-      "https://www.google.com/maps/place/3320+N+Pioneer+Way,+Las+Vegas,+NV+89129"
+      "https://en.wikipedia.org/wiki/Spring_Valley,_Nevada",
+      "https://www.google.com/maps/place/6990+Berkshire+Pl,+Las+Vegas,+NV+89147"
     ],
     "address": {
       "@type": "PostalAddress",
@@ -110,41 +110,40 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 36.220801,
-      "longitude": -115.255708
+      "latitude": 36.106286,
+      "longitude": -115.244768
     },
     "serviceArea": {
       "@type": "GeoCircle",
       "geoMidpoint": {
         "@type": "GeoCoordinates",
-        "latitude": 36.220801,
-        "longitude": -115.255708
+        "latitude": 36.106286,
+        "longitude": -115.244768
       },
       "geoRadius": "25000"
     },
-    "description": "24/7 non-invasive water, gas, slab, underground main, and swimming pool leak detection in Las Vegas, Nevada—serving Northwest Las Vegas & Lone Mountain (89129), Centennial Hills, Summerlin, The Lakes, Spring Valley, Spanish Trail, Rhodes Ranch, Paradise, and Downtown Las Vegas.",
+    "description": "24/7 non-invasive water, gas, slab, underground main, and swimming pool leak detection in Spring Valley, Nevada (89147)—serving Spring Valley Core, The Lakes, Spanish Trail, Summerlin South, Rhodes Ranch, Northwest Las Vegas, Centennial Hills, Paradise, and Downtown Las Vegas.",
     "speakable": {
       "@type": "SpeakableSpecification",
       "cssSelector": ["#hero-headline", "#direct-answer-summary", ".speakable-answer"]
     },
     "areaServed": [
+      { "@type": "Place", "name": "Spring Valley", "sameAs": "https://en.wikipedia.org/wiki/Spring_Valley,_Nevada" },
       { "@type": "City", "name": "Las Vegas", "sameAs": "https://en.wikipedia.org/wiki/Las_Vegas" },
-      { "@type": "Place", "name": "Northwest Las Vegas & Lone Mountain" },
-      { "@type": "Place", "name": "Centennial Hills & Skye Canyon" },
-      { "@type": "Place", "name": "Summerlin & The Lakes" },
-      { "@type": "Place", "name": "Spring Valley & Spanish Trail" },
-      { "@type": "Place", "name": "Rhodes Ranch, Paradise & Downtown Las Vegas" },
-      { "@type": "GeoShape", "postalCode": "89129" },
-      { "@type": "GeoShape", "postalCode": "89108" },
-      { "@type": "GeoShape", "postalCode": "89128" },
-      { "@type": "GeoShape", "postalCode": "89131" },
-      { "@type": "GeoShape", "postalCode": "89149" },
-      { "@type": "GeoShape", "postalCode": "89117" },
-      { "@type": "GeoShape", "postalCode": "89103" },
-      { "@type": "GeoShape", "postalCode": "89113" },
-      { "@type": "GeoShape", "postalCode": "89135" },
+      { "@type": "Place", "name": "The Lakes & Peccole Ranch" },
+      { "@type": "Place", "name": "Spanish Trail Estates" },
+      { "@type": "Place", "name": "Summerlin South & Rhodes Ranch" },
+      { "@type": "Place", "name": "Northwest Las Vegas, Centennial Hills, Paradise & Downtown Las Vegas" },
       { "@type": "GeoShape", "postalCode": "89147" },
+      { "@type": "GeoShape", "postalCode": "89103" },
+      { "@type": "GeoShape", "postalCode": "89117" },
+      { "@type": "GeoShape", "postalCode": "89113" },
       { "@type": "GeoShape", "postalCode": "89148" },
+      { "@type": "GeoShape", "postalCode": "89135" },
+      { "@type": "GeoShape", "postalCode": "89129" },
+      { "@type": "GeoShape", "postalCode": "89131" },
+      { "@type": "GeoShape", "postalCode": "89119" },
+      { "@type": "GeoShape", "postalCode": "89123" },
       { "@type": "GeoShape", "postalCode": "89101" }
     ],
     "knowsAbout": [
@@ -152,7 +151,7 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
       "Post-Tension Concrete Slab Leak Diagnostics",
       "Overhead PEX-A Slab Re-Routing",
       "Desert Caliche Soil Underground Pipe Stress",
-      "Las Vegas PRV Static Water Pressure Diagnostics",
+      "Spring Valley & Las Vegas PRV Static Water Pressure Diagnostics",
       "Combustible Natural Gas Leak Sniffing (Southwest Gas Standards)",
       "Southwest Gas Red-Tag Clearance & Manometer Testing",
       "Swimming Pool Hydrophone & Dye Leak Testing",
@@ -161,13 +160,13 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": "Las Vegas Leak Detection & Repair Services",
+      "name": "Spring Valley Leak Detection & Repair Services",
       "itemListElement": [
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Water Leak Detection & Repair in Las Vegas, NV",
+            "name": "Water Leak Detection & Repair in Spring Valley, NV",
             "url": `${DOMAIN_URL}/water-leak-detection/`
           }
         },
@@ -175,7 +174,7 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Slab Leak Detection & Foundation Repair in Las Vegas, NV",
+            "name": "Slab Leak Detection & Foundation Repair in Spring Valley, NV",
             "url": `${DOMAIN_URL}/slab-leak-detection/`
           }
         },
@@ -183,7 +182,7 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Swimming Pool Leak Detection in Las Vegas, NV",
+            "name": "Swimming Pool Leak Detection in Spring Valley, NV",
             "url": `${DOMAIN_URL}/pool-leak-detection/`
           }
         },
@@ -191,7 +190,7 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Combustible Gas Leak Detection & Shutoff in Las Vegas, NV",
+            "name": "Combustible Gas Leak Detection & Shutoff in Spring Valley, NV",
             "url": `${DOMAIN_URL}/gas-leak-detection/`
           }
         },
@@ -199,7 +198,7 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Underground Main & Irrigation Leak Detection in Las Vegas, NV",
+            "name": "Underground Main & Irrigation Leak Detection in Spring Valley, NV",
             "url": `${DOMAIN_URL}/underground-leak-detection/`
           }
         },
@@ -207,7 +206,7 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "24/7 Emergency Leak Repair Dispatch in Las Vegas, NV",
+            "name": "24/7 Emergency Leak Repair Dispatch in Spring Valley, NV",
             "url": `${DOMAIN_URL}/emergency-leak-repair/`
           }
         }
@@ -215,7 +214,7 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
     },
     "paymentAccepted": "Cash, Credit Card, Debit Card, Visa, Mastercard, American Express, Discover, Insurance Claims, Check",
     "currenciesAccepted": "USD",
-    "hasMap": "https://www.google.com/maps/place/3320+N+Pioneer+Way,+Las+Vegas,+NV+89129",
+    "hasMap": "https://www.google.com/maps/place/6990+Berkshire+Pl,+Las+Vegas,+NV+89147",
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
@@ -257,7 +256,7 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
         : blogPost.slug === 'desert-caliche-soil-pipe-damage'
         ? "2026-09-26T08:00:00-07:00"
         : "2026-09-20T08:00:00-07:00",
-      "dateModified": "2026-12-05T08:00:00-08:00",
+      "dateModified": "2026-12-10T08:00:00-08:00",
       "author": {
         "@type": "Organization",
         "name": blogPost.author,
@@ -268,7 +267,7 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
         "name": BRAND_NAME,
         "logo": {
           "@type": "ImageObject",
-          "url": `${DOMAIN_URL}/assets/aistudio/Las_Vegas_Leak_Detection_Badge_eed65358.png`
+          "url": `${DOMAIN_URL}/assets/aistudio/Spring_Valley_Leak_Detection_Logo_2bb06c60.png`
         }
       },
       "mainEntityOfPage": {
@@ -300,16 +299,16 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
         }
       },
       "areaServed": {
-        "@type": "City",
-        "name": "Las Vegas",
-        "sameAs": "https://en.wikipedia.org/wiki/Las_Vegas"
+        "@type": "Place",
+        "name": "Spring Valley",
+        "sameAs": "https://en.wikipedia.org/wiki/Spring_Valley,_Nevada"
       },
       "description": page.metaDescription,
       "url": pageUrl
     });
   } else if (page.type === 'location') {
     const areaName = page.slug === 'las-vegas'
-      ? `Las Vegas, Nevada`
+      ? `Northwest Las Vegas, Nevada`
       : `${page.navTitle}, Las Vegas, Nevada`;
 
     schemas.push({

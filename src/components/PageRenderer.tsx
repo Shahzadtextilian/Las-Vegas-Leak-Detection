@@ -28,60 +28,60 @@ import {
 } from 'lucide-react';
 import { SidebarDispatchForm } from './SidebarDispatchForm';
 
-const LAS_VEGAS_DISTRICTS = [
+const SPRING_VALLEY_DISTRICTS = [
   {
-    name: 'Northwest & Lone Mountain',
-    slug: 'las-vegas',
-    zip: '89129 / 89108',
-    crossStreets: '3320 N Pioneer Way, W Cheyenne Ave, Durango Dr & Lone Mountain',
-    etaMinutes: 'Priority Local',
-    activeVans: 'NW Dispatch HQ',
-    soilType: 'Compacted Caliche Hardpan & Alluvial Fan',
-    pipeRisk: 'Post-Tension Slab Pinholes & 80+ PSI PRV Mains',
-    utilityOffice: 'LVVWD High-Bill Leak Credit Logs'
-  },
-  {
-    name: 'Centennial Hills & Skye Canyon',
-    slug: 'centennial-hills',
-    zip: '89131 / 89149',
-    crossStreets: 'N Durango Dr, Centennial Pkwy, US-95 & Skye Canyon Park Dr',
-    etaMinutes: 'Priority Local',
-    activeVans: 'North Corridor',
-    soilType: 'Upper Valley Gravel & Cemented Caliche',
-    pipeRisk: 'Foothill Booster Pressure & Yard Irrigation Lines',
-    utilityOffice: 'LVVWD Tier-3 Excess Usage Reports'
-  },
-  {
-    name: 'Summerlin & The Lakes',
-    slug: 'summerlin-south',
-    zip: '89117 / 89135 / 89144',
-    crossStreets: 'Sahara Ave, Charleston Blvd, Town Center Dr & Lake Sahara',
-    etaMinutes: 'Priority Local',
-    activeVans: 'West Valley',
-    soilType: 'Caliche Rock Strata & Foothill Limestone',
-    pipeRisk: 'Pool Plumbing, Copper Abrasion & Drip Mains',
-    utilityOffice: 'LVVWD & HOA Leak Certificates'
-  },
-  {
-    name: 'Spring Valley & Spanish Trail',
+    name: 'Spring Valley Core',
     slug: 'spring-valley-center',
-    zip: '89103 / 89113 / 89147',
-    crossStreets: 'Rainbow Blvd, Flamingo Rd, Tropicana Ave & Spanish Trail',
+    zip: '89147 / 89103',
+    crossStreets: '6990 Berkshire Pl, Rainbow Blvd, Flamingo Rd & Tropicana Ave',
     etaMinutes: 'Priority Local',
-    activeVans: 'West Central',
+    activeVans: 'SV Main Office',
     soilType: 'Dense Desert Caliche & Clay Silt',
     pipeRisk: '1980s–2000s Slab Copper & Autofill Pool Loops',
     utilityOffice: 'LVVWD 50% Leak Credit Reports'
   },
   {
-    name: 'Downtown, Paradise & Enterprise',
-    slug: 'downtown-las-vegas',
-    zip: '89101 / 89119 / 89139',
-    crossStreets: 'Charleston Blvd, Las Vegas Blvd, Flamingo Rd & Blue Diamond',
+    name: 'The Lakes & Peccole Ranch',
+    slug: 'the-lakes',
+    zip: '89117',
+    crossStreets: 'Sahara Ave, Durango Dr, Grand Canyon Dr & Lake Sahara',
     etaMinutes: 'Priority Local',
-    activeVans: 'Central / South',
-    soilType: 'Gypsum Silt & Compacted Valley Alluvium',
-    pipeRisk: 'Aging Galvanized Mains, Commercial & Slab Feeds',
+    activeVans: 'West Central',
+    soilType: 'Compacted Caliche Strata & Basin Silt',
+    pipeRisk: 'Lakefront Pool Plumbing, Copper Skimmers & Drip Mains',
+    utilityOffice: 'LVVWD & HOA Leak Certificates'
+  },
+  {
+    name: 'Spanish Trail & Rhodes Ranch',
+    slug: 'spanish-trail',
+    zip: '89113 / 89148',
+    crossStreets: 'Tropicana Ave, Rainbow Blvd, Warm Springs & Durango Dr',
+    etaMinutes: 'Priority Local',
+    activeVans: 'SW Valley',
+    soilType: 'Caliche Rock Strata & Compacted Valley Alluvium',
+    pipeRisk: 'Estate Post-Tension Slabs & Heated Spa Lines',
+    utilityOffice: 'LVVWD & Guard-Gate Clearance Reports'
+  },
+  {
+    name: 'Summerlin South',
+    slug: 'summerlin-south',
+    zip: '89135 / 89148',
+    crossStreets: 'Charleston Blvd, Town Center Dr, Sahara Ave & 215 Beltway',
+    etaMinutes: 'Priority Local',
+    activeVans: 'West Valley',
+    soilType: 'Caliche Rock Strata & Foothill Limestone',
+    pipeRisk: 'Foothill High-Pressure Mains & Copper Slab Loops',
+    utilityOffice: 'LVVWD & HOA Leak Certificates'
+  },
+  {
+    name: 'Northwest, Centennial & Downtown',
+    slug: 'las-vegas',
+    zip: '89129 / 89131 / 89101',
+    crossStreets: 'Cheyenne Ave, Lone Mountain, Durango Dr & Charleston Blvd',
+    etaMinutes: 'Priority Local',
+    activeVans: 'Valley-Wide',
+    soilType: 'Compacted Caliche Hardpan & Valley Alluvium',
+    pipeRisk: '80+ PSI PRV Mains, Irrigation & Legacy Copper',
     utilityOffice: 'LVVWD & Southwest Gas Testing'
   }
 ];
@@ -121,7 +121,7 @@ const SYMPTOM_DATA = {
     tabLabel: 'High LVVWD Bill / Meter Spin',
     title: 'LVVWD Water Meter Dial Spinning or Sudden Utility Bill Spike',
     diagnosis: 'Underground Potable Main Line or Irrigation Breach',
-    urgency: 'HIGH PRIORITY • 24/7 Las Vegas Response',
+    urgency: 'HIGH PRIORITY • 24/7 Spring Valley Response',
     equipment: 'Nitrogen Tracer Gas Pressurization & Line Pressure Decay Gauges',
     action: 'Check if the low-flow indicator on your Las Vegas Valley Water District (LVVWD) meter spins with all indoor taps off. If yes, water is escaping underground before the house.',
     costRange: '$195 – $325 Yard & Main Line Diagnostic',
@@ -160,7 +160,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
   return (
     <article className="min-h-screen bg-slate-50 text-slate-900 pb-20">
       
-      {/* Breadcrumb Navigation (Nevada > Clark County > Las Vegas, NV) */}
+      {/* Breadcrumb Navigation (Nevada > Clark County > Spring Valley, NV) */}
       <div className="bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
           <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-xs text-slate-500 font-medium">
@@ -171,7 +171,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                 <span className="text-slate-500">Clark County</span>
                 <span className="text-slate-300">&gt;</span>
                 <span className="text-slate-900 font-semibold" aria-current="page">
-                  Las Vegas, NV
+                  Spring Valley, NV
                 </span>
               </>
             ) : (
@@ -181,14 +181,14 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                   onClick={(e) => { e.preventDefault(); onNavigate(''); }}
                   className="hover:text-[#1E70B8] transition-colors"
                 >
-                  Las Vegas, NV
+                  Spring Valley, NV
                 </a>
                 <span className="text-slate-300">&gt;</span>
                 <span className="text-slate-400">
                   {page.type === 'service'
                     ? 'Leak Services'
                     : page.type === 'location'
-                    ? 'Las Vegas Neighborhoods'
+                    ? 'Spring Valley & Valley Areas'
                     : 'Information'}
                 </span>
                 <span className="text-slate-300">&gt;</span>
@@ -277,7 +277,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                 </span>
                 <span className="flex items-center gap-1.5">
                   <MapPin className="w-4 h-4 text-amber-600" />
-                  3320 N Pioneer Way, Las Vegas, NV 89129, USA
+                  6990 Berkshire Pl, Las Vegas, NV 89147, USA
                 </span>
               </div>
 
@@ -413,7 +413,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                     Immediate Phone Dispatch — No Waiting on Web Forms
                   </h2>
                   <p className="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
-                    Active water leaks, sub-slab ruptures, and combustible gas odors require instantaneous human triage. Call our 24/7 dispatch desk at <a href={PHONE_HREF} className="text-[#1E70B8] font-bold underline font-mono">{PHONE_NUMBER}</a> for rapid contractor matching in Las Vegas, NV.
+                    Active water leaks, sub-slab ruptures, and combustible gas odors require instantaneous human triage. Call our 24/7 dispatch desk at <a href={PHONE_HREF} className="text-[#1E70B8] font-bold underline font-mono">{PHONE_NUMBER}</a> for rapid contractor matching in Spring Valley &amp; Las Vegas, NV.
                   </p>
                 </div>
 
@@ -424,7 +424,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                     </div>
                     <div>
                       <h3 className="text-sm font-bold text-slate-900 font-display">24/7 Emergency Line</h3>
-                      <p className="text-xs text-slate-500 mt-0.5">Staffed 24/7/365 for Las Vegas</p>
+                      <p className="text-xs text-slate-500 mt-0.5">Staffed 24/7/365 for Spring Valley</p>
                     </div>
                     <a
                       href={PHONE_HREF}
@@ -440,10 +440,10 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                     </div>
                     <div>
                       <h3 className="text-sm font-bold text-slate-900 font-display">Business Office</h3>
-                      <p className="text-xs text-slate-500 mt-0.5">Operations &amp; dispatch desk</p>
+                      <p className="text-xs text-slate-500 mt-0.5">Spring Valley operations desk</p>
                     </div>
                     <div className="text-xs font-semibold text-slate-800 leading-snug">
-                      3320 N Pioneer Way<br />Las Vegas, NV 89129, USA
+                      6990 Berkshire Pl<br />Las Vegas, NV 89147, USA
                     </div>
                   </div>
 
@@ -453,10 +453,10 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                     </div>
                     <div>
                       <h3 className="text-sm font-bold text-slate-900 font-display">Target Service Area</h3>
-                      <p className="text-xs text-slate-500 mt-0.5">Las Vegas, Nevada</p>
+                      <p className="text-xs text-slate-500 mt-0.5">Spring Valley &amp; Las Vegas</p>
                     </div>
                     <div className="text-xs font-semibold text-emerald-700">
-                      89129 • 89131 • 89117 • 89103 • 89101
+                      89147 • 89103 • 89117 • 89113 • 89148
                     </div>
                   </div>
                 </div>
@@ -470,15 +470,15 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                   <div>
                     <div className="flex items-center gap-1.5 text-xs font-bold text-[#1E70B8] uppercase tracking-wider font-display mb-1">
                       <MapPin className="w-4 h-4 text-amber-500" />
-                      <span>Las Vegas Coverage &amp; Office Location</span>
+                      <span>Spring Valley Coverage &amp; Office Location</span>
                     </div>
                     <h2 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
-                      Las Vegas Office &amp; Service Location Map
+                      Spring Valley Office &amp; Service Location Map
                     </h2>
                   </div>
                   <div className="text-xs text-slate-600 sm:text-right">
-                    <span className="font-semibold text-slate-900 block font-mono">3320 N Pioneer Way</span>
-                    <span>Las Vegas, NV 89129, USA</span>
+                    <span className="font-semibold text-slate-900 block font-mono">6990 Berkshire Pl</span>
+                    <span>Las Vegas, NV 89147, USA</span>
                   </div>
                 </div>
 
@@ -490,7 +490,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                   </div>
                   <div>
                     <span className="text-slate-400 block font-medium uppercase tracking-wider text-[10px]">Business Address</span>
-                    <strong className="text-slate-900 block mt-0.5">3320 N Pioneer Way, Las Vegas, NV 89129, USA</strong>
+                    <strong className="text-slate-900 block mt-0.5">6990 Berkshire Pl, Las Vegas, NV 89147, USA</strong>
                   </div>
                   <div>
                     <span className="text-slate-400 block font-medium uppercase tracking-wider text-[10px]">Telephone &amp; Hours</span>
@@ -499,20 +499,20 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                 </div>
 
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Our 24/7 dispatch network coordinates NSCB-licensed leak detection specialists across every Las Vegas, Nevada neighborhood—including Northwest Las Vegas &amp; Lone Mountain (89129), Centennial Hills (89131 / 89149), Summerlin (89135 / 89144), The Lakes (89117), Spring Valley (89103 / 89147), Spanish Trail (89113), Rhodes Ranch (89148), Paradise, and Downtown Las Vegas (89101).
+                  Our 24/7 dispatch network coordinates NSCB-licensed leak detection specialists from Spring Valley (89147 / 89103) across West &amp; Metro Las Vegas—including The Lakes (89117), Spanish Trail (89113), Summerlin South (89135 / 89144), Rhodes Ranch (89148), Northwest Las Vegas &amp; Lone Mountain (89129), Centennial Hills (89131 / 89149), Paradise, and Downtown Las Vegas (89101).
                 </p>
 
                 {/* Embedded Responsive Google Map */}
                 <div className="w-full h-80 sm:h-96 rounded-xl overflow-hidden border border-slate-200 shadow-inner bg-slate-100">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d219.55253740328982!2d-115.25570745871762!3d36.22080137257216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8ea96bd901a2f%3A0x48f8a82a7d050fb0!2s3320%20N%20Pioneer%20Way%2C%20Las%20Vegas%2C%20NV%2089129%2C%20USA!5e1!3m2!1sen!2s!4v1795719229002!5m2!1sen!2s"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d332.1009091235262!2d-115.24476817853784!3d36.106286097016856!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c7188faf4cd5%3A0xfd754fb36f567ccc!2s6990%20Berkshire%20Pl%2C%20Las%20Vegas%2C%20NV%2089147%2C%20USA!5e1!3m2!1sen!2s!4v1796916101855!5m2!1sen!2s"
                     width="600"
                     height="450"
                     style={{ border: 0 }}
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="strict-origin-when-cross-origin"
-                    title="Las Vegas Leak Detection Services - 3320 N Pioneer Way, Las Vegas, NV 89129, USA"
+                    title="Spring Valley Leak Detection Services - 6990 Berkshire Pl, Las Vegas, NV 89147, USA"
                     className="w-full h-full"
                   />
                 </div>
@@ -520,13 +520,13 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                 <div className="flex flex-wrap items-center justify-between gap-3 pt-2 text-xs text-slate-500 border-t border-slate-100">
                   <div className="flex items-center gap-2">
                     <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-                    <span>Las Vegas Coverage: 89129, 89131, 89117, 89103, 89135, 89148 &amp; Metro ZIPs</span>
+                    <span>Primary Coverage: 89147, 89103, 89117, 89113, 89148, 89135 &amp; Metro Las Vegas</span>
                   </div>
                   <a
                     href={PHONE_HREF}
                     className="text-[#1E70B8] hover:underline font-bold"
                   >
-                    Call (725) 313-0108 for Las Vegas Dispatch →
+                    Call (725) 313-0108 for Spring Valley Dispatch →
                   </a>
                 </div>
               </section>
@@ -547,7 +547,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                         Official Facebook Page
                       </h2>
                       <p className="text-xs text-slate-500">
-                        Follow {BRAND_NAME} for Las Vegas emergency prevention tips and desert slab/pool leak alerts.
+                        Follow {BRAND_NAME} for Spring Valley emergency prevention tips and desert slab/pool leak alerts.
                       </p>
                     </div>
                   </div>
@@ -564,25 +564,25 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                 </div>
               </section>
             )}
-            {/* HOMEPAGE RANKING AUTHORITY: LAS VEGAS NEIGHBORHOODS & LOCAL DISPATCH EXPLORER */}
+            {/* HOMEPAGE RANKING AUTHORITY: SPRING VALLEY NEIGHBORHOODS & LOCAL DISPATCH EXPLORER */}
             {page.slug === '' && (
-              <section id="las-vegas-areas" className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-xs space-y-6">
+              <section id="spring-valley-areas" className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-xs space-y-6">
                 <div>
                   <div className="flex items-center gap-2 text-xs font-bold text-[#1E70B8] uppercase tracking-wider font-display mb-1">
                     <Navigation className="w-4 h-4 text-amber-500" />
-                    <span>Las Vegas, Nevada Coverage • 89129 HQ &amp; Metro Valley</span>
+                    <span>Spring Valley, Nevada Coverage • 89147 Office &amp; Metro Valley</span>
                   </div>
                   <h2 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
-                    Las Vegas Neighborhood Leak Detection &amp; Dispatch Explorer
+                    Spring Valley &amp; West Valley Leak Detection Explorer
                   </h2>
                   <p className="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
-                    Select any Las Vegas area below to inspect local desert caliche soil conditions, post-tension slab pipe risks, and LVVWD excess-leak credit documentation support:
+                    Select any Spring Valley or Las Vegas Valley corridor below to inspect local desert caliche soil conditions, post-tension slab pipe risks, and LVVWD excess-leak credit documentation support:
                   </p>
                 </div>
 
-                {/* Las Vegas District Selector Buttons */}
+                {/* Spring Valley District Selector Buttons */}
                 <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-5 gap-2.5">
-                  {LAS_VEGAS_DISTRICTS.map((nh, idx) => (
+                  {SPRING_VALLEY_DISTRICTS.map((nh, idx) => (
                     <button
                       key={nh.slug}
                       onClick={() => setSelectedAreaIdx(idx)}
@@ -600,7 +600,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
 
                 {/* Selected District Data Card */}
                 {(() => {
-                  const area = LAS_VEGAS_DISTRICTS[selectedAreaIdx] || LAS_VEGAS_DISTRICTS[0];
+                  const area = SPRING_VALLEY_DISTRICTS[selectedAreaIdx] || SPRING_VALLEY_DISTRICTS[0];
                   return (
                     <div className="bg-linear-to-br from-slate-900 to-[#0F2942] rounded-xl p-5 text-white space-y-4 shadow-sm border border-slate-800">
                       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-700/80">
@@ -656,34 +656,34 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                           className="px-4 py-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs rounded-lg transition-colors flex items-center justify-center gap-1.5 shrink-0"
                         >
                           <Phone className="w-3.5 h-3.5 text-slate-950" />
-                          <span>Dispatch Tech to Las Vegas</span>
+                          <span>Dispatch Tech to Spring Valley</span>
                         </a>
                       </div>
                     </div>
                   );
                 })()}
 
-                {/* Complete Las Vegas Neighborhood Links (Zero Orphan Pages) */}
+                {/* Complete Spring Valley & Valley Neighborhood Links (Zero Orphan Pages) */}
                 <div className="pt-2 border-t border-slate-200 space-y-3">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-700 font-display">
-                      Dedicated Las Vegas, NV Service Area Pages
+                      Dedicated Spring Valley &amp; Valley Area Pages
                     </span>
                     <span className="text-[11px] text-slate-500">
-                      Serving 89129, 89131, 89117, 89103, 89135, 89148 &amp; Metro Las Vegas
+                      Serving 89147, 89103, 89117, 89113, 89148, 89135 &amp; Metro Las Vegas
                     </span>
                   </div>
                   <div className="flex flex-wrap gap-2">
                     {[
-                      { label: 'Northwest & Lone Mountain (89129)', slug: 'las-vegas' },
-                      { label: 'Centennial Hills (89131 / 89149)', slug: 'centennial-hills' },
-                      { label: 'Downtown Las Vegas (89101)', slug: 'downtown-las-vegas' },
-                      { label: 'Paradise & Enterprise (89123)', slug: 'paradise-enterprise' },
-                      { label: 'Spring Valley Core (89103)', slug: 'spring-valley-center' },
-                      { label: 'Summerlin South (89135)', slug: 'summerlin-south' },
+                      { label: 'Spring Valley Core (89147 / 89103)', slug: 'spring-valley-center' },
                       { label: 'The Lakes & Peccole (89117)', slug: 'the-lakes' },
                       { label: 'Spanish Trail (89113)', slug: 'spanish-trail' },
+                      { label: 'Summerlin South (89135)', slug: 'summerlin-south' },
                       { label: 'Rhodes Ranch (89148)', slug: 'rhodes-ranch' },
+                      { label: 'Northwest & Lone Mountain (89129)', slug: 'las-vegas' },
+                      { label: 'Centennial Hills (89131 / 89149)', slug: 'centennial-hills' },
+                      { label: 'Paradise & Enterprise (89123)', slug: 'paradise-enterprise' },
+                      { label: 'Downtown Las Vegas (89101)', slug: 'downtown-las-vegas' },
                     ].map((city) => (
                       <a
                         key={city.slug}
@@ -711,7 +711,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                     <span>Emergency Diagnostic Triage</span>
                   </div>
                   <h2 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
-                    What Type of Leak Are You Experiencing in Las Vegas?
+                    What Type of Leak Are You Experiencing in Spring Valley?
                   </h2>
                   <p className="text-xs sm:text-sm text-slate-600 mt-1">
                     Select your symptoms below for immediate diagnostic protocols, safety steps, and pricing guidance:
@@ -810,7 +810,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                     {BRAND_NAME} Specialists vs. Conventional General Plumbers
                   </h2>
                   <p className="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
-                    Why working with a dedicated electronic leak detection specialist protects Las Vegas homeowners from destructive exploratory demolition:
+                    Why working with a dedicated electronic leak detection specialist protects Spring Valley &amp; Las Vegas homeowners from destructive exploratory demolition:
                   </p>
                 </div>
 
@@ -835,8 +835,8 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                         <td className="py-3 px-4 text-slate-600">Require full draining (risking plaster cracks in desert heat)</td>
                       </tr>
                       <tr className="hover:bg-slate-50">
-                        <td className="py-3 px-4 font-bold text-slate-900">24/7 Las Vegas Dispatch</td>
-                        <td className="py-3 px-4 text-emerald-700 font-semibold">24/7 dispatch across 89129 &amp; all Las Vegas Valley ZIPs</td>
+                        <td className="py-3 px-4 font-bold text-slate-900">24/7 Spring Valley Dispatch</td>
+                        <td className="py-3 px-4 text-emerald-700 font-semibold">24/7 dispatch across 89147 &amp; all Las Vegas Valley ZIPs</td>
                         <td className="py-3 px-4 text-slate-600">Limited weekday hours or multi-day wait times</td>
                       </tr>
                       <tr className="hover:bg-slate-50">
@@ -938,7 +938,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                       <span>Verifiable Licensing, Dispatch &amp; Equipment Standards</span>
                     </div>
                     <h2 className="text-xl sm:text-2xl font-bold text-slate-900 font-display">
-                      Las Vegas Diagnostic Benchmarks &amp; NSCB Compliance
+                      Spring Valley Diagnostic Benchmarks &amp; NSCB Compliance
                     </h2>
                   </div>
                 </div>
@@ -950,17 +950,17 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                       <span>Nevada State Contractors Board (NSCB)</span>
                     </div>
                     <p className="text-xs text-slate-700 leading-relaxed">
-                      Dispatch referrals strictly adhere to active Nevada State Contractors Board C-1 plumbing and contractor licensing standards, liability coverage, and City of Las Vegas / Clark County plumbing codes.
+                      Dispatch referrals strictly adhere to active Nevada State Contractors Board C-1 plumbing and contractor licensing standards, liability coverage, and Clark County / Spring Valley plumbing codes.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-xl border border-slate-200 bg-slate-50/70 space-y-2">
                     <div className="flex items-center gap-2 text-xs font-bold text-[#0F2942] uppercase tracking-wider">
                       <Clock className="w-4 h-4 text-amber-600" />
-                      <span>24/7 Las Vegas Dispatch Desk</span>
+                      <span>24/7 Spring Valley Dispatch Desk</span>
                     </div>
                     <p className="text-xs text-slate-700 leading-relaxed">
-                      Routing urgent water, slab, pool, irrigation, and gas calls across Northwest Las Vegas (89129), Centennial Hills, Summerlin, The Lakes, Spring Valley, Spanish Trail, Rhodes Ranch, Paradise, and Downtown.
+                      Routing urgent water, slab, pool, irrigation, and gas calls across Spring Valley (89147 / 89103), The Lakes, Spanish Trail, Summerlin South, Rhodes Ranch, Northwest Las Vegas, Centennial Hills, Paradise, and Downtown.
                     </p>
                   </div>
 
@@ -994,10 +994,10 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                 <span>Professional Quality Standards</span>
               </div>
               <h2 className="text-xl sm:text-2xl font-bold font-display">
-                Licensed Leak Detection &amp; Repair {page.type === 'location' ? `in ${page.navTitle}` : 'in Las Vegas, Nevada'}
+                Licensed Leak Detection &amp; Repair {page.type === 'location' ? `in ${page.navTitle}` : 'in Spring Valley, Nevada'}
               </h2>
               <p className="text-sm text-slate-300 leading-relaxed">
-                {BRAND_NAME} connects Las Vegas property owners with independent, licensed professionals adhering to Nevada State Contractors Board (NSCB) standards and City of Las Vegas municipal plumbing codes.
+                {BRAND_NAME} connects Spring Valley and Las Vegas Valley property owners with independent, licensed professionals adhering to Nevada State Contractors Board (NSCB) standards and Clark County plumbing codes.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
@@ -1150,23 +1150,23 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                     </ul>
                   </div>
 
-                  {/* Category 2: Las Vegas Neighborhoods & Service Areas */}
+                  {/* Category 2: Spring Valley & Las Vegas Neighborhoods */}
                   <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 space-y-3">
                     <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#0F2942]">
                       <MapPin className="w-4 h-4 text-amber-500" />
-                      <span>Las Vegas Neighborhoods &amp; Service Areas (9 Pages)</span>
+                      <span>Spring Valley &amp; Valley Service Areas (9 Pages)</span>
                     </div>
                     <ul className="space-y-2 text-xs">
                       {[
-                        { slug: 'las-vegas', title: 'Northwest Las Vegas & Lone Mountain (89129 / 89108)', desc: '3320 N Pioneer Way HQ corridor, Cheyenne, Durango & Lone Mountain.' },
-                        { slug: 'centennial-hills', title: 'Centennial Hills & Skye Canyon (89131 / 89149)', desc: 'North Valley booster zones, custom pools & irrigation lines.' },
-                        { slug: 'downtown-las-vegas', title: 'Downtown Las Vegas & Charleston Historic (89101 / 89104)', desc: 'Older copper/galvanized mains & commercial plumbing diagnostics.' },
-                        { slug: 'paradise-enterprise', title: 'Paradise, Silverado Ranch & Enterprise (89119 / 89123 / 89139)', desc: 'South/Central Las Vegas slabs, pools & multi-unit water lines.' },
-                        { slug: 'spring-valley-center', title: 'Spring Valley Core & Rainbow Corridor (89103 / 89147)', desc: 'Rainbow Blvd & Flamingo Rd residential slabs and pool leaks.' },
+                        { slug: 'spring-valley-center', title: 'Spring Valley Core & Rainbow Corridor (89147 / 89103)', desc: '6990 Berkshire Pl office corridor, Rainbow Blvd & Flamingo Rd slabs and pools.' },
                         { slug: 'the-lakes', title: 'The Lakes & Peccole Ranch (89117)', desc: 'Lake Sahara waterfront homes & backyard pool diagnostics.' },
                         { slug: 'spanish-trail', title: 'Spanish Trail Estates (89113)', desc: 'Guard-gated estate pool plumbing & expansive post-tension slabs.' },
                         { slug: 'summerlin-south', title: 'Summerlin South (89135 / 89148)', desc: 'Foothill caliche strata pipe protection & modern slab systems.' },
-                        { slug: 'rhodes-ranch', title: 'Rhodes Ranch (89148)', desc: 'Southwest Las Vegas golf-course homes, pools & autofill valves.' },
+                        { slug: 'rhodes-ranch', title: 'Rhodes Ranch (89148)', desc: 'Southwest golf-course homes, pools & autofill valves.' },
+                        { slug: 'las-vegas', title: 'Northwest Las Vegas & Lone Mountain (89129 / 89108)', desc: 'Cheyenne, Durango & Lone Mountain slab, pool and high-pressure main lines.' },
+                        { slug: 'centennial-hills', title: 'Centennial Hills & Skye Canyon (89131 / 89149)', desc: 'North Valley booster zones, custom pools & irrigation lines.' },
+                        { slug: 'downtown-las-vegas', title: 'Downtown Las Vegas & Charleston Historic (89101 / 89104)', desc: 'Older copper/galvanized mains & commercial plumbing diagnostics.' },
+                        { slug: 'paradise-enterprise', title: 'Paradise, Silverado Ranch & Enterprise (89119 / 89123 / 89139)', desc: 'South/Central Valley slabs, pools & multi-unit water lines.' },
                       ].map((loc) => (
                         <li key={loc.slug}>
                           <a href={`/${loc.slug}/`} onClick={(e) => { e.preventDefault(); onNavigate(loc.slug); }} className="font-bold text-[#1E70B8] hover:underline block text-sm">
@@ -1220,7 +1220,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                         <a href="/" onClick={(e) => { e.preventDefault(); onNavigate(''); }} className="font-bold text-[#1E70B8] hover:underline block text-sm">
                           Overview (Homepage)
                         </a>
-                        <span className="text-slate-600">Main hub for 24/7 non-invasive leak detection in Las Vegas, NV.</span>
+                        <span className="text-slate-600">Main hub for 24/7 non-invasive leak detection in Spring Valley, NV.</span>
                       </li>
                       <li>
                         <a href="/how-it-works/" onClick={(e) => { e.preventDefault(); onNavigate('how-it-works'); }} className="font-bold text-[#1E70B8] hover:underline block text-sm">
@@ -1238,7 +1238,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                         <a href="/contact/" onClick={(e) => { e.preventDefault(); onNavigate('contact'); }} className="font-bold text-[#1E70B8] hover:underline block text-sm">
                           Contact & Location Details
                         </a>
-                        <span className="text-slate-600">3320 N Pioneer Way, Las Vegas, NV 89129, USA • Phone: (725) 313-0108.</span>
+                        <span className="text-slate-600">6990 Berkshire Pl, Las Vegas, NV 89147, USA • Phone: (725) 313-0108.</span>
                       </li>
                       <li>
                         <a href="/privacy-policy/" onClick={(e) => { e.preventDefault(); onNavigate('privacy-policy'); }} className="font-bold text-[#1E70B8] hover:underline block text-sm">
@@ -1429,13 +1429,13 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
             <section className="p-8 rounded-2xl bg-linear-to-br from-[#0F2942] to-slate-900 text-white space-y-6 shadow-xl">
               <div className="max-w-2xl space-y-2">
                 <span className="text-xs font-bold uppercase tracking-wider text-amber-400 font-display">
-                  24/7 Las Vegas, NV Dispatch
+                  24/7 Spring Valley, NV Dispatch
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight font-display">
                   Need Immediate Help With {page.name}?
                 </h2>
                 <p className="text-sm text-slate-300 leading-relaxed">
-                  Protect your Las Vegas property from costly water, gas, slab, or pool damage. Connect 24/7 with NSCB-licensed specialists equipped with non-invasive diagnostic tools.
+                  Protect your Spring Valley or Las Vegas property from costly water, gas, slab, or pool damage. Connect 24/7 with NSCB-licensed specialists equipped with non-invasive diagnostic tools.
                 </p>
               </div>
 
@@ -1463,7 +1463,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
             
             {/* Interactive Inline Emergency Call & Callback Card */}
             <SidebarDispatchForm
-              currentLocationName={page.type === 'location' ? page.navTitle : 'Las Vegas, NV'}
+              currentLocationName={page.type === 'location' ? page.navTitle : 'Spring Valley, NV'}
               currentServiceType={page.type === 'service' ? page.name : 'Water Leak (Indoor / Wall)'}
             />
 
@@ -1582,7 +1582,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
               {page.relatedLocations && page.relatedLocations.length > 0 && (
                 <div className="pt-4 border-t border-slate-100 space-y-3">
                   <h3 className="text-xs font-bold uppercase tracking-wider text-slate-700 font-display">
-                    Las Vegas Service Areas
+                    Spring Valley &amp; Valley Areas
                   </h3>
                   <div className="space-y-1.5">
                     {page.relatedLocations.map((rl) => (
@@ -1618,7 +1618,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                     }}
                     className="text-[#1E70B8] font-bold hover:underline"
                   >
-                    Las Vegas leak detection
+                    Spring Valley leak detection
                   </a>
                   <span> main hub.</span>
                 </div>

@@ -26,15 +26,15 @@ export const Header: React.FC<HeaderProps> = ({
   ];
 
   const locations = [
+    { name: 'Spring Valley Core (89147 / 89103)', slug: 'spring-valley-center' },
+    { name: 'The Lakes & Peccole Ranch (89117)', slug: 'the-lakes' },
+    { name: 'Spanish Trail Estates (89113)', slug: 'spanish-trail' },
+    { name: 'Summerlin South (89135 / 89148)', slug: 'summerlin-south' },
+    { name: 'Rhodes Ranch (89148)', slug: 'rhodes-ranch' },
     { name: 'Northwest Las Vegas & Lone Mountain (89129)', slug: 'las-vegas' },
     { name: 'Centennial Hills & Skye Canyon (89131 / 89149)', slug: 'centennial-hills' },
     { name: 'Downtown Las Vegas & Charleston (89101)', slug: 'downtown-las-vegas' },
     { name: 'Paradise, Silverado & Enterprise (89123)', slug: 'paradise-enterprise' },
-    { name: 'Spring Valley Core (89103 / 89147)', slug: 'spring-valley-center' },
-    { name: 'Summerlin South (89135 / 89148)', slug: 'summerlin-south' },
-    { name: 'The Lakes & Peccole Ranch (89117)', slug: 'the-lakes' },
-    { name: 'Spanish Trail Estates (89113)', slug: 'spanish-trail' },
-    { name: 'Rhodes Ranch (89148)', slug: 'rhodes-ranch' },
   ];
 
   return (
@@ -44,13 +44,13 @@ export const Header: React.FC<HeaderProps> = ({
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2">
             <span className="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
-            <span className="font-medium text-slate-100">Las Vegas, NV Line:</span>
-            <span className="text-slate-300">Licensed NSCB leak specialists serving Las Vegas, Nevada 24/7</span>
+            <span className="font-medium text-slate-100">Spring Valley, NV Line:</span>
+            <span className="text-slate-300">Licensed NSCB leak specialists serving Spring Valley &amp; Las Vegas 24/7</span>
           </div>
           <div className="flex items-center gap-4">
             <span className="text-slate-300 flex items-center gap-1.5 text-xs">
               <MapPin className="w-3.5 h-3.5 inline text-amber-400 shrink-0" />
-              <span>Dispatch HQ: {BUSINESS_ADDRESS.streetAddress}, {BUSINESS_ADDRESS.addressLocality}, {BUSINESS_ADDRESS.addressRegion} {BUSINESS_ADDRESS.postalCode}</span>
+              <span>Main Office: {BUSINESS_ADDRESS.streetAddress}, {BUSINESS_ADDRESS.addressLocality}, {BUSINESS_ADDRESS.addressRegion} {BUSINESS_ADDRESS.postalCode}</span>
             </span>
 
             <a
@@ -82,25 +82,25 @@ export const Header: React.FC<HeaderProps> = ({
                 onNavigate('');
               }}
               className="flex items-center gap-2.5 sm:gap-3 group min-w-0"
-              aria-label="Las Vegas Leak Detection Services - Las Vegas, Nevada Home"
+              aria-label="Spring Valley Leak Detection Services - Spring Valley, Nevada Home"
             >
               <picture className="shrink-0">
-                <source srcSet="/images/las_vegas_leak_detection_badge.webp" type="image/webp" />
+                <source srcSet="/images/spring_valley_leak_detection_logo.webp" type="image/webp" />
                 <img
-                  src="/assets/aistudio/Las_Vegas_Leak_Detection_Badge_eed65358.png"
-                  alt="Las Vegas Leak Detection Services Logo"
-                  width={48}
-                  height={48}
-                  className="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-contain shrink-0 group-hover:scale-105 transition-transform"
+                  src="/assets/aistudio/Spring_Valley_Leak_Detection_Logo_2bb06c60.png"
+                  alt="Spring Valley Leak Detection Services Logo"
+                  width={420}
+                  height={263}
+                  className="h-10 sm:h-11 w-auto object-contain shrink-0 rounded-md group-hover:scale-105 transition-transform"
                 />
               </picture>
 
               <div className="leading-tight min-w-0">
-                <span className="font-extrabold text-sm sm:text-[15px] lg:text-sm xl:text-[15px] 2xl:text-lg text-slate-900 tracking-tight block font-display lg:max-w-[165px] xl:max-w-none xl:whitespace-nowrap">
+                <span className="font-extrabold text-sm sm:text-[15px] lg:text-sm xl:text-[15px] 2xl:text-lg text-slate-900 tracking-tight block font-display lg:max-w-[165px] xl:max-w-[205px] 2xl:max-w-none 2xl:whitespace-nowrap">
                   {BRAND_NAME}
                 </span>
                 <span className="block text-[10px] sm:text-[11px] xl:text-xs font-semibold text-[#1E70B8] tracking-wider uppercase truncate">
-                  Las Vegas, NV • Water • Slab • Gas
+                  Spring Valley, NV • Water • Slab • Gas
                 </span>
               </div>
             </a>
@@ -149,19 +149,19 @@ export const Header: React.FC<HeaderProps> = ({
               </div>
             </div>
 
-            {/* Las Vegas Areas Dropdown */}
+            {/* Service Areas Dropdown */}
             <div className="relative group">
               <button
                 onClick={() => setLocationsOpen(!locationsOpen)}
                 className="flex items-center gap-1 hover:text-[#1E70B8] transition-colors whitespace-nowrap shrink-0 cursor-pointer py-2"
               >
-                <span>Las Vegas Areas</span>
+                <span>Service Areas</span>
                 <ChevronDown className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-slate-400 group-hover:text-[#1E70B8] transition-transform duration-200" />
               </button>
 
               <div className="absolute top-full left-0 w-80 bg-white rounded-xl shadow-xl border border-slate-200 py-2 hidden group-hover:block transition-all max-h-[75vh] overflow-y-auto">
                 <div className="px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-slate-400">
-                  Las Vegas, NV Neighborhoods
+                  Spring Valley &amp; Valley Areas
                 </div>
                 {locations.map((item) => (
                   <a
@@ -272,7 +272,7 @@ export const Header: React.FC<HeaderProps> = ({
                 onClick={() => { onNavigate(''); setMobileMenuOpen(false); }}
                 className="w-full text-left px-3 py-2 text-base font-medium text-slate-800 hover:bg-slate-50 rounded-lg"
               >
-                Overview (Las Vegas Home)
+                Overview (Spring Valley Home)
               </button>
               <button
                 onClick={() => { onNavigate('how-it-works'); setMobileMenuOpen(false); }}
@@ -327,7 +327,7 @@ export const Header: React.FC<HeaderProps> = ({
             </div>
 
             <div className="space-y-1 border-t border-slate-100 pt-2">
-              <div className="text-xs font-semibold text-slate-400 uppercase tracking-wider px-3 py-1">Las Vegas Areas Served</div>
+              <div className="text-xs font-semibold text-slate-400 uppercase tracking-wider px-3 py-1">Spring Valley &amp; Metro Areas Served</div>
               {locations.map((loc) => (
                 <button
                   key={loc.slug}

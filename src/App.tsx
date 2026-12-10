@@ -123,7 +123,7 @@ export default function App({ initialSlug }: AppProps) {
 
     // Determine dynamic title and description
     const metaTitle = currentBlogPost
-      ? (currentBlogPost.metaTitle || `${currentBlogPost.title} | Las Vegas Leak Detection Services`)
+      ? (currentBlogPost.metaTitle || `${currentBlogPost.title} | Spring Valley Leak Detection Services`)
       : currentPage.metaTitle;
     const metaDescription = currentBlogPost
       ? (currentBlogPost.metaDescription || currentBlogPost.excerpt)

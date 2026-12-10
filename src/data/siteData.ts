@@ -1,7 +1,7 @@
 /**
- * Site content and SEO architecture data for Las Vegas Leak Detection Services.
+ * Site content and SEO architecture data for Spring Valley Leak Detection Services.
  * Specializing in Water, Gas, Slab, Irrigation & Swimming Pool Leak Detection & Repair.
- * Target City: Las Vegas, Nevada (ZIP codes 89129, 89108, 89131, 89149, 89101, 89103, 89117, 89135, 89148 & metro Las Vegas).
+ * Target Area: Spring Valley, Nevada (ZIP codes 89147, 89103, 89117, 89113, 89148) & Las Vegas Valley.
  */
 
 export interface FAQItem {
@@ -47,58 +47,58 @@ export interface PageContent {
 export const PHONE_NUMBER = "(725) 313-0108";
 export const PHONE_HREF = "tel:+17253130108";
 export const DOMAIN_URL = "https://www.leakdetectionnv.com";
-export const BRAND_NAME = "Las Vegas Leak Detection Services";
+export const BRAND_NAME = "Spring Valley Leak Detection Services";
 export const FACEBOOK_URL = "https://www.facebook.com/profile.php?id=61596668115271";
 export const BUSINESS_ADDRESS = {
-  streetAddress: "3320 N Pioneer Way",
+  streetAddress: "6990 Berkshire Pl",
   addressLocality: "Las Vegas",
   addressRegion: "NV",
-  postalCode: "89129",
-  targetArea: "Las Vegas, NV",
+  postalCode: "89147",
+  targetArea: "Spring Valley, NV",
   telephone: "+1-725-313-0108",
 };
 
 export const sitePages: Record<string, PageContent> = {
-  // 1. HOMEPAGE: LAS VEGAS, NEVADA AUTHORITY HUB
+  // 1. HOMEPAGE: SPRING VALLEY, NEVADA AUTHORITY HUB
   home: {
     slug: "",
     urlPath: "/",
     type: "home",
-    name: "Las Vegas Leak Detection Services — Water, Gas, Slab & Pool Specialists",
+    name: "Spring Valley Leak Detection Services — Water, Gas, Slab & Pool Specialists",
     navTitle: "Home",
-    metaTitle: "Las Vegas Leak Detection | Water, Slab & Gas (725) 313-0108",
-    metaDescription: "Hidden water, slab, pool or gas leak in Las Vegas, NV? Connect 24/7 with NSCB-licensed specialists serving 89129 & metro Las Vegas. Call (725) 313-0108.",
-    primaryKeyword: "leak detection Las Vegas NV",
+    metaTitle: "Spring Valley Leak Detection | Water & Slab (725) 313-0108",
+    metaDescription: "Hidden water, slab, pool or gas leak in Spring Valley, NV? 24/7 dispatch of NSCB-licensed specialists serving 89147 & Las Vegas. Call (725) 313-0108.",
+    primaryKeyword: "leak detection Spring Valley NV",
     secondaryKeywords: [
-      "water leak detection Las Vegas Nevada",
-      "slab leak repair Las Vegas NV",
-      "gas leak detection Las Vegas",
-      "pool leak detection Las Vegas",
-      "Las Vegas Leak Detection Services 89129"
+      "water leak detection Spring Valley Nevada",
+      "slab leak repair Spring Valley NV",
+      "gas leak detection Spring Valley",
+      "pool leak detection Spring Valley",
+      "Spring Valley Leak Detection Services 89147"
     ],
     semanticEntities: [
       "Las Vegas Valley Water District (LVVWD)",
       "Nevada State Contractors Board (NSCB)",
-      "Southwest Gas Las Vegas safety protocols",
-      "Mohave Desert caliche soil & post-tension slabs",
+      "Southwest Gas Spring Valley safety protocols",
+      "Mojave Desert caliche soil & post-tension slabs",
       "Post-tension concrete slab acoustic diagnostics",
       "Hydrophone underwater acoustic sensors",
       "Combustible gas electronic sniffing"
     ],
-    h1: "Precision Water, Gas, Slab & Pool Leak Detection in Las Vegas, NV",
-    heroKicker: "Serving Las Vegas, Nevada • Northwest, Centennial Hills, Summerlin, Spring Valley & Downtown",
-    heroSubheadline: "Hidden sub-slab pipe ruptures, desert hard-water copper pinholes, hazardous gas odors, and leaking yard or pool mains threaten homes across Las Vegas. Connect 24/7 with NSCB-licensed specialists dispatched from 3320 N Pioneer Way, Las Vegas, NV 89129.",
-    directAnswer: "Las Vegas Leak Detection Services coordinates 24/7 non-invasive electronic water, natural gas, concrete slab, underground yard-line, and swimming pool leak detection across Las Vegas, Nevada. From Northwest Las Vegas & Lone Mountain (89129) and Centennial Hills (89131 / 89149) to Summerlin, Spring Valley, Downtown Las Vegas, and Paradise/Enterprise, our Nevada State Contractors Board (NSCB) licensed contractor network dispatches technicians with ultrasonic acoustic locators, FLIR thermal imaging, tracer gas, and digital gas sniffers to isolate leaks within inches. Call (725) 313-0108.",
+    h1: "Precision Water, Gas, Slab & Pool Leak Detection in Spring Valley, NV",
+    heroKicker: "Serving Spring Valley, NV • The Lakes, Spanish Trail, Summerlin South, Rhodes Ranch & Las Vegas",
+    heroSubheadline: "Hidden sub-slab pipe ruptures, desert hard-water copper pinholes, hazardous gas odors, and leaking yard or pool mains threaten homes across Spring Valley. Connect 24/7 with NSCB-licensed specialists dispatched from 6990 Berkshire Pl, Las Vegas, NV 89147.",
+    directAnswer: "Spring Valley Leak Detection Services coordinates 24/7 non-invasive electronic water, natural gas, concrete slab, underground yard-line, and swimming pool leak detection across Spring Valley, NV and the Las Vegas Valley. From Spring Valley Core (89147 / 89103), The Lakes & Peccole Ranch (89117), and Spanish Trail (89113) to Summerlin South, Rhodes Ranch, Northwest Las Vegas, Centennial Hills, Paradise, and Downtown, our Nevada State Contractors Board (NSCB) licensed contractor network dispatches technicians with ultrasonic acoustic locators, FLIR thermal imaging, tracer gas, and digital gas sniffers to isolate leaks within inches. Call (725) 313-0108.",
     featuredImage: "/images/hero_emergency_plumbing_1791566119640.webp",
-    imageAlt: "Emergency leak detection and plumbing diagnostic service in Las Vegas Nevada",
-    imageCaption: "Non-invasive electronic acoustic, FLIR thermal, and tracer gas diagnostics dispatched across Las Vegas, NV 24/7.",
+    imageAlt: "Emergency leak detection and plumbing diagnostic service in Spring Valley Nevada",
+    imageCaption: "Non-invasive electronic acoustic, FLIR thermal, and tracer gas diagnostics dispatched across Spring Valley & Las Vegas 24/7.",
     sections: [
       {
-        heading: "Four Specialized Leak Detection Capabilities in Las Vegas, NV",
+        heading: "Four Specialized Leak Detection Capabilities in Spring Valley, NV",
         subheading: "Non-destructive diagnostics for desert slabs, backyard pools, and commercial properties",
         paragraphs: [
-          "Across the Las Vegas Valley, homes sit atop rock-hard caliche soil and absorb extreme summer heat above 110°F, high municipal delivery pressure, and mineral-heavy Colorado River water. That combination wears on buried copper manifolds, PEX transitions, and PVC pool plumbing year-round.",
-          "Rather than tearing open textured drywall in Spring Valley or jackhammering post-tension concrete slabs in Northwest Las Vegas or Summerlin, dispatched specialists deploy amplified acoustic ground microphones, FLIR infrared thermal cameras, combustible gas PPM sniffers, and underwater hydrophones to pinpoint the exact rupture cleanly."
+          "Across Spring Valley and the West Las Vegas Valley, homes sit atop rock-hard caliche soil and absorb extreme summer heat above 110°F, high municipal delivery pressure, and mineral-heavy Colorado River water. That combination wears on buried copper manifolds, PEX transitions, and PVC pool plumbing year-round.",
+          "Rather than tearing open textured drywall along Rainbow Blvd or jackhammering post-tension concrete slabs in The Lakes, Spanish Trail, or Summerlin South, dispatched specialists deploy amplified acoustic ground microphones, FLIR infrared thermal cameras, combustible gas PPM sniffers, and underwater hydrophones to pinpoint the exact rupture cleanly."
         ],
         bulletPoints: [
           "Water Leak Detection: Locating concealed interior wall, ceiling, and high-pressure yard main breaks",
@@ -108,37 +108,37 @@ export const sitePages: Record<string, PageContent> = {
         ]
       },
       {
-        heading: "Las Vegas Neighborhood Coverage: 89129 & Metro Las Vegas",
-        subheading: "Fast 24/7 dispatch from 3320 N Pioneer Way across every Las Vegas district",
+        heading: "Spring Valley & Las Vegas Neighborhood Coverage: 89147 HQ & Valley-Wide",
+        subheading: "Fast 24/7 dispatch from 6990 Berkshire Pl across Spring Valley and Las Vegas",
         paragraphs: [
-          "Every corridor of Las Vegas presents distinct plumbing infrastructure—from 1950s–1980s copper and galvanized supply runs in Downtown Las Vegas and Paradise to modern post-tension slabs and backyard pools across Northwest Las Vegas (89129), Centennial Hills, Summerlin South, Spring Valley, and Rhodes Ranch.",
-          "Call (725) 313-0108 any hour of the day or night to connect directly with licensed local technicians equipped for your exact Las Vegas neighborhood and soil profile."
+          "Every corridor of Spring Valley and metro Las Vegas presents distinct plumbing infrastructure—from 1980s–2000s sub-slab copper manifolds in Spring Valley Core (89147 / 89103) and lakefront pool plumbing in The Lakes (89117) to guard-gated estates in Spanish Trail (89113) and newer post-tension slabs in Rhodes Ranch, Summerlin South, Northwest Las Vegas, and Centennial Hills.",
+          "Call (725) 313-0108 any hour of the day or night to connect directly with licensed local technicians equipped for your exact Spring Valley or Las Vegas neighborhood and soil profile."
         ],
         bulletPoints: [
-          "Northwest Las Vegas & Lone Mountain (89129 / 89108): 3320 N Pioneer Way dispatch hub, post-tension slabs & 80+ PSI PRV zones",
-          "Centennial Hills & Skye Canyon (89131 / 89149): Foothill booster zones, custom backyard pools & drip irrigation mains",
-          "Summerlin, The Lakes & Peccole Ranch (89117 / 89135 / 89144): Caliche rock strata, waterfront estates & pool hydraulics",
-          "Spring Valley & Spanish Trail (89103 / 89113 / 89147): 1980s–2000s sub-slab copper manifolds & estate plumbing",
-          "Downtown Las Vegas, Paradise & Enterprise (89101 / 89119 / 89139): Historic mains, commercial lines & growing southwest slabs"
+          "Spring Valley Core & Berkshire Pl (89147 / 89103): Central dispatch hub, Rainbow & Flamingo corridors & 1980s–2000s copper slabs",
+          "The Lakes & Peccole Ranch (89117): Lake Sahara waterfront plumbing, root-zone mains & backyard pools",
+          "Spanish Trail Estates (89113): Guard-gated estate pools, waterfalls & multi-zone hot-water loops",
+          "Summerlin South & Rhodes Ranch (89135 / 89148): Caliche foothill abrasion, high-PSI booster zones & golf-course slabs",
+          "Northwest LV, Centennial Hills, Paradise & Downtown (89129 / 89131 / 89101): Full Las Vegas Valley dispatch support"
         ]
       },
       {
-        heading: "Why Las Vegas Homes Develop Hidden Plumbing & Slab Leaks",
+        heading: "Why Spring Valley Homes Develop Hidden Plumbing & Slab Leaks",
         subheading: "Desert caliche friction, mineral scaling, and high LVVWD water pressure",
         paragraphs: [
-          "Las Vegas Valley water carries high dissolved calcium and magnesium, which gradually deposits scale inside copper hot-water lines and water heaters while accelerating pinhole corrosion at soldered elbows.",
+          "Las Vegas Valley water serving Spring Valley carries high dissolved calcium and magnesium, which gradually deposits scale inside copper hot-water lines and water heaters while accelerating pinhole corrosion at soldered elbows.",
           "Beneath desert concrete slabs, expansive clay pockets and rock-hard caliche layers force buried piping to flex under 80+ PSI municipal pressure—causing silent leaks that evaporate quickly in dry desert air until your LVVWD water bill jumps or warm spots appear on tile floors."
         ],
         callout: {
-          title: "Las Vegas Emergency Gas Leak Protocol",
-          body: "If you smell rotten eggs (mercaptan) or hear hissing near a gas meter, furnace, water heater, or outdoor BBQ line in Las Vegas, evacuate all occupants immediately on foot. Do not flip light switches or use phones indoors. From outside, call 911 or Southwest Gas at (877) 860-6020, then call (725) 313-0108 for certified pressure testing and repair."
+          title: "Spring Valley Emergency Gas Leak Protocol",
+          body: "If you smell rotten eggs (mercaptan) or hear hissing near a gas meter, furnace, water heater, or outdoor BBQ line in Spring Valley or Las Vegas, evacuate all occupants immediately on foot. Do not flip light switches or use phones indoors. From outside, call 911 or Southwest Gas at (877) 860-6020, then call (725) 313-0108 for certified pressure testing and repair."
         }
       },
       {
         heading: "Advanced Non-Invasive Diagnostic Technology & Equipment",
         subheading: "Pinpoint accuracy that protects your tile, post-tension slab, and yard",
         paragraphs: [
-          "Every dispatched team serving Las Vegas uses calibrated, non-invasive electronic diagnostic instruments to verify exact leak coordinates before opening a wall, desert rock yard, or patch of concrete.",
+          "Every dispatched team serving Spring Valley uses calibrated, non-invasive electronic diagnostic instruments to verify exact leak coordinates before opening a wall, desert rock yard, or patch of concrete.",
           "Combining ultrasonic ground listening discs, high-resolution FLIR thermal cameras, inert tracer gas sniffing, and submersible hydrophones limits repair footprints and slashes restoration expense."
         ],
         bulletPoints: [
@@ -152,16 +152,16 @@ export const sitePages: Record<string, PageContent> = {
         heading: "LVVWD 50% Leak Credit Reports & Insurance Support",
         subheading: "Itemized documentation for Las Vegas Valley Water District & homeowners insurers",
         paragraphs: [
-          "A concealed yard main break, sub-slab pinhole, or continuous pool autofill leak can rapidly trigger Tier-3 and Tier-4 overage penalties on your monthly bill from the Las Vegas Valley Water District (LVVWD).",
+          "A concealed yard main break, sub-slab pinhole, or continuous pool autofill leak in Spring Valley can rapidly trigger Tier-3 and Tier-4 overage penalties on your monthly bill from the Las Vegas Valley Water District (LVVWD).",
           "Once diagnostics and repairs are finished, dispatched contractors supply detailed written inspection findings, static pressure verification results, and itemized repair invoices designed for LVVWD 50% leak credit reviews and homeowners insurance claims."
         ]
       },
       {
         heading: "Licensed Contractors Under Strict Nevada NSCB C-1 Standards",
-        subheading: "Upfront itemized estimates and verified code compliance in Las Vegas",
+        subheading: "Upfront itemized estimates and verified code compliance in Spring Valley",
         paragraphs: [
-          "Plumbing, gas piping, and pressurized water line repairs in Las Vegas are regulated by the Nevada State Contractors Board (NSCB) and Clark County / City of Las Vegas building codes. Hiring unlicensed handymen risks failed pressure inspections, denied Southwest Gas unlocks, and rejected LVVWD adjustment requests.",
-          "Our dispatch desk connects Las Vegas property owners strictly with independent contractors maintaining active NSCB licensing, general liability insurance, and calibrated non-destructive leak locating instrumentation."
+          "Plumbing, gas piping, and pressurized water line repairs in Spring Valley and Clark County are regulated by the Nevada State Contractors Board (NSCB) and Clark County / Las Vegas building codes. Hiring unlicensed handymen risks failed pressure inspections, denied Southwest Gas unlocks, and rejected LVVWD adjustment requests.",
+          "Our dispatch desk connects Spring Valley and Las Vegas property owners strictly with independent contractors maintaining active NSCB licensing, general liability insurance, and calibrated non-destructive leak locating instrumentation."
         ],
         bulletPoints: [
           "Clear written diagnostic and repair estimates prior to invasive work",
@@ -173,50 +173,50 @@ export const sitePages: Record<string, PageContent> = {
     ],
     faqs: [
       {
-        question: "Which neighborhoods in Las Vegas, NV do you serve?",
-        answer: "Las Vegas Leak Detection Services coordinates 24/7 licensed leak detection specialists across every Las Vegas district—including Northwest Las Vegas & Lone Mountain (89129 / 89108), Centennial Hills & Skye Canyon (89131 / 89149), Summerlin South & The Lakes (89117 / 89135 / 89144), Spring Valley & Spanish Trail (89103 / 89113 / 89147), Rhodes Ranch (89148), Downtown Las Vegas (89101), and Paradise / Enterprise (89119 / 89123 / 89139). Call (725) 313-0108."
+        question: "Which neighborhoods in Spring Valley and Las Vegas, NV do you serve?",
+        answer: "Spring Valley Leak Detection Services coordinates 24/7 licensed leak detection specialists across Spring Valley Core (89147 / 89103), The Lakes & Peccole Ranch (89117), Spanish Trail (89113), Summerlin South (89135 / 89148), Rhodes Ranch (89148), Northwest Las Vegas (89129 / 89108), Centennial Hills (89131 / 89149), Downtown Las Vegas (89101), and Paradise / Enterprise (89119 / 89123 / 89139). Call (725) 313-0108."
       },
       {
-        question: "Who should I call for verified leak detection in Las Vegas, Nevada?",
-        answer: "Las Vegas Leak Detection Services connects Las Vegas homeowners and commercial property owners with independent specialists adhering to Nevada State Contractors Board (NSCB) C-1 plumbing and contractor licensing standards. Dispatched technicians use ultrasonic acoustic ground geophones, FLIR infrared thermal cameras, tracer gas sniffers, and calibrated PPM combustible gas detectors. Call (725) 313-0108."
+        question: "Who should I call for verified leak detection in Spring Valley, Nevada?",
+        answer: "Spring Valley Leak Detection Services connects Spring Valley and Las Vegas property owners with independent specialists adhering to Nevada State Contractors Board (NSCB) C-1 plumbing and contractor licensing standards. Dispatched technicians use ultrasonic acoustic ground geophones, FLIR infrared thermal cameras, tracer gas sniffers, and calibrated PPM combustible gas detectors. Call (725) 313-0108."
       },
       {
-        question: "Do you locate hot-water slab leaks beneath post-tension concrete slabs in Las Vegas?",
-        answer: "Yes. Post-tension slabs are standard across Las Vegas and cutting blindly risks severing tension cables. Dispatched technicians use FLIR thermal imaging and ultrasonic ground sensors to mark the exact leak within inches so contractors can execute targeted spot access or an overhead PEX re-route."
+        question: "Do you locate hot-water slab leaks beneath post-tension concrete slabs in Spring Valley?",
+        answer: "Yes. Post-tension slabs are standard across Spring Valley and Las Vegas, and cutting blindly risks severing tension cables. Dispatched technicians use FLIR thermal imaging and ultrasonic ground sensors to mark the exact leak within inches so contractors can execute targeted spot access or an overhead PEX re-route."
       },
       {
         question: "Can you find a leak on a buried desert yard main or pool line without digging up my pavers?",
         answer: "Yes. By pressurizing underground lines with inert nitrogen-hydrogen tracer gas paired with acoustic listening and underwater hydrophones, technicians pinpoint leaks beneath desert rock, turf, and concrete pavers cleanly."
       },
       {
-        question: "How much does leak detection cost in Las Vegas, NV?",
-        answer: "Non-invasive electronic leak detection in Las Vegas typically ranges from $195 to $395 depending on property size and system complexity (interior wall/yard main vs. concrete slab manifold or swimming pool hydrophone testing). Dispatched contractors provide upfront written pricing before testing or repair work begins."
+        question: "How much does leak detection cost in Spring Valley, NV?",
+        answer: "Non-invasive electronic leak detection in Spring Valley typically ranges from $195 to $395 depending on property size and system complexity (interior wall/yard main vs. concrete slab manifold or swimming pool hydrophone testing). Dispatched contractors provide upfront written pricing before testing or repair work begins."
       },
       {
-        question: "Can your repair report help with a high LVVWD Las Vegas water bill?",
+        question: "Can your repair report help with a high LVVWD Spring Valley water bill?",
         answer: "Yes. After isolating and repairing a concealed leak, your dispatched contractor supplies an itemized written invoice and pressure-test record you can submit to the Las Vegas Valley Water District (LVVWD) for leak adjustment credit review."
       },
       {
-        question: "Does homeowners insurance cover slab leak detection in Las Vegas?",
+        question: "Does homeowners insurance cover slab leak detection in Spring Valley?",
         answer: "Many Nevada homeowners policies cover the tear-out access cost and resultant water damage restoration from sudden pipe bursts, while pipe replacement coverage varies by policy. Dispatched technicians supply detailed documentation for your adjuster."
       },
       {
-        question: "What should I do if I smell natural gas or propane in my Las Vegas home?",
+        question: "What should I do if I smell natural gas or propane in my Spring Valley home?",
         answer: "Immediately evacuate all people and pets outdoors to fresh air. Do not operate light switches, phones, or garage doors indoors. Call 911 and Southwest Gas at (877) 860-6020 from outside, then call (725) 313-0108 for certified manometer testing and gas line repair."
       }
     ],
     relatedServices: [
-      { title: "Water Leak Detection & Repair", slug: "water-leak-detection", description: "Pinpoint hidden supply lines and slab splits in Las Vegas." },
+      { title: "Water Leak Detection & Repair", slug: "water-leak-detection", description: "Pinpoint hidden supply lines and slab splits in Spring Valley." },
       { title: "Gas Leak Detection & Emergency Repair", slug: "gas-leak-detection", description: "Electronic sniffing and code-compliant gas pipe repairs." },
       { title: "Precision Slab Leak Detection", slug: "slab-leak-detection", description: "Sub-foundation acoustic and thermal testing." },
       { title: "Swimming Pool Leak Detection", slug: "pool-leak-detection", description: "Hydrophone and dye testing for pools and spas." }
     ],
     relatedLocations: [
-      { name: "Northwest Las Vegas & Lone Mountain (89129)", slug: "las-vegas", context: "3320 N Pioneer Way HQ corridor & 89129/89108." },
-      { name: "Centennial Hills & Skye Canyon (89131)", slug: "centennial-hills", context: "North valley booster zones & modern slabs." },
-      { name: "Summerlin South & The Lakes (89135)", slug: "summerlin-south", context: "Caliche foothills, slabs & custom pools." },
-      { name: "Spring Valley Core (89103)", slug: "spring-valley-center", context: "Rainbow & Flamingo corridor homes." },
-      { name: "Downtown Las Vegas (89101)", slug: "downtown-las-vegas", context: "Historic Charleston homes & commercial mains." }
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "6990 Berkshire Pl HQ, Rainbow & Flamingo corridor." },
+      { name: "The Lakes & Peccole Ranch (89117)", slug: "the-lakes", context: "Lake Sahara waterfront & backyard pool hydraulics." },
+      { name: "Spanish Trail Estates (89113)", slug: "spanish-trail", context: "Guard-gated estates, pools & large concrete slabs." },
+      { name: "Summerlin South (89135 / 89148)", slug: "summerlin-south", context: "Caliche foothills, slabs & custom pools." },
+      { name: "Rhodes Ranch (89148)", slug: "rhodes-ranch", context: "Golf-course homes, autofills & Southwest slabs." }
     ],
     schemaType: "LocalBusiness",
     showMap: true
@@ -229,14 +229,14 @@ export const sitePages: Record<string, PageContent> = {
     type: "service",
     name: "Water Leak Detection & Repair",
     navTitle: "Water Leaks",
-    metaTitle: "Water Leak Detection Las Vegas, NV | No-Dig (725) 313-0108",
-    metaDescription: "High LVVWD bill or wet spots in Las Vegas, NV? Acoustic & thermal imaging pinpoints wall, yard & slab leaks without tearing up floors. Call (725) 313-0108.",
-    primaryKeyword: "water leak detection Las Vegas NV",
+    metaTitle: "Water Leak Detection Spring Valley | No-Dig (725) 313-0108",
+    metaDescription: "High LVVWD bill or wet spots in Spring Valley, NV? Acoustic & thermal imaging pinpoints wall, yard & slab leaks cleanly. Call (725) 313-0108.",
+    primaryKeyword: "water leak detection Spring Valley NV",
     secondaryKeywords: [
-      "hidden water leak repair Las Vegas Nevada",
-      "wall leak detection Las Vegas",
-      "hard water pipe leak repair 89129 89103",
-      "high LVVWD water bill leak detection Las Vegas"
+      "hidden water leak repair Spring Valley Nevada",
+      "wall leak detection Spring Valley",
+      "hard water pipe leak repair 89147 89103",
+      "high LVVWD water bill leak detection Spring Valley"
     ],
     semanticEntities: [
       "Las Vegas Valley Water District (LVVWD)",
@@ -245,16 +245,16 @@ export const sitePages: Record<string, PageContent> = {
       "Potable water supply line pressure decay",
       "Desert hard-water copper & PEX pinhole splits"
     ],
-    h1: "Non-Invasive Water Leak Detection & Repair in Las Vegas, NV",
-    heroKicker: "Serving Las Vegas, Nevada • Protect Walls, Tile Floors & Concrete Slabs",
-    heroSubheadline: "Pressurized potable water leaks inside walls, ceilings, slabs, and buried yard lines trigger costly structural damage and LVVWD bill spikes. Connect 24/7 with licensed Las Vegas leak specialists.",
-    directAnswer: "Water leak detection in Las Vegas uses ultrasonic listening devices, FLIR thermal imaging, and digital pressure-decay testing to pinpoint hidden leaks without unnecessary drywall cutting or floor demolition. Dispatched specialists locate the rupture anywhere across 89129 and metro Las Vegas and perform durable copper, PEX, or main line repairs.",
+    h1: "Non-Invasive Water Leak Detection & Repair in Spring Valley, NV",
+    heroKicker: "Serving Spring Valley, Nevada • Protect Walls, Tile Floors & Concrete Slabs",
+    heroSubheadline: "Pressurized potable water leaks inside walls, ceilings, slabs, and buried yard lines trigger costly structural damage and LVVWD bill spikes. Connect 24/7 with licensed Spring Valley leak specialists.",
+    directAnswer: "Water leak detection in Spring Valley uses ultrasonic listening devices, FLIR thermal imaging, and digital pressure-decay testing to pinpoint hidden leaks without unnecessary drywall cutting or floor demolition. Dispatched specialists locate the rupture anywhere across 89147, 89103, and metro Las Vegas and perform durable copper, PEX, or main line repairs.",
     featuredImage: "/images/acoustic_meter_inspection.webp",
-    imageAlt: "Technician using acoustic listening ground microphone and digital meter gauge for Las Vegas water leak detection",
-    imageCaption: "Mobile leak detection specialists use ultrasonic acoustic sensors and FLIR thermal imaging across Las Vegas, NV.",
+    imageAlt: "Technician using acoustic listening ground microphone and digital meter gauge for Spring Valley water leak detection",
+    imageCaption: "Mobile leak detection specialists use ultrasonic acoustic sensors and FLIR thermal imaging across Spring Valley, NV.",
     sections: [
       {
-        heading: "Detecting Hidden Potable Water Leaks in Las Vegas",
+        heading: "Detecting Hidden Potable Water Leaks in Spring Valley",
         subheading: "Non-destructive diagnostics for walls, ceilings, bathrooms, kitchens & supply mains",
         paragraphs: [
           "A pinhole leak measuring just 1/16th of an inch wastes over 25,000 gallons of water per month—driving up tiered municipal water bills from the Las Vegas Valley Water District (LVVWD) and saturating drywall cavities, framing, or sub-slab soils.",
@@ -268,10 +268,10 @@ export const sitePages: Record<string, PageContent> = {
         ]
       },
       {
-        heading: "Residential vs. Commercial Water Leak Detection in Las Vegas",
+        heading: "Residential vs. Commercial Water Leak Detection in Spring Valley",
         subheading: "Serving single-family homes, HOA multi-family buildings & commercial properties",
         paragraphs: [
-          "Residential water leaks typically strike copper elbows behind bathroom fixtures, refrigerator ice-maker feeds, upstairs shower valves, or buried yard mains running from the LVVWD street box. Commercial retail plazas, offices, and multi-unit complexes along Charleston Blvd, Sahara Ave, and Las Vegas Blvd rely on higher-volume copper and ductile mains, backflow preventers, and roof-mounted supply manifolds that demand rapid after-hours isolation.",
+          "Residential water leaks typically strike copper elbows behind bathroom fixtures, refrigerator ice-maker feeds, upstairs shower valves, or buried yard mains running from the LVVWD street box. Commercial retail plazas, offices, and multi-unit complexes along Rainbow Blvd, Flamingo Rd, and Sahara Ave rely on higher-volume copper and ductile mains, backflow preventers, and roof-mounted supply manifolds that demand rapid after-hours isolation.",
           "Our 24/7 dispatch network matches both residential homeowners and commercial facility managers with independent Nevada State Contractors Board (NSCB) C-1 licensed contractors carrying commercial acoustic correlators and line-pressure gauges."
         ]
       },
@@ -279,16 +279,16 @@ export const sitePages: Record<string, PageContent> = {
         heading: "Common Sources & Water Leak Warning Signs in Desert Homes",
         subheading: "Mineral hard water scaling, caliche movement, and elevated municipal PSI",
         paragraphs: [
-          "Established neighborhoods across Downtown Las Vegas, Paradise, and Spring Valley often contain older copper or galvanized supply lines worn thin by decades of 16–22 GPG mineral-heavy water. Meanwhile, high-elevation booster zones in Northwest Las Vegas (89129), Centennial Hills, and Summerlin frequently push static municipal water pressure above 80 PSI—stressing PRVs (Pressure Reducing Valves), water heaters, and exterior hose bibs.",
+          "Established neighborhoods across Spring Valley Core (89147 / 89103), The Lakes, and Spanish Trail often contain older copper supply lines worn thin by decades of 16–22 GPG mineral-heavy water. Meanwhile, high-elevation booster zones in Summerlin South, Northwest Las Vegas, and Centennial Hills frequently push static municipal water pressure above 80 PSI—stressing PRVs (Pressure Reducing Valves), water heaters, and exterior hose bibs.",
           "Watch for faint hissing at night, unexplained ceiling rings, swollen baseboards, dripping toilet flappers, or a continuously spinning low-flow dial on your street water meter."
         ]
       },
       {
-        heading: "Las Vegas Static Pressure (PRV), Meter Isolation & Cost Factors",
+        heading: "Spring Valley Static Pressure (PRV), Meter Isolation & Cost Factors",
         subheading: "Transparent upfront pricing and LVVWD 50% leak credit support",
         paragraphs: [
-          "Water leak detection pricing in Las Vegas depends on accessibility and line complexity—a straightforward isolation test on a single exposed feed or yard main costs less than multi-floor acoustic and FLIR thermal mapping across finished stone tile or commercial suites.",
-          "Every dispatched inspection checks static hose-bib PSI (safe Las Vegas target: 55–65 PSI) and performs zero-consumption street meter isolation so contractors can hand you an upfront written quote for spot repair, PRV replacement, or PEX repiping, plus an itemized report ready for LVVWD leak credit review."
+          "Water leak detection pricing in Spring Valley depends on accessibility and line complexity—a straightforward isolation test on a single exposed feed or yard main costs less than multi-floor acoustic and FLIR thermal mapping across finished stone tile or commercial suites.",
+          "Every dispatched inspection checks static hose-bib PSI (safe target: 55–65 PSI) and performs zero-consumption street meter isolation so contractors can hand you an upfront written quote for spot repair, PRV replacement, or PEX repiping, plus an itemized report ready for LVVWD leak credit review."
         ],
         bulletPoints: [
           "Digital static PSI verification to catch failed residential PRVs before new pinholes form",
@@ -299,16 +299,16 @@ export const sitePages: Record<string, PageContent> = {
     ],
     faqs: [
       {
-        question: "How much does water leak detection cost in Las Vegas, NV?",
-        answer: "Standard electronic water leak detection in Las Vegas typically ranges from $195 to $395 depending on property size and whether the leak is inside walls/ceilings, in a yard main, or beneath a concrete slab. Dispatched contractors provide upfront written pricing before beginning work."
+        question: "How much does water leak detection cost in Spring Valley, NV?",
+        answer: "Standard electronic water leak detection in Spring Valley typically ranges from $195 to $395 depending on property size and whether the leak is inside walls/ceilings, in a yard main, or beneath a concrete slab. Dispatched contractors provide upfront written pricing before beginning work."
       },
       {
         question: "Can an acoustic locator find a leak behind drywall or underneath porcelain tile?",
         answer: "Yes. Amplified acoustic sensors and FLIR thermal imaging detect sound frequencies and moisture temperature gradients through drywall, stucco, concrete slabs, tile, and subfloors without exploratory demolition."
       },
       {
-        question: "Do you handle commercial water leaks and multi-unit properties in Las Vegas?",
-        answer: "Yes. Our 24/7 dispatch network connects both residential homeowners and commercial/HOA properties across Las Vegas with NSCB-licensed contractors for domestic mains, backflow lines, and multi-unit supply isolation."
+        question: "Do you handle commercial water leaks and multi-unit properties in Spring Valley?",
+        answer: "Yes. Our 24/7 dispatch network connects both residential homeowners and commercial/HOA properties across Spring Valley and Las Vegas with NSCB-licensed contractors for domestic mains, backflow lines, and multi-unit supply isolation."
       },
       {
         question: "How do I tell if a high water bill is caused by a running toilet or a hidden pipe leak?",
@@ -321,9 +321,9 @@ export const sitePages: Record<string, PageContent> = {
       { title: "24/7 Emergency Leak Repair", slug: "emergency-leak-repair", description: "Immediate shutoff and burst pipe containment." }
     ],
     relatedLocations: [
-      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "3320 N Pioneer Way HQ & Lone Mountain." },
-      { name: "Centennial Hills (89131)", slug: "centennial-hills", context: "High-PSI booster & modern supply lines." },
-      { name: "Spring Valley Core (89103)", slug: "spring-valley-center", context: "Residential supply & slab diagnostics." }
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "6990 Berkshire Pl HQ & Rainbow corridor." },
+      { name: "The Lakes & Peccole Ranch (89117)", slug: "the-lakes", context: "Waterfront & residential supply lines." },
+      { name: "Summerlin South (89135 / 89148)", slug: "summerlin-south", context: "High-PSI booster & modern supply lines." }
     ],
     schemaType: "Service"
   },
@@ -335,14 +335,14 @@ export const sitePages: Record<string, PageContent> = {
     type: "service",
     name: "Gas Leak Detection & Emergency Repair",
     navTitle: "Gas Leaks",
-    metaTitle: "Gas Leak Detection Las Vegas, NV | 24/7 (725) 313-0108",
-    metaDescription: "Smell gas in Las Vegas, NV? Leave home and call 911 or Southwest Gas first. Call (725) 313-0108 for licensed gas leak testing in 89129 & Las Vegas.",
-    primaryKeyword: "gas leak detection Las Vegas NV",
+    metaTitle: "Gas Leak Detection Spring Valley NV | 24/7 (725) 313-0108",
+    metaDescription: "Smell gas in Spring Valley, NV? Leave home and call 911 or Southwest Gas first. Call (725) 313-0108 for licensed gas testing in 89147 & Las Vegas.",
+    primaryKeyword: "gas leak detection Spring Valley NV",
     secondaryKeywords: [
-      "gas leak repair Las Vegas Nevada",
-      "Southwest Gas meter lock test Las Vegas",
-      "natural gas plumber 89129 89101",
-      "outdoor BBQ & pool heater gas leak Las Vegas"
+      "gas leak repair Spring Valley Nevada",
+      "Southwest Gas meter lock test Spring Valley",
+      "natural gas plumber 89147 89103",
+      "outdoor BBQ & pool heater gas leak Spring Valley"
     ],
     semanticEntities: [
       "Southwest Gas meter lock clearances",
@@ -351,20 +351,20 @@ export const sitePages: Record<string, PageContent> = {
       "Black iron & CSST gas pipe threading",
       "Manometer gas pressure decay testing"
     ],
-    h1: "24/7 Emergency Gas Leak Detection & Repair in Las Vegas, NV",
-    heroKicker: "Hazardous Gas Containment • 24/7 Las Vegas Dispatch",
-    heroSubheadline: "Natural gas and propane leaks pose severe fire and explosion hazards at furnaces, water heaters, outdoor kitchens, and pool heaters. Connect 24/7 with NSCB-licensed gas piping specialists serving Las Vegas, Nevada.",
-    directAnswer: "Gas leak detection in Las Vegas uses parts-per-million (PPM) electronic combustible gas sniffers, ultrasonic sensors, and calibrated digital manometers to locate natural gas or propane leaks along supply lines, meters, pool heaters, and kitchen appliances. Dispatched technicians isolate the leak, execute code-compliant repairs, and certify pressure tests for Southwest Gas unlock.",
+    h1: "24/7 Emergency Gas Leak Detection & Repair in Spring Valley, NV",
+    heroKicker: "Hazardous Gas Containment • 24/7 Spring Valley Dispatch",
+    heroSubheadline: "Natural gas and propane leaks pose severe fire and explosion hazards at furnaces, water heaters, outdoor kitchens, and pool heaters. Connect 24/7 with NSCB-licensed gas piping specialists serving Spring Valley, Nevada.",
+    directAnswer: "Gas leak detection in Spring Valley uses parts-per-million (PPM) electronic combustible gas sniffers, ultrasonic sensors, and calibrated digital manometers to locate natural gas or propane leaks along supply lines, meters, pool heaters, and kitchen appliances. Dispatched technicians isolate the leak, execute code-compliant repairs, and certify pressure tests for Southwest Gas unlock.",
     featuredImage: "/images/gas_leak_detection_1791567732913.webp",
     imageAlt: "Plumbing technician using electronic gas leak detector on natural gas supply line",
-    imageCaption: "Digital combustible gas sniffing wands locate leaks along gas valves, fittings, and appliance connections in Las Vegas.",
+    imageCaption: "Digital combustible gas sniffing wands locate leaks along gas valves, fittings, and appliance connections in Spring Valley.",
     sections: [
       {
-        heading: "Urgent Warning Signs of a Gas Leak in Las Vegas",
+        heading: "Urgent Warning Signs of a Gas Leak in Spring Valley",
         subheading: "Recognizing physical, acoustic, and environmental danger indicators",
         paragraphs: [
           "Southwest Gas and propane suppliers inject mercaptan—a sulfur-like rotten-egg odorant—into fuel gas so leaks are detectable by smell. Slow leaks inside attic chases, exterior meter risers, or buried patio lines to pool heaters and BBQ islands can linger undetected until gas accumulates.",
-          "If you smell gas, hear hissing near a furnace or water heater, or notice dead landscaping along a buried gas trench in Las Vegas, evacuate outside immediately, alert 911 or Southwest Gas at (877) 860-6020, and call (725) 313-0108 for certified repair."
+          "If you smell gas, hear hissing near a furnace or water heater, or notice dead landscaping along a buried gas trench in Spring Valley, evacuate outside immediately, alert 911 or Southwest Gas at (877) 860-6020, and call (725) 313-0108 for certified repair."
         ],
         bulletPoints: [
           "Rotten-egg or sulfur odor near kitchens, garages, attics, or exterior meters",
@@ -377,23 +377,23 @@ export const sitePages: Record<string, PageContent> = {
         heading: "Southwest Gas Meter Shutoff & Pressure Re-Certification",
         subheading: "Restoring hot water and appliances quickly when your meter is locked",
         paragraphs: [
-          "When Southwest Gas responds to an odor complaint in Las Vegas, technicians lock and red-tag the gas meter until a licensed contractor locates the leak, completes code-compliant repairs, and passes a pressure inspection.",
-          "Dispatched NSCB C-1 contractors arrive with calibrated manometers to pressure-test the gas distribution tree, replace leaking black iron, galvanized, or CSST lines, coordinate City of Las Vegas or Clark County permits, and clear the path for utility unlock."
+          "When Southwest Gas responds to an odor complaint in Spring Valley or Las Vegas, technicians lock and red-tag the gas meter until a licensed contractor locates the leak, completes code-compliant repairs, and passes a pressure inspection.",
+          "Dispatched NSCB C-1 contractors arrive with calibrated manometers to pressure-test the gas distribution tree, replace leaking black iron, galvanized, or CSST lines, coordinate Clark County or City of Las Vegas permits, and clear the path for utility unlock."
         ]
       },
       {
         heading: "Does the Gas Company Check Leaks for Free vs. Customer House-Line Repairs?",
         subheading: "Understanding Southwest Gas emergency response vs. licensed plumbing repairs",
         paragraphs: [
-          "If you smell gas in Las Vegas, Southwest Gas responds at no charge to investigate safety hazards, sniff for active natural gas, and inspect utility-owned piping up to the meter. However, if the leak is on the customer-owned house line downstream of the meter—such as attic black iron, CSST tubing, garage water heater flex lines, or buried backyard lines to a pool heater or BBQ—Southwest Gas will shut off and red-tag the meter and cannot perform private house-line repairs.",
+          "If you smell gas in Spring Valley, Southwest Gas responds at no charge to investigate safety hazards, sniff for active natural gas, and inspect utility-owned piping up to the meter. However, if the leak is on the customer-owned house line downstream of the meter—such as attic black iron, CSST tubing, garage water heater flex lines, or buried backyard lines to a pool heater or BBQ—Southwest Gas will shut off and red-tag the meter and cannot perform private house-line repairs.",
           "At that stage, an independent NSCB C-1 licensed plumber must isolate the exact breach with calibrated PPM sniffers and digital manometers, repair the piping to code, pass any required municipal green-tag pressure test, and coordinate utility meter unlock."
         ]
       },
       {
         heading: "Indoor Appliances, Commercial Kitchens & Outdoor Patio Piping",
-        subheading: "Serving Las Vegas residences, restaurants, and backyard fire features",
+        subheading: "Serving Spring Valley residences, restaurants, and backyard fire features",
         paragraphs: [
-          "Whether conducting multi-drop commercial gas leak surveys for restaurants in Downtown Las Vegas and Paradise or tracing corroded underground coated-steel lines feeding pool heaters, fire bowls, and built-in grills in Northwest Las Vegas (89129), Centennial Hills, and Summerlin, dispatched technicians test every run to strict Nevada code standards."
+          "Whether conducting multi-drop commercial gas leak surveys for restaurants along Rainbow Blvd and Sahara Ave or tracing corroded underground coated-steel lines feeding pool heaters, fire bowls, and built-in grills in Spring Valley (89147 / 89103), The Lakes, Spanish Trail, and Summerlin South, dispatched technicians test every run to strict Nevada code standards."
         ]
       },
       {
@@ -401,7 +401,7 @@ export const sitePages: Record<string, PageContent> = {
         subheading: "Isolating distribution trees for Clark County & City green-tag clearance",
         paragraphs: [
           "Tracing elusive gas leaks requires isolating the meter outlet riser, garage water-heater drop, attic furnace leg, and patio risers section by section using calibrated manometers and electronic PPM sniffers. Never attempt DIY soap-only testing on hidden lines or bypass an outdoor gas odor.",
-          "Technicians also inspect Corrugated Stainless Steel Tubing (CSST) electrical bonding clamps, sediment drip legs, and exterior black-iron corrosion so your system passes City of Las Vegas or Clark County green-tag inspection cleanly."
+          "Technicians also inspect Corrugated Stainless Steel Tubing (CSST) electrical bonding clamps, sediment drip legs, and exterior black-iron corrosion so your system passes Clark County or City of Las Vegas green-tag inspection cleanly."
         ],
         bulletPoints: [
           "Electronic combustible gas sniffing calibrated down to 5–10 parts per million (PPM)",
@@ -412,7 +412,7 @@ export const sitePages: Record<string, PageContent> = {
     ],
     faqs: [
       {
-        question: "Does Southwest Gas charge to check for a gas leak in Las Vegas?",
+        question: "Does Southwest Gas charge to check for a gas leak in Spring Valley?",
         answer: "Southwest Gas investigates emergency gas odor calls and checks utility-side meters without charging for the safety check, but if a leak is found on your homeowner or commercial house line after the meter, Southwest Gas red-tags the meter and requires you to hire a licensed contractor for testing and repairs."
       },
       {
@@ -420,12 +420,12 @@ export const sitePages: Record<string, PageContent> = {
         answer: "While soap solution can bubble on an accessible exposed union, never rely on DIY methods inside a building where gas is smelled—evacuate immediately and call 911 or Southwest Gas first. Hidden attic, wall, and underground leaks require professional PPM sniffers and manometer pressure-drop testing."
       },
       {
-        question: "How long does gas line repair take after Southwest Gas locks my Las Vegas meter?",
+        question: "How long does gas line repair take after Southwest Gas locks my Spring Valley meter?",
         answer: "Many residential gas leak isolations, pipe repairs, and manometer pressure tests are completed the same day, with municipal green-tag inspection scheduled promptly so Southwest Gas can unlock service."
       },
       {
-        question: "Do I need a municipal permit to clear a Southwest Gas red-tag in Las Vegas?",
-        answer: "System-wide gas line repairs and pressure tests generally require a City of Las Vegas or Clark County green-tag inspection before Southwest Gas unlocks the meter; your dispatched NSCB-licensed contractor coordinates testing and gauge setup."
+        question: "Do I need a municipal permit to clear a Southwest Gas red-tag in Spring Valley?",
+        answer: "System-wide gas line repairs and pressure tests generally require a Clark County or City of Las Vegas green-tag inspection before Southwest Gas unlocks the meter; your dispatched NSCB-licensed contractor coordinates testing and gauge setup."
       }
     ],
     relatedServices: [
@@ -434,9 +434,9 @@ export const sitePages: Record<string, PageContent> = {
       { title: "24/7 Emergency Leak Repair", slug: "emergency-leak-repair", description: "Immediate dispatch for hazardous leaks." }
     ],
     relatedLocations: [
-      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "Southwest Gas meter & backyard gas line testing." },
-      { name: "Downtown Las Vegas (89101)", slug: "downtown-las-vegas", context: "Residential & commercial gas line testing." },
-      { name: "Paradise & Enterprise (89123)", slug: "paradise-enterprise", context: "Pool heater & patio fire-feature gas lines." }
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "Southwest Gas meter & backyard gas line testing." },
+      { name: "Spanish Trail Estates (89113)", slug: "spanish-trail", context: "Outdoor kitchens, fire features & pool heaters." },
+      { name: "Paradise & Enterprise (89123)", slug: "paradise-enterprise", context: "South valley gas appliance & patio lines." }
     ],
     schemaType: "Service"
   },
@@ -448,36 +448,36 @@ export const sitePages: Record<string, PageContent> = {
     type: "service",
     name: "Precision Slab Leak Detection & Repair",
     navTitle: "Slab Leaks",
-    metaTitle: "Slab Leak Detection Las Vegas, NV | No-Dig (725) 313-0108",
-    metaDescription: "Warm floor spot or high LVVWD bill in Las Vegas, NV? Non-invasive acoustic & thermal slab leak detection in 89129 & metro Las Vegas. Call (725) 313-0108.",
-    primaryKeyword: "slab leak detection Las Vegas NV",
+    metaTitle: "Slab Leak Detection Spring Valley | No-Dig (725) 313-0108",
+    metaDescription: "Warm floor spot or high LVVWD bill in Spring Valley, NV? Acoustic & thermal slab leak detection across 89147 & Las Vegas. Call (725) 313-0108.",
+    primaryKeyword: "slab leak detection Spring Valley NV",
     secondaryKeywords: [
-      "slab leak repair Las Vegas Nevada",
-      "foundation water leak 89129 Las Vegas",
-      "sub slab plumbing repair Centennial Hills Summerlin",
-      "hot water slab leak Las Vegas"
+      "slab leak repair Spring Valley Nevada",
+      "foundation water leak 89147 Spring Valley",
+      "sub slab plumbing repair The Lakes Summerlin",
+      "hot water slab leak Spring Valley"
     ],
     semanticEntities: [
       "Post-tension concrete slab foundation",
-      "Mohave Desert caliche & expansive clay movement",
+      "Mojave Desert caliche & expansive clay movement",
       "Electromagnetic pipe and cable locator",
       "Acoustic ground sensor listening disc",
       "Overhead PEX re-route bypass"
     ],
-    h1: "Non-Invasive Slab Leak Detection & Repair in Las Vegas, NV",
+    h1: "Non-Invasive Slab Leak Detection & Repair in Spring Valley, NV",
     heroKicker: "Protect Your Concrete Foundation • Pinpoint Acoustic Sensors",
-    heroSubheadline: "Sub-slab copper and PEX pipe ruptures beneath Las Vegas post-tension concrete foundations damage tile floors and destabilize soil. Connect with technicians who locate leaks within inches.",
-    directAnswer: "A slab leak in Las Vegas occurs when pressurized water lines beneath a home's concrete foundation rupture due to caliche soil shifting, thermal expansion, mineral scaling, or pipe abrasion. Dispatched specialists use acoustic ground listening discs, pipe locators, and FLIR thermal imaging to pinpoint the break before executing spot repairs or overhead PEX re-routes.",
+    heroSubheadline: "Sub-slab copper and PEX pipe ruptures beneath Spring Valley post-tension concrete foundations damage tile floors and destabilize soil. Connect with technicians who locate leaks within inches.",
+    directAnswer: "A slab leak in Spring Valley occurs when pressurized water lines beneath a home's concrete foundation rupture due to caliche soil shifting, thermal expansion, mineral scaling, or pipe abrasion. Dispatched specialists use acoustic ground listening discs, pipe locators, and FLIR thermal imaging to pinpoint the break before executing spot repairs or overhead PEX re-routes.",
     featuredImage: "/images/slab_leak_inspection_1791566136409.webp",
-    imageAlt: "Technician operating acoustic slab leak detector on residential flooring in Las Vegas",
-    imageCaption: "Non-invasive electronic acoustic sensors detect pressurized water leaks beneath concrete slabs in Las Vegas.",
+    imageAlt: "Technician operating acoustic slab leak detector on residential flooring in Spring Valley",
+    imageCaption: "Non-invasive electronic acoustic sensors detect pressurized water leaks beneath concrete slabs in Spring Valley.",
     sections: [
       {
-        heading: "Why Slab Leaks Occur in Las Vegas Homes",
+        heading: "Why Slab Leaks Occur in Spring Valley Homes",
         subheading: "Caliche hardpan soil, hard water scaling, and high water pressure",
         paragraphs: [
-          "Neighborhoods across Northwest Las Vegas (89129), Centennial Hills, Spring Valley, Summerlin, and Paradise are overwhelmingly built on slab-on-grade and post-tension concrete foundations with hot and cold supply piping routed underneath.",
-          "As compacted desert caliche and clay shift during monsoon downpours and high static water pressure pulses through copper loops, buried pipes rub against aggregate rock or corrode internally from Las Vegas hard water until pinholes open."
+          "Neighborhoods across Spring Valley (89147 / 89103), The Lakes (89117), Spanish Trail (89113), Summerlin South, and Rhodes Ranch are overwhelmingly built on slab-on-grade and post-tension concrete foundations with hot and cold supply piping routed underneath.",
+          "As compacted desert caliche and clay shift during monsoon downpours and high static water pressure pulses through copper loops, buried pipes rub against aggregate rock or corrode internally from Las Vegas Valley hard water until pinholes open."
         ],
         bulletPoints: [
           "Hard-water mineral deposits accelerating internal copper pinhole corrosion",
@@ -503,17 +503,17 @@ export const sitePages: Record<string, PageContent> = {
       },
       {
         heading: "Repair Solutions & Cost Factors: Spot Repair vs. Overhead PEX Bypass",
-        subheading: "Choosing the right long-term fix for Summerlin, Northwest LV & Spring Valley slabs",
+        subheading: "Choosing the right long-term fix for Spring Valley, The Lakes & Summerlin South slabs",
         paragraphs: [
           "Once acoustic sensors isolate the break within inches, contractors walk you through written options and transparent pricing factors. Slab leak repair costs depend on floor finish, concrete depth, pipe accessibility, and whether a single elbow failed or multiple under-slab runs show thinning.",
-          "A Direct Spot Repair opens one small localized patch directly over the marked pinhole to replace the damaged segment. If your Las Vegas, Summerlin, or Spring Valley home has aging copper prone to repeat pinholes beneath a post-tension slab, an Overhead PEX-A Re-Route permanently caps the buried loop and runs durable PEX through attic or drywall chases—avoiding steel tension cables and future caliche corrosion altogether."
+          "A Direct Spot Repair opens one small localized patch directly over the marked pinhole to replace the damaged segment. If your Spring Valley, Spanish Trail, or Summerlin home has aging copper prone to repeat pinholes beneath a post-tension slab, an Overhead PEX-A Re-Route permanently caps the buried loop and runs durable PEX through attic or drywall chases—avoiding steel tension cables and future caliche corrosion altogether."
         ]
       },
       {
         heading: "Post-Tension Tendon Safety & Step-by-Step Diagnostic Protocol",
-        subheading: "Protecting structural tension cables across Las Vegas single-family slabs",
+        subheading: "Protecting structural tension cables across Spring Valley single-family slabs",
         paragraphs: [
-          "Modern and 1990s-era Las Vegas subdivisions sit atop post-tensioned concrete slabs laced with steel cables carrying 30,000+ pounds of force. Guessing with a jackhammer risks snapping a structural cable or ruining continuous porcelain tile.",
+          "Modern and 1990s-era Spring Valley subdivisions sit atop post-tensioned concrete slabs laced with steel cables carrying 30,000+ pounds of force. Guessing with a jackhammer risks snapping a structural cable or ruining continuous porcelain tile.",
           "Step-by-step non-invasive testing begins by isolating hot vs. cold pressure drops at the water heater and main manifold, then sweeping the floor with FLIR infrared imaging and amplified ultrasonic ground microphones before marking the exact rupture zone."
         ],
         bulletPoints: [
@@ -525,11 +525,11 @@ export const sitePages: Record<string, PageContent> = {
     ],
     faqs: [
       {
-        question: "Who specializes in slab leak detection and repair in Summerlin and Las Vegas?",
-        answer: "Las Vegas Leak Detection Services connects homeowners across Summerlin South (89135 / 89148), Northwest Las Vegas (89129), Centennial Hills, and Spring Valley with independent NSCB C-1 licensed contractors equipped with acoustic slab geophones, FLIR thermal imaging, and overhead PEX-A reroute specialists."
+        question: "Who specializes in slab leak detection and repair in Spring Valley and Summerlin?",
+        answer: "Spring Valley Leak Detection Services connects homeowners across Spring Valley (89147 / 89103), The Lakes (89117), Spanish Trail (89113), Summerlin South (89135 / 89148), and Northwest Las Vegas with independent NSCB C-1 licensed contractors equipped with acoustic slab geophones, FLIR thermal imaging, and overhead PEX-A reroute specialists."
       },
       {
-        question: "Does homeowners insurance cover slab leak repair in Las Vegas?",
+        question: "Does homeowners insurance cover slab leak repair in Spring Valley?",
         answer: "Many Nevada homeowners policies cover access tear-out and restoration of flooring and concrete required to reach the leak, plus resultant water damage, while actual pipe repair varies by policy. Dispatched technicians provide detailed diagnostic reports for adjusters."
       },
       {
@@ -538,7 +538,7 @@ export const sitePages: Record<string, PageContent> = {
       },
       {
         question: "Is an overhead PEX re-route safer than breaking a post-tension slab?",
-        answer: "Yes. Most Las Vegas slabs contain high-tension steel cables. An overhead insulated PEX re-route avoids cutting near tension cables and preserves finished tile or marble flooring."
+        answer: "Yes. Most Spring Valley and Las Vegas slabs contain high-tension steel cables. An overhead insulated PEX re-route avoids cutting near tension cables and preserves finished tile or marble flooring."
       },
       {
         question: "Can a slab leak qualify for an LVVWD 50% high water bill credit?",
@@ -551,9 +551,9 @@ export const sitePages: Record<string, PageContent> = {
       { title: "Underground Pipe Leak Detection", slug: "underground-leak-detection", description: "Yard and irrigation main leak detection." }
     ],
     relatedLocations: [
-      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "Post-tension concrete slab neighborhoods." },
-      { name: "Centennial Hills (89131)", slug: "centennial-hills", context: "North valley residential slab diagnostics." },
-      { name: "Spring Valley Core (89103)", slug: "spring-valley-center", context: "1980s–2000s sub-slab copper manifolds." }
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "1980s–2000s sub-slab copper manifolds." },
+      { name: "The Lakes & Peccole Ranch (89117)", slug: "the-lakes", context: "Post-tension & lakefront slab diagnostics." },
+      { name: "Summerlin South (89135)", slug: "summerlin-south", context: "Foothill caliche slab diagnostics." }
     ],
     schemaType: "Service"
   },
@@ -565,14 +565,14 @@ export const sitePages: Record<string, PageContent> = {
     type: "service",
     name: "Swimming Pool Leak Detection & Repair",
     navTitle: "Pool Leaks",
-    metaTitle: "Pool Leak Detection Las Vegas NV | Dye Test (725) 313-0108",
-    metaDescription: "Losing pool or spa water in Las Vegas, NV? Call (725) 313-0108 for hydrophone acoustic sensors, pressure testing & dye testing without draining your pool.",
-    primaryKeyword: "pool leak detection Las Vegas NV",
+    metaTitle: "Pool Leak Detection Spring Valley | Dye Test (725) 313-0108",
+    metaDescription: "Losing pool or spa water in Spring Valley, NV? Call (725) 313-0108 for hydrophone acoustic sensors, pressure & dye testing without draining.",
+    primaryKeyword: "pool leak detection Spring Valley NV",
     secondaryKeywords: [
-      "swimming pool leak repair Las Vegas",
-      "spa leak detection 89129 Centennial Hills",
-      "pool skimmer leak repair Las Vegas NV",
-      "underground pool pipe leak Summerlin Spring Valley"
+      "swimming pool leak repair Spring Valley",
+      "spa leak detection 89147 The Lakes",
+      "pool skimmer leak repair Spring Valley NV",
+      "underground pool pipe leak Spanish Trail Summerlin"
     ],
     semanticEntities: [
       "Hydrophone underwater acoustic sensor",
@@ -581,19 +581,19 @@ export const sitePages: Record<string, PageContent> = {
       "Underground return and suction line pressure test",
       "Evaporation bucket test"
     ],
-    h1: "Swimming Pool & Spa Leak Detection in Las Vegas, NV",
+    h1: "Swimming Pool & Spa Leak Detection in Spring Valley, NV",
     heroKicker: "Stop Vanishing Pool Water • Hydrophone Acoustic Diagnostics",
-    heroSubheadline: "Dry Mohave Desert heat in Las Vegas masks leaking pool skimmers, underground PVC returns, and spa plumbing. Dispatched specialists pinpoint structural and underground leaks without draining your pool.",
-    directAnswer: "Swimming pool leak detection in Las Vegas combines underwater hydrophone acoustic listening, precision dye testing at skimmers and light niches, and pneumatic line-pressure testing on returns, suction lines, and main drains. Dispatched technicians isolate leaks cleanly across Northwest Las Vegas (89129), Centennial Hills, Summerlin, Spring Valley, and Paradise with your pool full.",
+    heroSubheadline: "Dry Mojave Desert heat in Spring Valley masks leaking pool skimmers, underground PVC returns, and spa plumbing. Dispatched specialists pinpoint structural and underground leaks without draining your pool.",
+    directAnswer: "Swimming pool leak detection in Spring Valley combines underwater hydrophone acoustic listening, precision dye testing at skimmers and light niches, and pneumatic line-pressure testing on returns, suction lines, and main drains. Dispatched technicians isolate leaks cleanly across Spring Valley (89147 / 89103), The Lakes, Spanish Trail, Rhodes Ranch, and Summerlin South with your pool full.",
     featuredImage: "/images/pool_leak_detection_1791567711591.webp",
-    imageAlt: "Pool leak detection specialist using dye syringe and underwater acoustic hydrophone",
+    imageAlt: "Pool leak detection specialist using dye syringe and underwater acoustic hydrophone in Spring Valley",
     imageCaption: "Underwater hydrophone microphones and precision dye testing locate leaks in pool shells, lights, and underground pipes.",
     sections: [
       {
-        heading: "Is Your Las Vegas Pool Leaking or Just Evaporating?",
+        heading: "Is Your Spring Valley Pool Leaking or Just Evaporating?",
         subheading: "Separating triple-digit desert evaporation from active plumbing leaks",
         paragraphs: [
-          "Triple-digit desert summers and arid winds across Las Vegas naturally evaporate 1/4 to 1/2 inch of pool water per day. However, water loss exceeding 1/2 inch daily, a nonstop autofill line, or rising LVVWD water bills points directly to an active leak.",
+          "Triple-digit desert summers and arid winds across Spring Valley naturally evaporate 1/4 to 1/2 inch of pool water per day. However, water loss exceeding 1/2 inch daily, a nonstop autofill line, or rising LVVWD water bills points directly to an active leak.",
           "Caliche soil shifting and thermal deck expansion also crack PVC fittings near pool equipment pads, skimmer throats, and shallow return lines right below travertine or concrete coping."
         ],
         bulletPoints: [
@@ -607,7 +607,7 @@ export const sitePages: Record<string, PageContent> = {
         heading: "Non-Invasive Testing With Your Pool Completely Full",
         subheading: "Hydrophones, dye syringes, and isolated line pressure checks",
         paragraphs: [
-          "Draining a swimming pool in Las Vegas desert sun rapidly dries out and cracks expensive plaster or pebble finishes. Dispatched specialists perform all leak testing with your pool completely full.",
+          "Draining a swimming pool in Spring Valley desert sun rapidly dries out and cracks expensive plaster or pebble finishes. Dispatched specialists perform all leak testing with your pool completely full.",
           "Technicians inspect light conduits, main drains, and skimmer throats with inert dye syringes while isolating underground suction and return lines with pneumatic gauges."
         ]
       },
@@ -627,11 +627,11 @@ export const sitePages: Record<string, PageContent> = {
     ],
     faqs: [
       {
-        question: "How much does swimming pool leak detection cost in Las Vegas?",
+        question: "How much does swimming pool leak detection cost in Spring Valley?",
         answer: "Complete residential pool leak detection—covering pressure testing on underground lines, submersible hydrophone scanning, and underwater dye testing—typically ranges from $275 to $395 depending on attached spas, water features, and equipment complexity."
       },
       {
-        question: "How do I perform a bucket test to verify a pool leak in Las Vegas?",
+        question: "How do I perform a bucket test to verify a pool leak in Spring Valley?",
         answer: "Fill a 5-gallon bucket with pool water, set it on a top pool step, turn off the autofill valve, and mark water lines inside and outside the bucket. Check after 24 hours—if the pool dropped noticeably more than the water inside the bucket, a leak is present."
       },
       {
@@ -639,7 +639,7 @@ export const sitePages: Record<string, PageContent> = {
         answer: "No. Submersible hydrophone listening, dye testing, and line pressure testing all operate with the pool full—protecting your plaster from desert heat."
       },
       {
-        question: "Can caliche shifting crack underground pool plumbing in Las Vegas?",
+        question: "Can caliche shifting crack underground pool plumbing in Spring Valley?",
         answer: "Yes. Caliche expansion and deck settling frequently stress skimmer throats and PVC glue joints beneath pavers, triggering quiet water loss."
       },
       {
@@ -653,9 +653,9 @@ export const sitePages: Record<string, PageContent> = {
       { title: "Underground Pipe Leak Detection", slug: "underground-leak-detection", description: "Buried yard and main line leak testing." }
     ],
     relatedLocations: [
-      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "Backyard residential & HOA pool diagnostics." },
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "Backyard residential & HOA pool diagnostics." },
       { name: "The Lakes & Peccole Ranch (89117)", slug: "the-lakes", context: "Pool hydraulics & skimmer checks." },
-      { name: "Summerlin South (89135)", slug: "summerlin-south", context: "Custom pool & caliche deck diagnostics." }
+      { name: "Spanish Trail Estates (89113)", slug: "spanish-trail", context: "Custom estate pool & waterfall diagnostics." }
     ],
     schemaType: "Service"
   },
@@ -667,14 +667,14 @@ export const sitePages: Record<string, PageContent> = {
     type: "service",
     name: "Underground Pipe, Yard & Irrigation Leak Detection",
     navTitle: "Underground Leaks",
-    metaTitle: "Underground Leak Detection Las Vegas, NV | (725) 313-0108",
-    metaDescription: "Buried main water line, street meter pipe or irrigation leak in Las Vegas, NV? Call (725) 313-0108 for tracer gas & acoustic underground leak locating.",
-    primaryKeyword: "underground leak detection Las Vegas NV",
+    metaTitle: "Underground Leak Detection Spring Valley | (725) 313-0108",
+    metaDescription: "Buried main water line, street meter pipe or irrigation leak in Spring Valley, NV? Call (725) 313-0108 for tracer gas & acoustic leak locating.",
+    primaryKeyword: "underground leak detection Spring Valley NV",
     secondaryKeywords: [
-      "main water service line leak Las Vegas",
-      "yard irrigation leak repair 89129 Las Vegas",
-      "buried pipe leak locator Las Vegas NV",
-      "curb meter to house water leak Las Vegas"
+      "main water service line leak Spring Valley",
+      "yard irrigation leak repair 89147 Spring Valley",
+      "buried pipe leak locator Spring Valley NV",
+      "curb meter to house water leak Spring Valley"
     ],
     semanticEntities: [
       "Electromagnetic pipe and cable locator",
@@ -683,19 +683,19 @@ export const sitePages: Record<string, PageContent> = {
       "Underground desert drip irrigation repair",
       "Caliche hardpan trenchless pipe pulling"
     ],
-    h1: "Underground Main, Yard & Irrigation Leak Detection in Las Vegas, NV",
+    h1: "Underground Main, Yard & Irrigation Leak Detection in Spring Valley, NV",
     heroKicker: "Locate Buried Pipe Leaks • Zero Unnecessary Yard Trenching",
-    heroSubheadline: "Leaks in street-to-home water mains and buried desert drip irrigation lines waste thousands of gallons beneath rock landscaping and driveways before surfacing. Connect with underground line locators in Las Vegas.",
-    directAnswer: "Underground leak detection in Las Vegas uses electromagnetic pipe locators, acoustic ground microphones, and non-toxic tracer gas to pinpoint breaks in buried water service mains and drip irrigation manifolds without trenching your driveway or desert landscaping.",
+    heroSubheadline: "Leaks in street-to-home water mains and buried desert drip irrigation lines waste thousands of gallons beneath rock landscaping and driveways before surfacing. Connect with underground line locators in Spring Valley.",
+    directAnswer: "Underground leak detection in Spring Valley uses electromagnetic pipe locators, acoustic ground microphones, and non-toxic tracer gas to pinpoint breaks in buried water service mains and drip irrigation manifolds without trenching your driveway or desert landscaping.",
     featuredImage: "/images/sprinkler_valve_leak_check.webp",
-    imageAlt: "Specialist testing underground irrigation valve manifold and yard supply main with pressure gauge in Las Vegas",
+    imageAlt: "Specialist testing underground irrigation valve manifold and yard supply main with pressure gauge in Spring Valley",
     imageCaption: "Tracer gas sniffers and pressure gauges locate buried yard mains and desert irrigation breaks cleanly.",
     sections: [
       {
         heading: "Street Meter Mains vs. Desert Drip Irrigation Leaks",
-        subheading: "Pinpointing buried failures across urban parcels and estate Las Vegas lots",
+        subheading: "Pinpointing buried failures across Spring Valley parcels and estate lots",
         paragraphs: [
-          "Properties across Las Vegas rely on buried copper, PVC, or poly supply lines running from an LVVWD street meter box to the home's main shutoff valve—plus intricate underground PVC/poly drip manifolds feeding desert palms and xeriscape plantings.",
+          "Properties across Spring Valley rely on buried copper, PVC, or poly supply lines running from an LVVWD street meter box to the home's main shutoff valve—plus intricate underground PVC/poly drip manifolds feeding desert palms and xeriscape plantings.",
           "When hot desert soil and porous alluvial gravel swallow escaping water without visible puddles, pressurized tracer gas rises straight to the surface above the break so technicians can mark the exact excavation point."
         ],
         bulletPoints: [
@@ -746,9 +746,9 @@ export const sitePages: Record<string, PageContent> = {
       { title: "24/7 Emergency Leak Repair", slug: "emergency-leak-repair", description: "Rapid shutoff and burst main containment." }
     ],
     relatedLocations: [
-      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "Yard mains & desert irrigation piping." },
-      { name: "Centennial Hills (89131)", slug: "centennial-hills", context: "Larger lot mains & buried drip zones." },
-      { name: "Downtown Las Vegas (89101)", slug: "downtown-las-vegas", context: "Historic curb-to-home water mains." }
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "Yard mains & desert irrigation piping." },
+      { name: "The Lakes & Peccole Ranch (89117)", slug: "the-lakes", context: "Tree-root main line & drip zone diagnostics." },
+      { name: "Summerlin South (89135)", slug: "summerlin-south", context: "Rocky caliche irrigation & supply mains." }
     ],
     schemaType: "Service"
   },
@@ -760,14 +760,14 @@ export const sitePages: Record<string, PageContent> = {
     type: "service",
     name: "24/7 Emergency Leak Repair Dispatch",
     navTitle: "Emergency Repair",
-    metaTitle: "24/7 Emergency Leak Repair Las Vegas NV | (725) 313-0108",
-    metaDescription: "Active water flood, burst slab pipe or gas emergency in Las Vegas, NV? Call (725) 313-0108 24/7 for rapid dispatch across 89129 & metro Las Vegas.",
-    primaryKeyword: "emergency leak repair Las Vegas NV",
+    metaTitle: "24/7 Emergency Leak Repair Spring Valley | (725) 313-0108",
+    metaDescription: "Active water flood, burst slab pipe or gas emergency in Spring Valley, NV? Call (725) 313-0108 24/7 for rapid dispatch in 89147 & Las Vegas.",
+    primaryKeyword: "emergency leak repair Spring Valley NV",
     secondaryKeywords: [
-      "24/7 leak detection Las Vegas",
-      "emergency plumber Las Vegas Nevada",
-      "burst pipe repair Las Vegas",
-      "emergency gas leak shutoff 89129"
+      "24/7 leak detection Spring Valley",
+      "emergency plumber Spring Valley Nevada",
+      "burst pipe repair Spring Valley",
+      "emergency gas leak shutoff 89147"
     ],
     semanticEntities: [
       "Immediate main meter emergency shutoff",
@@ -775,16 +775,16 @@ export const sitePages: Record<string, PageContent> = {
       "24/7 on-call mobile technician vans",
       "Pressurized pipe clamp and PEX containment"
     ],
-    h1: "24/7 Emergency Leak Repair & Rapid Dispatch in Las Vegas, NV",
-    heroKicker: "Active Leaks • 24/7 Las Vegas Response • Licensed Specialists",
-    heroSubheadline: "Sudden slab ruptures, failed water heaters, high-pressure burst mains, and hazardous gas odors demand instant containment. Call our 24/7 dispatch line to connect immediately with on-call contractors serving Las Vegas.",
-    directAnswer: "Emergency leak repair in Las Vegas delivers rapid containment and permanent restoration for active water floods, burst lines, and gas line ruptures across 89129 and the Las Vegas Valley. Calling (725) 313-0108 routes your emergency directly to on-call NSCB-licensed technicians equipped with electronic locators and repair hardware.",
+    h1: "24/7 Emergency Leak Repair & Rapid Dispatch in Spring Valley, NV",
+    heroKicker: "Active Leaks • 24/7 Spring Valley Response • Licensed Specialists",
+    heroSubheadline: "Sudden slab ruptures, failed water heaters, high-pressure burst mains, and hazardous gas odors demand instant containment. Call our 24/7 dispatch line to connect immediately with on-call contractors serving Spring Valley.",
+    directAnswer: "Emergency leak repair in Spring Valley delivers rapid containment and permanent restoration for active water floods, burst lines, and gas line ruptures across 89147, 89103, and the Las Vegas Valley. Calling (725) 313-0108 routes your emergency directly to on-call NSCB-licensed technicians equipped with electronic locators and repair hardware.",
     featuredImage: "/images/drain_hydro_jetting_1791566153107.webp",
-    imageAlt: "Emergency leak repair mobile dispatch unit serving Las Vegas Nevada",
-    imageCaption: "Mobile service units carry pipe clamps, PEX fittings, and emergency shutoff valves for fast on-site containment in Las Vegas.",
+    imageAlt: "Emergency leak repair mobile dispatch unit serving Spring Valley Nevada",
+    imageCaption: "Mobile service units carry pipe clamps, PEX fittings, and emergency shutoff valves for fast on-site containment in Spring Valley.",
     sections: [
       {
-        heading: "What to Do in a Water or Gas Emergency in Las Vegas",
+        heading: "What to Do in a Water or Gas Emergency in Spring Valley",
         subheading: "Immediate steps to protect life and property while awaiting dispatch",
         paragraphs: [
           "The first minutes of a ruptured supply line or water heater failure determine whether you face minor cleanup or major structural dry-out. Close your home's main water shutoff valve (garage, front exterior wall, or curb meter key).",
@@ -801,15 +801,15 @@ export const sitePages: Record<string, PageContent> = {
         heading: "Curb Meter Shutoff & Preventing Sub-Slab Heave or Mold",
         subheading: "Controlling secondary structural damage in desert climates",
         paragraphs: [
-          "Even in arid Las Vegas heat, trapped water beneath vinyl plank flooring, cabinets, or drywall paper creates rapid microbial growth within 24 to 48 hours and can soften clay pockets beneath foundation footings.",
+          "Even in arid Spring Valley heat, trapped water beneath vinyl plank flooring, cabinets, or drywall paper creates rapid microbial growth within 24 to 48 hours and can soften clay pockets beneath foundation footings.",
           "On-call NSCB-licensed contractors carry heavy curb-meter keys, full-port quarter-turn ball valves, copper/PEX press fittings, and emergency isolation manifolds to stop active leaks immediately—day, night, weekends, or holidays."
         ]
       },
       {
         heading: "24/7 Residential & Commercial After-Hours Emergency Leak Dispatch",
-        subheading: "Urgent water main, ceiling pipe & commercial facility containment across Las Vegas",
+        subheading: "Urgent water main, ceiling pipe & commercial facility containment across Spring Valley",
         paragraphs: [
-          "Plumbing ruptures and gas leaks rarely happen during weekday business hours. Whether a homeowner in Northwest Las Vegas (89129) or Summerlin faces a late-night supply burst or a commercial retail center, restaurant, or HOA manager needs after-hours emergency leak repair to protect inventory and tenant suites, our 24/7 dispatch line connects you immediately with on-call Nevada licensed technicians.",
+          "Plumbing ruptures and gas leaks rarely happen during weekday business hours. Whether a homeowner near 6990 Berkshire Pl (89147) or The Lakes faces a late-night supply burst or a commercial retail center, restaurant, or HOA manager needs after-hours emergency leak repair to protect inventory and tenant suites, our 24/7 dispatch line connects you immediately with on-call Nevada licensed technicians.",
           "Technicians arrive prepared to shut down affected risers, isolate multi-unit loops without shutting off entire buildings when valves allow, pinpoint hidden slab or ceiling splits acoustically, and present clear upfront written repair pricing before work begins."
         ],
         bulletPoints: [
@@ -821,16 +821,16 @@ export const sitePages: Record<string, PageContent> = {
     ],
     faqs: [
       {
-        question: "Are technicians available 24/7 in Las Vegas for after-hours water, slab, or gas emergencies?",
+        question: "Are technicians available 24/7 in Spring Valley for after-hours water, slab, or gas emergencies?",
         answer: "Yes. Our dispatch line at (725) 313-0108 and on-call contractor network operate 24 hours a day, 7 days a week, 365 days a year—including after-hours residential emergencies, weekends, and holidays."
       },
       {
-        question: "Do you handle emergency commercial leak repair after hours in Las Vegas?",
-        answer: "Yes. Dispatched NSCB-licensed contractors respond 24/7 for commercial water mains, ceiling supply leaks, backflow failures, and restaurant or facility gas leak testing across metro Las Vegas."
+        question: "Do you handle emergency commercial leak repair after hours in Spring Valley?",
+        answer: "Yes. Dispatched NSCB-licensed contractors respond 24/7 for commercial water mains, ceiling supply leaks, backflow failures, and restaurant or facility gas leak testing across Spring Valley and metro Las Vegas."
       },
       {
-        question: "Which Las Vegas areas do you cover for emergency service?",
-        answer: "We coordinate 24/7 coverage across Las Vegas including Northwest (89129 / 89108), Centennial Hills (89131 / 89149), Summerlin, Spring Valley, Downtown Las Vegas, Paradise, and Enterprise."
+        question: "Which Spring Valley and Las Vegas areas do you cover for emergency service?",
+        answer: "We coordinate 24/7 coverage across Spring Valley (89147 / 89103), The Lakes (89117), Spanish Trail (89113), Summerlin South (89135), Rhodes Ranch (89148), Northwest Las Vegas (89129), Centennial Hills, Downtown, and Paradise/Enterprise."
       },
       {
         question: "What if my indoor main shutoff gate valve is stuck or corroded?",
@@ -843,9 +843,9 @@ export const sitePages: Record<string, PageContent> = {
       { title: "Slab Leak Detection & Repair", slug: "slab-leak-detection", description: "Foundation leak diagnostics." }
     ],
     relatedLocations: [
-      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "24/7 HQ corridor emergency dispatch." },
-      { name: "Centennial Hills (89131)", slug: "centennial-hills", context: "North valley emergency response." },
-      { name: "Spring Valley Core (89103)", slug: "spring-valley-center", context: "24/7 west-central emergency service." }
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "24/7 Berkshire Pl HQ emergency dispatch." },
+      { name: "The Lakes & Peccole Ranch (89117)", slug: "the-lakes", context: "24/7 West Sahara emergency response." },
+      { name: "Spanish Trail Estates (89113)", slug: "spanish-trail", context: "Guard-gated 24/7 emergency dispatch." }
     ],
     schemaType: "EmergencyService"
   },
@@ -1291,24 +1291,24 @@ export const sitePages: Record<string, PageContent> = {
     name: "Northwest Las Vegas & Lone Mountain Leak Detection",
     navTitle: "Northwest Las Vegas (89129)",
     metaTitle: "Northwest Las Vegas Leak Detection 89129 | (725) 313-0108",
-    metaDescription: "Water, slab, pool or gas leak in Northwest Las Vegas or Lone Mountain (89129 / 89108)? Dispatched from 3320 N Pioneer Way. Call (725) 313-0108 24/7.",
-    primaryKeyword: "leak detection Las Vegas NV 89129",
+    metaDescription: "Water, slab, pool or gas leak in Northwest Las Vegas or Lone Mountain (89129 / 89108)? Fast acoustic & thermal diagnostics 24/7. Call (725) 313-0108.",
+    primaryKeyword: "leak detection Northwest Las Vegas NV 89129",
     secondaryKeywords: [
       "slab leak detection Northwest Las Vegas",
       "pool leak repair Lone Mountain 89129",
-      "water leak detection 3320 N Pioneer Way",
+      "water leak detection Cheyenne Durango",
       "gas leak repair 89129 89108 Las Vegas"
     ],
     semanticEntities: [
       "Las Vegas Valley Water District (LVVWD)",
-      "3320 N Pioneer Way Las Vegas NV 89129",
+      "Spring Valley dispatch hub 6990 Berkshire Pl",
       "Lone Mountain, Cheyenne Ave & Durango Dr corridor",
       "Post-tension concrete slab & 80+ PSI PRV plumbing"
     ],
     h1: "Water, Gas, Slab & Pool Leak Detection in Northwest Las Vegas (89129)",
     heroKicker: "Serving Northwest Las Vegas, Lone Mountain, Cheyenne & Durango • 89129 / 89108",
-    heroSubheadline: "Centered right around our 3320 N Pioneer Way office, Northwest Las Vegas and Lone Mountain neighborhoods feature post-tension concrete slabs, backyard swimming pools, and elevated foothill water pressure that stress copper and PEX lines.",
-    directAnswer: "Las Vegas Leak Detection Services coordinates 24/7 non-invasive leak detection across Northwest Las Vegas and Lone Mountain (89129 / 89108) from our dispatch hub at 3320 N Pioneer Way, Las Vegas, NV 89129, USA. Licensed Nevada specialists locate sub-slab leaks, buried irrigation breaks, swimming pool leaks, and gas line faults using acoustic geophones, FLIR thermal imaging, and tracer gas. Call (725) 313-0108.",
+    heroSubheadline: "Northwest Las Vegas and Lone Mountain neighborhoods feature post-tension concrete slabs, backyard swimming pools, and elevated foothill water pressure that stress copper and PEX lines.",
+    directAnswer: "Spring Valley Leak Detection Services coordinates 24/7 non-invasive leak detection across Northwest Las Vegas and Lone Mountain (89129 / 89108) from our central dispatch office at 6990 Berkshire Pl, Las Vegas, NV 89147, USA. Licensed Nevada specialists locate sub-slab leaks, buried irrigation breaks, swimming pool leaks, and gas line faults using acoustic geophones, FLIR thermal imaging, and tracer gas. Call (725) 313-0108.",
     featuredImage: "/images/hero_emergency_plumbing_1791566119640.webp",
     imageAlt: "Technician performing non-invasive leak detection in Northwest Las Vegas NV 89129",
     imageCaption: "Non-invasive electronic leak diagnostics serving Northwest Las Vegas, Lone Mountain, and 89129 properties.",
@@ -1321,7 +1321,7 @@ export const sitePages: Record<string, PageContent> = {
           "Dispatched NSCB-licensed technicians isolate silent water losses under driveways, beneath porcelain tile, and along pool decks without exploratory demolition—and provide itemized documentation compatible with LVVWD 50% leak credit reviews."
         ],
         bulletPoints: [
-          "3320 N Pioneer Way, W Cheyenne Ave & N Durango Dr residential corridors (89129 / 89108)",
+          "W Cheyenne Ave, N Durango Dr & Lone Mountain Rd residential corridors (89129 / 89108)",
           "Post-tension slab acoustic localization protecting tension cables and tile floors",
           "LVVWD high-bill diagnostic reports and PRV pressure verification"
         ]
@@ -1334,18 +1334,18 @@ export const sitePages: Record<string, PageContent> = {
         ]
       },
       {
-        heading: "24/7 Dispatch from 3320 N Pioneer Way for Homes, Pools & Businesses",
+        heading: "24/7 West-Valley Dispatch for Homes, Pools & Commercial Plazas",
         subheading: "Fast local coverage across 89129, 89108, Smoke Ranch & Craig Rd",
         paragraphs: [
-          "Coordinated from our Northwest Las Vegas office at 3320 N Pioneer Way, Las Vegas, NV 89129, dispatched NSCB-licensed technicians serve both single-family properties and commercial plazas along West Craig Road, Smoke Ranch Road, and North Rainbow Boulevard.",
+          "Coordinated from our Spring Valley / West Las Vegas hub at 6990 Berkshire Pl, Las Vegas, NV 89147, dispatched NSCB-licensed technicians serve both single-family properties and commercial plazas along West Craig Road, Smoke Ranch Road, and North Rainbow Boulevard.",
           "Whether an after-hours supply manifold bursts in a Lone Mountain garage, a hot-water slab line warms bedroom tile near Cheyenne, or a commercial gas line needs Southwest Gas red-tag pressure clearance, one call to (725) 313-0108 puts non-invasive diagnostics in motion 24/7."
         ]
       }
     ],
     faqs: [
       {
-        question: "Where is your Northwest Las Vegas dispatch office located?",
-        answer: "Our business office is located at 3320 N Pioneer Way, Las Vegas, NV 89129, USA, coordinating 24/7 dispatch across Northwest Las Vegas and the entire Las Vegas Valley. Call (725) 313-0108."
+        question: "Do you serve Northwest Las Vegas (89129 / 89108) 24/7 from your Spring Valley office?",
+        answer: "Yes. Our business office at 6990 Berkshire Pl, Las Vegas, NV 89147, USA coordinates 24/7 mobile dispatch directly across Northwest Las Vegas, Lone Mountain, and the entire Las Vegas Valley. Call (725) 313-0108."
       },
       {
         question: "Do your diagnostic reports support LVVWD high water bill adjustments?",
@@ -1364,7 +1364,7 @@ export const sitePages: Record<string, PageContent> = {
     relatedLocations: [
       { name: "Centennial Hills & Skye Canyon (89131)", slug: "centennial-hills", context: "North along US-95 & Durango." },
       { name: "Summerlin South (89135)", slug: "summerlin-south", context: "West valley foothill neighborhoods." },
-      { name: "Spring Valley Core (89103)", slug: "spring-valley-center", context: "South along Rainbow & Buffalo." }
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "South along Rainbow & Buffalo." }
     ],
     schemaType: "LocalBusiness",
     showMap: true
@@ -1395,7 +1395,7 @@ export const sitePages: Record<string, PageContent> = {
     h1: "Water, Slab, Pool & Gas Leak Detection in Centennial Hills & Skye Canyon",
     heroKicker: "Serving Centennial Hills, Providence & Skye Canyon • 89131 / 89149",
     heroSubheadline: "Elevated foothill water pressures, large landscaped lots, and modern post-tension slabs in Centennial Hills and Skye Canyon strain yard irrigation mains, pool plumbing, and PRVs.",
-    directAnswer: "Las Vegas Leak Detection Services dispatches licensed technicians 24/7 across Centennial Hills, Providence, and Skye Canyon (89131 / 89149). Equipped with hydrogen-nitrogen tracer gas, acoustic ground microphones, and FLIR thermal cameras, specialists isolate buried irrigation breaks, foothill PRV leaks, and slab pinholes cleanly. Call (725) 313-0108.",
+    directAnswer: "Spring Valley Leak Detection Services dispatches licensed technicians 24/7 across Centennial Hills, Providence, and Skye Canyon (89131 / 89149). Equipped with hydrogen-nitrogen tracer gas, acoustic ground microphones, and FLIR thermal cameras, specialists isolate buried irrigation breaks, foothill PRV leaks, and slab pinholes cleanly. Call (725) 313-0108.",
     featuredImage: "/images/diagnostic_tech_1791662650738.webp",
     imageAlt: "Acoustic and thermal leak detection serving Centennial Hills and Skye Canyon Las Vegas",
     imageCaption: "Non-invasive acoustic, thermal, and tracer-gas diagnostics in Centennial Hills and Skye Canyon (89131 / 89149).",
@@ -1449,9 +1449,9 @@ export const sitePages: Record<string, PageContent> = {
       { title: "Swimming Pool Leak Detection", slug: "pool-leak-detection", description: "Hydrophone & skimmer dye testing." }
     ],
     relatedLocations: [
-      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "South along N Durango Dr & 3320 N Pioneer Way." },
+      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "South along N Durango Dr & Lone Mountain." },
       { name: "Summerlin South (89135)", slug: "summerlin-south", context: "West valley foothill communities." },
-      { name: "Downtown Las Vegas (89101)", slug: "downtown-las-vegas", context: "Central Las Vegas via US-95." }
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "South via CC-215 & Rainbow Blvd." }
     ],
     schemaType: "LocalBusiness"
   },
@@ -1481,7 +1481,7 @@ export const sitePages: Record<string, PageContent> = {
     h1: "Water, Gas, Slab & Commercial Leak Detection in Downtown Las Vegas (89101)",
     heroKicker: "Serving Downtown Las Vegas, Arts District, Scotch 80s & Huntridge • 89101 / 89102 / 89104",
     heroSubheadline: "Mid-century historic homes in Scotch 80s and John S. Park, aging commercial water mains along Charleston and Fremont, and older cast-iron or copper pipes require pinpoint non-destructive diagnostics.",
-    directAnswer: "Las Vegas Leak Detection Services connects Downtown Las Vegas and Charleston corridor property owners (89101 / 89102 / 89104) with NSCB-licensed technicians equipped for acoustic main-line tracing, FLIR thermal scanning, slab isolation, and commercial gas line safety testing. Call (725) 313-0108.",
+    directAnswer: "Spring Valley Leak Detection Services connects Downtown Las Vegas and Charleston corridor property owners (89101 / 89102 / 89104) with NSCB-licensed technicians equipped for acoustic main-line tracing, FLIR thermal scanning, slab isolation, and commercial gas line safety testing. Call (725) 313-0108.",
     featuredImage: "/images/slab_leak_inspection_1791566136409.webp",
     imageAlt: "Acoustic leak detection inside Downtown Las Vegas 89101 property",
     imageCaption: "Non-invasive slab, main-line, and gas leak diagnostics serving Downtown Las Vegas and Charleston neighborhoods.",
@@ -1535,9 +1535,9 @@ export const sitePages: Record<string, PageContent> = {
       { title: "Underground Pipe Leak Detection", slug: "underground-leak-detection", description: "Buried yard & commercial main tracing." }
     ],
     relatedLocations: [
-      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "Northwest dispatch HQ via US-95." },
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "West along Sahara & Flamingo." },
       { name: "Paradise & Enterprise (89123)", slug: "paradise-enterprise", context: "South toward Strip corridor & Silverado." },
-      { name: "Spring Valley Core (89103)", slug: "spring-valley-center", context: "West along Sahara & Flamingo." }
+      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "Northwest Las Vegas via US-95." }
     ],
     schemaType: "LocalBusiness"
   },
@@ -1567,7 +1567,7 @@ export const sitePages: Record<string, PageContent> = {
     h1: "Water, Slab, Pool & Gas Leak Detection in Paradise & Enterprise",
     heroKicker: "Serving Paradise, Silverado Ranch, Blue Diamond & Enterprise • 89119 / 89123 / 89139",
     heroSubheadline: "Gypsum-rich desert soils in South Las Vegas accelerate copper pipe pitting beneath slabs, while Silverado Ranch and Enterprise backyard pools and commercial buildings demand fast electronic pinpointing.",
-    directAnswer: "Las Vegas Leak Detection Services coordinates 24/7 non-invasive leak diagnostics across Paradise, Silverado Ranch, and Enterprise (89119 / 89123 / 89139). Certified technicians pinpoint sub-slab pinhole leaks, underground yard mains, pool shell/pipe leaks, and combustible gas faults using acoustic correlation, FLIR thermal imaging, and digital gas sniffers. Call (725) 313-0108.",
+    directAnswer: "Spring Valley Leak Detection Services coordinates 24/7 non-invasive leak diagnostics across Paradise, Silverado Ranch, and Enterprise (89119 / 89123 / 89139). Certified technicians pinpoint sub-slab pinhole leaks, underground yard mains, pool shell/pipe leaks, and combustible gas faults using acoustic correlation, FLIR thermal imaging, and digital gas sniffers. Call (725) 313-0108.",
     featuredImage: "/images/water_heater_repair_1791566167061.webp",
     imageAlt: "Water and slab leak detection in Paradise, Silverado Ranch and Enterprise Las Vegas",
     imageCaption: "Precision acoustic, thermal, and pressure diagnostics across Paradise, Silverado Ranch, and Enterprise.",
@@ -1635,13 +1635,13 @@ export const sitePages: Record<string, PageContent> = {
     type: "about",
     name: "How Leak Detection & Repair Works",
     navTitle: "How It Works",
-    metaTitle: "How It Works | Las Vegas Leak Detection (725) 313-0108",
-    metaDescription: "Our 5-step non-invasive leak detection for water, gas, slab & pool leaks in Las Vegas, NV. Acoustic, thermal & hydrophone testing. Call (725) 313-0108.",
-    primaryKeyword: "how leak detection works Las Vegas NV",
+    metaTitle: "How It Works | Spring Valley Leak Detection (725) 313-0108",
+    metaDescription: "5-step non-invasive leak detection for water, gas, slab & pool leaks in Spring Valley, NV. Acoustic, thermal & hydrophone testing. Call (725) 313-0108.",
+    primaryKeyword: "how leak detection works Spring Valley NV",
     secondaryKeywords: [
-      "leak detection process Las Vegas",
+      "leak detection process Spring Valley",
       "non-invasive leak diagnostics",
-      "slab leak detection procedure Las Vegas",
+      "slab leak detection procedure Spring Valley",
       "leak repair workflow Nevada"
     ],
     semanticEntities: [
@@ -1651,23 +1651,23 @@ export const sitePages: Record<string, PageContent> = {
       "Combustible gas PPM sniffers",
       "Nevada State Contractors Board (NSCB) standards"
     ],
-    h1: "How Our Precision Leak Detection & Repair Process Works in Las Vegas",
+    h1: "How Our Precision Leak Detection & Repair Process Works in Spring Valley",
     heroKicker: "5-Step Non-Invasive Diagnostic & Permanent Repair Process",
-    heroSubheadline: "From 24/7 emergency intake to acoustic and thermal localization in Las Vegas, NV, here is how our licensed contractor network protects your property without destructive guesswork.",
-    directAnswer: "Our Las Vegas leak detection process follows five systematic stages: 24/7 rapid triage, non-invasive electronic diagnostics (acoustic ground microphones, thermal imaging, combustible gas sniffers, and pool hydrophones), pinpoint target marking within inches, upfront written itemized estimates, and NSCB code-compliant repairs with pressure verification. Call (725) 313-0108.",
+    heroSubheadline: "From 24/7 emergency intake to acoustic and thermal localization in Spring Valley, NV, here is how our licensed contractor network protects your property without destructive guesswork.",
+    directAnswer: "Our Spring Valley leak detection process follows five systematic stages: 24/7 rapid triage, non-invasive electronic diagnostics (acoustic ground microphones, thermal imaging, combustible gas sniffers, and pool hydrophones), pinpoint target marking within inches, upfront written itemized estimates, and NSCB code-compliant repairs with pressure verification. Call (725) 313-0108.",
     featuredImage: "/images/diagnostic_tech_1791662650738.webp",
-    imageAlt: "Technician conducting non-invasive acoustic and thermal leak diagnostics in Las Vegas",
-    imageCaption: "Mobile diagnostic technicians using ultrasonic acoustic listening and digital scanning tools in Las Vegas.",
+    imageAlt: "Technician conducting non-invasive acoustic and thermal leak diagnostics in Spring Valley",
+    imageCaption: "Mobile diagnostic technicians using ultrasonic acoustic listening and digital scanning tools in Spring Valley.",
     sections: [
       {
-        heading: "Step 1: Rapid 24/7 Assessment & Las Vegas Dispatch",
+        heading: "Step 1: Rapid 24/7 Assessment & Spring Valley Dispatch",
         subheading: "Immediate telephone triage to protect your property",
         paragraphs: [
-          "When you call (725) 313-0108 from anywhere in Las Vegas, an intake coordinator assesses your leak symptoms immediately and guides you through safe main water or gas shutoff precautions if needed.",
-          "Your request is dispatched directly to qualified technicians serving Northwest Las Vegas (89129 / 89108), Centennial Hills (89131 / 89149), Summerlin, Spring Valley, Downtown Las Vegas (89101), and Paradise / Enterprise."
+          "When you call (725) 313-0108 from anywhere in Spring Valley or the Las Vegas Valley, an intake coordinator assesses your leak symptoms immediately and guides you through safe main water or gas shutoff precautions if needed.",
+          "Your request is dispatched directly to qualified technicians serving Spring Valley Core (89147 / 89103), The Lakes (89117), Spanish Trail (89113), Summerlin South (89135), Rhodes Ranch (89148), Northwest Las Vegas, Centennial Hills, Downtown, and Paradise / Enterprise."
         ],
         bulletPoints: [
-          "24/7/365 phone triage across 89129 and all metro Las Vegas ZIP codes",
+          "24/7/365 phone triage across 89147 and all Clark County ZIP codes",
           "Immediate shutoff guidance to limit active water or gas exposure",
           "Matching with NSCB-licensed specialists carrying calibrated diagnostic gear"
         ]
@@ -1704,14 +1704,14 @@ export const sitePages: Record<string, PageContent> = {
         heading: "Step 5: NSCB Code-Compliant Repair & Pressure Verification",
         subheading: "Permanent craftsmanship plus LVVWD 50% leak credit documentation",
         paragraphs: [
-          "All repairs conform to Nevada State Contractors Board (NSCB) regulations and Clark County / City of Las Vegas plumbing codes. Post-repair static pressure testing verifies airtight and watertight integrity, with itemized repair documentation prepared for insurance or Las Vegas Valley Water District (LVVWD) credit review."
+          "All repairs conform to Nevada State Contractors Board (NSCB) regulations and Clark County / Las Vegas plumbing codes. Post-repair static pressure testing verifies airtight and watertight integrity, with itemized repair documentation prepared for insurance or Las Vegas Valley Water District (LVVWD) credit review."
         ]
       },
       {
         heading: "Diagnostic Equipment Selection: Matching the Right Sensor to Every Leak",
         subheading: "How specialists combine acoustic, thermal, tracer-gas, hydrophone, and PPM instruments",
         paragraphs: [
-          "No single device detects every leak in Las Vegas construction. Pressurized cold lines under concrete transmit clear acoustic vibration; slow hot-water leaks show sharp infrared temperature halos; dry PVC drip lines buried in desert gravel respond best to rising tracer gas; submerged pool shells require hydrophones and dye.",
+          "No single device detects every leak in Spring Valley construction. Pressurized cold lines under concrete transmit clear acoustic vibration; slow hot-water leaks show sharp infrared temperature halos; dry PVC drip lines buried in desert gravel respond best to rising tracer gas; submerged pool shells require hydrophones and dye.",
           "Dispatched specialists bring calibrated multi-instrument vans so they cross-verify the leak signal with two independent methods before marking an access point."
         ],
         bulletPoints: [
@@ -1723,11 +1723,11 @@ export const sitePages: Record<string, PageContent> = {
         ]
       },
       {
-        heading: "Questions to Ask Before Hiring a Leak Specialist in Las Vegas",
+        heading: "Questions to Ask Before Hiring a Leak Specialist in Spring Valley",
         subheading: "Protecting your home, budget, and post-tension slab before work begins",
         paragraphs: [
           "Not every general plumber carries electronic slab or hydrophone equipment—and breaking open concrete without pinning down the leak first is the single biggest driver of unnecessary home repair costs in Clark County.",
-          "Before authorizing diagnostic or repair work on any Las Vegas property, verify these essentials with your servicing contractor:"
+          "Before authorizing diagnostic or repair work on any Spring Valley property, verify these essentials with your servicing contractor:"
         ],
         bulletPoints: [
           "Are they actively licensed & bonded with the Nevada State Contractors Board (verify at nscb.nv.gov)?",
@@ -1748,8 +1748,8 @@ export const sitePages: Record<string, PageContent> = {
         answer: "Yes. You receive clear repair options and itemized written pricing prior to authorizing repair work."
       },
       {
-        question: "Are technicians licensed and insured for Las Vegas work?",
-        answer: "Yes. Work is performed by independent licensed contractors complying with Nevada State Contractors Board (NSCB) standards and Las Vegas / Clark County municipal codes."
+        question: "Are technicians licensed and insured for Spring Valley work?",
+        answer: "Yes. Work is performed by independent licensed contractors complying with Nevada State Contractors Board (NSCB) standards and Clark County municipal codes."
       },
       {
         question: "Why use two diagnostic methods—like acoustic listening plus thermal imaging or tracer gas?",
@@ -1767,9 +1767,9 @@ export const sitePages: Record<string, PageContent> = {
       { title: "Gas Leak Detection & Emergency Repair", slug: "gas-leak-detection", description: "Combustible gas safety testing." }
     ],
     relatedLocations: [
-      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "3320 N Pioneer Way HQ dispatch." },
-      { name: "Centennial Hills (89131)", slug: "centennial-hills", context: "North valley diagnostics." },
-      { name: "Spring Valley Core (89103)", slug: "spring-valley-center", context: "West-central slab & pool coverage." }
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "6990 Berkshire Pl HQ dispatch." },
+      { name: "The Lakes & Peccole Ranch (89117)", slug: "the-lakes", context: "Waterfront & backyard pool coverage." },
+      { name: "Summerlin South (89135)", slug: "summerlin-south", context: "West-valley foothill diagnostics." }
     ],
     schemaType: "HowTo"
   },
@@ -1779,40 +1779,40 @@ export const sitePages: Record<string, PageContent> = {
     slug: "about",
     urlPath: "/about/",
     type: "about",
-    name: "About Las Vegas Leak Detection Services | Licensed Specialist Network",
+    name: "About Spring Valley Leak Detection Services | Licensed Specialist Network",
     navTitle: "About Us",
-    metaTitle: "About Las Vegas Leak Detection Services | NSCB Licensed",
-    metaDescription: "We connect Las Vegas, NV property owners with pre-screened, NSCB-licensed leak detection specialists serving 89129 & metro Las Vegas. Call (725) 313-0108.",
-    primaryKeyword: "Las Vegas Leak Detection Services",
+    metaTitle: "About Spring Valley Leak Detection Services | NSCB Licensed",
+    metaDescription: "We connect Spring Valley & Las Vegas property owners with NSCB-licensed leak detection specialists serving 89147 & valley ZIPs. Call (725) 313-0108.",
+    primaryKeyword: "Spring Valley Leak Detection Services",
     secondaryKeywords: [
-      "about Las Vegas Leak Detection Services",
-      "leak detection specialists Las Vegas Nevada",
-      "water gas slab pool leak repair Las Vegas",
-      "3320 N Pioneer Way Las Vegas"
+      "about Spring Valley Leak Detection Services",
+      "leak detection specialists Spring Valley Nevada",
+      "water gas slab pool leak repair Spring Valley",
+      "6990 Berkshire Pl Las Vegas 89147"
     ],
     semanticEntities: [
-      "Las Vegas, Nevada local dispatch",
+      "Spring Valley, Nevada local dispatch",
       "Nevada State Contractors Board (NSCB) standards",
       "Non-invasive ultrasonic acoustic diagnostics",
       "FLIR thermal infrared moisture inspection"
     ],
-    h1: "About Las Vegas Leak Detection Services — Licensed Specialist Network",
-    heroKicker: "Precision Non-Invasive Diagnostics • Serving Las Vegas, Nevada",
-    heroSubheadline: "Coordinating 24/7 emergency water, gas, slab, yard-line, and swimming pool leak detection across Northwest Las Vegas (89129), Centennial Hills, Summerlin, Spring Valley, Downtown, and Enterprise.",
-    directAnswer: "Las Vegas Leak Detection Services connects residential and commercial property owners in Las Vegas, Nevada with pre-screened, independent Nevada State Contractors Board (NSCB) licensed leak detection specialists. Coordinated 24/7 from our office at 3320 N Pioneer Way, Las Vegas, NV 89129, USA, our network matches Las Vegas calls with acoustic, thermal, tracer-gas, and hydrophone diagnostics. Call (725) 313-0108.",
+    h1: "About Spring Valley Leak Detection Services — Licensed Specialist Network",
+    heroKicker: "Precision Non-Invasive Diagnostics • Serving Spring Valley, Nevada",
+    heroSubheadline: "Coordinating 24/7 emergency water, gas, slab, yard-line, and swimming pool leak detection across Spring Valley (89147 / 89103), The Lakes, Spanish Trail, Summerlin South, Rhodes Ranch, and the Las Vegas Valley.",
+    directAnswer: "Spring Valley Leak Detection Services connects residential and commercial property owners in Spring Valley, Nevada and metro Las Vegas with pre-screened, independent Nevada State Contractors Board (NSCB) licensed leak detection specialists. Coordinated 24/7 from our office at 6990 Berkshire Pl, Las Vegas, NV 89147, USA, our network matches calls with acoustic, thermal, tracer-gas, and hydrophone diagnostics. Call (725) 313-0108.",
     featuredImage: "/images/desert_home_leak_guide.webp",
-    imageAlt: "Las Vegas Leak Detection Services diagnostic equipment and local residential standards",
-    imageCaption: "Matching Las Vegas property owners 24/7 with NSCB-licensed acoustic and thermal leak specialists.",
+    imageAlt: "Spring Valley Leak Detection Services diagnostic equipment and local residential standards",
+    imageCaption: "Matching Spring Valley property owners 24/7 with NSCB-licensed acoustic and thermal leak specialists.",
     sections: [
       {
-        heading: "Our Mission: Non-Invasive Precision Across Las Vegas, NV",
+        heading: "Our Mission: Non-Invasive Precision Across Spring Valley, NV",
         subheading: "Eliminating guesswork and protecting desert homes and post-tension slabs",
         paragraphs: [
-          "Hidden water, slab, gas, pool, and irrigation leaks can silently damage Las Vegas flooring, stucco walls, and desert foundations. Exploratory demolition—breaking through post-tension concrete slabs or tearing open walls blindly—frequently costs more than fixing the pipe itself.",
-          "Las Vegas Leak Detection Services bridges Las Vegas property owners with vetted independent specialists equipped with electronic acoustic listening gear, FLIR infrared thermography, calibrated gas sniffers, and underwater pool hydrophones."
+          "Hidden water, slab, gas, pool, and irrigation leaks can silently damage Spring Valley flooring, stucco walls, and desert foundations. Exploratory demolition—breaking through post-tension concrete slabs or tearing open walls blindly—frequently costs more than fixing the pipe itself.",
+          "Spring Valley Leak Detection Services bridges Spring Valley and Las Vegas property owners with vetted independent specialists equipped with electronic acoustic listening gear, FLIR infrared thermography, calibrated gas sniffers, and underwater pool hydrophones."
         ],
         bulletPoints: [
-          "24/7 Rapid Emergency Dispatch across Las Vegas (89129 & metro valley ZIP codes)",
+          "24/7 Rapid Emergency Dispatch across Spring Valley (89147 / 89103) & valley ZIP codes",
           "Non-invasive acoustic, thermal, tracer gas, and hydrophone leak detection",
           "Pre-screened independent contractors complying with NSCB C-1 standards",
           "Documentation formatted for LVVWD 50% leak credits & insurance claims"
@@ -1822,15 +1822,15 @@ export const sitePages: Record<string, PageContent> = {
         heading: "Verified Licensing & Transparent Upfront Estimates",
         subheading: "Strict Nevada State Contractors Board verification",
         paragraphs: [
-          "From our coordination office at 3320 N Pioneer Way, Las Vegas, NV 89129, USA, our intake desk routes urgent and scheduled inspections directly to qualified contractors serving Las Vegas.",
-          "All servicing contractors are responsible for adhering to City of Las Vegas / Clark County building codes and providing transparent written quotes before repair work commences."
+          "From our coordination office at 6990 Berkshire Pl, Las Vegas, NV 89147, USA, our intake desk routes urgent and scheduled inspections directly to qualified contractors serving Spring Valley and metro Las Vegas.",
+          "All servicing contractors are responsible for adhering to Clark County / City of Las Vegas building codes and providing transparent written quotes before repair work commences."
         ]
       },
       {
-        heading: "How Our Referral Network Protects Las Vegas Property Owners",
+        heading: "How Our Referral Network Protects Spring Valley Property Owners",
         subheading: "Full contractor transparency, clear service scope & safety-first triage",
         paragraphs: [
-          "As disclosed clearly on our Legal Disclaimer page, Las Vegas Leak Detection Services operates as a local referral and dispatch coordination hub—not a substitute for licensed trade execution. Every field inspection, pressure test, and pipe repair is carried out independently by qualified contractors holding active Nevada State Contractors Board (NSCB) standing and commercial liability coverage.",
+          "As disclosed clearly on our Legal Disclaimer page, Spring Valley Leak Detection Services operates as a local referral and dispatch coordination hub—not a substitute for licensed trade execution. Every field inspection, pressure test, and pipe repair is carried out independently by qualified contractors holding active Nevada State Contractors Board (NSCB) standing and commercial liability coverage.",
           "Consumers can confirm any dispatched contractor's license number, classification (such as C-1 Plumbing and Heating), and bond status at any time directly on nscb.nv.gov before authorizing repair work."
         ]
       }
@@ -1841,12 +1841,12 @@ export const sitePages: Record<string, PageContent> = {
         answer: "Yes. Specialists conduct non-invasive diagnostics and present itemized written quotes before starting repairs."
       },
       {
-        question: "How can I verify a plumber's license in Las Vegas, Nevada?",
+        question: "How can I verify a plumber's license in Spring Valley, Nevada?",
         answer: "You can verify any contractor's license and bond status through the official Nevada State Contractors Board public database at nscb.nv.gov."
       },
       {
-        question: "Is Las Vegas Leak Detection Services a direct plumbing company or a referral network?",
-        answer: "We operate as a local Las Vegas referral and 24/7 dispatch hub matching property owners with pre-screened, independent NSCB-licensed leak detection contractors across 89129 and metro Las Vegas."
+        question: "Is Spring Valley Leak Detection Services a direct plumbing company or a referral network?",
+        answer: "We operate as a local Spring Valley referral and 24/7 dispatch hub matching property owners with pre-screened, independent NSCB-licensed leak detection contractors across 89147 and the Las Vegas Valley."
       }
     ],
     relatedServices: [
@@ -1855,9 +1855,9 @@ export const sitePages: Record<string, PageContent> = {
       { title: "Swimming Pool Leak Detection", slug: "pool-leak-detection", description: "Pool and spa leak diagnostics." }
     ],
     relatedLocations: [
-      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "3320 N Pioneer Way HQ district." },
-      { name: "Centennial Hills (89131)", slug: "centennial-hills", context: "North Las Vegas Valley." },
-      { name: "Spring Valley Core (89103)", slug: "spring-valley-center", context: "West-central Las Vegas." }
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "6990 Berkshire Pl HQ district." },
+      { name: "The Lakes & Peccole Ranch (89117)", slug: "the-lakes", context: "Waterfront & pool communities." },
+      { name: "Spanish Trail Estates (89113)", slug: "spanish-trail", context: "Guard-gated estate communities." }
     ],
     schemaType: "AboutPage"
   },
@@ -1867,43 +1867,43 @@ export const sitePages: Record<string, PageContent> = {
     slug: "contact",
     urlPath: "/contact/",
     type: "contact",
-    name: "Contact & Dispatch | Las Vegas Leak Detection Services",
+    name: "Contact & Dispatch | Spring Valley Leak Detection Services",
     navTitle: "Contact & NAP",
-    metaTitle: "Contact Las Vegas Leak Detection | 24/7 (725) 313-0108",
-    metaDescription: "Request 24/7 leak detection in Las Vegas, NV (89129 & metro valley). Call (725) 313-0108 anytime for fast acoustic, slab, pool & gas leak dispatch.",
-    primaryKeyword: "contact Las Vegas Leak Detection Services",
+    metaTitle: "Contact Spring Valley Leak Detection | 24/7 (725) 313-0108",
+    metaDescription: "Request 24/7 leak detection in Spring Valley, NV (89147 & Las Vegas Valley). Call (725) 313-0108 anytime for acoustic, slab, pool & gas dispatch.",
+    primaryKeyword: "contact Spring Valley Leak Detection Services",
     secondaryKeywords: [
-      "Las Vegas Leak Detection Services phone number",
-      "3320 N Pioneer Way Las Vegas NV 89129",
-      "call leak detection Las Vegas NV",
-      "emergency leak repair phone Las Vegas"
+      "Spring Valley Leak Detection Services phone number",
+      "6990 Berkshire Pl Las Vegas NV 89147",
+      "call leak detection Spring Valley NV",
+      "emergency leak repair phone Spring Valley"
     ],
     semanticEntities: [
       "Telephone: (725) 313-0108",
-      "Business office address: 3320 N Pioneer Way, Las Vegas, NV 89129, USA",
-      "Target service area: Las Vegas, Nevada (89129 & metro Las Vegas)",
+      "Business office address: 6990 Berkshire Pl, Las Vegas, NV 89147, USA",
+      "Target service area: Spring Valley, Nevada (89147 & Las Vegas Valley)",
       "24/7 emergency dispatch coordination"
     ],
-    h1: "Contact Las Vegas Leak Detection Services — 24/7 Dispatch",
-    heroKicker: "24/7 Emergency Line: (725) 313-0108 • 3320 N Pioneer Way, Las Vegas, NV 89129",
-    heroSubheadline: "Have an active water leak, burst yard main, natural gas odor, or sub-slab rupture in Las Vegas, Nevada? Call our 24/7 dispatch desk directly for immediate local matching.",
-    directAnswer: "For urgent water, gas, slab, yard-line, and swimming pool leaks in Las Vegas, NV, calling directly gives you the fastest triage. Dial (725) 313-0108 to reach our 24/7 dispatch desk (business office: 3320 N Pioneer Way, Las Vegas, NV 89129, USA) for rapid contractor matching across Northwest Las Vegas, Centennial Hills, Summerlin, Spring Valley, Downtown, and Enterprise.",
+    h1: "Contact Spring Valley Leak Detection Services — 24/7 Dispatch",
+    heroKicker: "24/7 Emergency Line: (725) 313-0108 • 6990 Berkshire Pl, Las Vegas, NV 89147",
+    heroSubheadline: "Have an active water leak, burst yard main, natural gas odor, or sub-slab rupture in Spring Valley, Nevada? Call our 24/7 dispatch desk directly for immediate local matching.",
+    directAnswer: "For urgent water, gas, slab, yard-line, and swimming pool leaks in Spring Valley, NV, calling directly gives you the fastest triage. Dial (725) 313-0108 to reach our 24/7 dispatch desk (business office: 6990 Berkshire Pl, Las Vegas, NV 89147, USA) for rapid contractor matching across Spring Valley, The Lakes, Spanish Trail, Summerlin South, Rhodes Ranch, and metro Las Vegas.",
     featuredImage: "/images/contact_office_1791662625889.webp",
-    imageAlt: "Las Vegas Leak Detection Services dispatch office and coordination center",
-    imageCaption: "Live 24/7 emergency telephone support serving Las Vegas, Nevada from 3320 N Pioneer Way.",
+    imageAlt: "Spring Valley Leak Detection Services dispatch office and coordination center",
+    imageCaption: "Live 24/7 emergency telephone support serving Spring Valley, Nevada from 6990 Berkshire Pl, Las Vegas, NV 89147.",
     sections: [
       {
-        heading: "Official Business Information & Las Vegas Dispatch",
-        subheading: "24/7 live triage for Las Vegas homes and businesses",
+        heading: "Official Business Information & Spring Valley Dispatch",
+        subheading: "24/7 live triage for Spring Valley homes and businesses",
         paragraphs: [
-          "Las Vegas Leak Detection Services operates 24 hours a day, 7 days a week. When you call (725) 313-0108 from Las Vegas, our desk immediately triages your issue, shares main shutoff safety guidance, and matches your address with a licensed specialist serving your neighborhood.",
-          "Our Las Vegas business office is located at 3320 N Pioneer Way, Las Vegas, NV 89129, USA, coordinating dedicated NSCB-licensed technicians throughout Las Vegas (89129 and metro Las Vegas ZIP codes)."
+          "Spring Valley Leak Detection Services operates 24 hours a day, 7 days a week. When you call (725) 313-0108 from Spring Valley or Las Vegas, our desk immediately triages your issue, shares main shutoff safety guidance, and matches your address with a licensed specialist serving your neighborhood.",
+          "Our business office is located at 6990 Berkshire Pl, Las Vegas, NV 89147, USA, coordinating dedicated NSCB-licensed technicians throughout Spring Valley (89147 / 89103) and the greater Las Vegas Valley."
         ],
         bulletPoints: [
-          "Company Name: Las Vegas Leak Detection Services",
-          "Target Service City: Las Vegas, Nevada (89129, 89108, 89131, 89149, 89101, 89103, 89117, 89135, 89148 & metro valley)",
+          "Company Name: Spring Valley Leak Detection Services",
+          "Primary Service Community: Spring Valley, Nevada (89147, 89103, 89117, 89113, 89148) & Las Vegas Valley",
           "Primary 24/7 Telephone: (725) 313-0108",
-          "Business Address: 3320 N Pioneer Way, Las Vegas, NV 89129, USA",
+          "Business Address: 6990 Berkshire Pl, Las Vegas, NV 89147, USA",
           "Operating Hours: 24 Hours a Day, 7 Days a Week, 365 Days a Year",
           "Core Services: Water Leak Detection, Slab Leak Detection, Yard & Irrigation Lines, Pool & Gas Leak Detection"
         ]
@@ -1911,8 +1911,8 @@ export const sitePages: Record<string, PageContent> = {
     ],
     faqs: [
       {
-        question: "Is your phone line answered 24 hours a day for Las Vegas emergencies?",
-        answer: "Yes. Our dispatch line at (725) 313-0108 is answered 24/7/365 for urgent water, burst pipe, gas, slab, and pool emergencies in Las Vegas, NV."
+        question: "Is your phone line answered 24 hours a day for Spring Valley emergencies?",
+        answer: "Yes. Our dispatch line at (725) 313-0108 is answered 24/7/365 for urgent water, burst pipe, gas, slab, and pool emergencies in Spring Valley and Las Vegas, NV."
       },
       {
         question: "What should I do while waiting for a technician to arrive?",
@@ -1920,7 +1920,7 @@ export const sitePages: Record<string, PageContent> = {
       },
       {
         question: "Can I schedule non-emergency pool, slab, or yard-line testing in advance?",
-        answer: "Yes. Call (725) 313-0108 anytime to schedule preventative acoustic inspections or pre-purchase plumbing leak checks in Las Vegas."
+        answer: "Yes. Call (725) 313-0108 anytime to schedule preventative acoustic inspections or pre-purchase plumbing leak checks in Spring Valley."
       }
     ],
     relatedServices: [
@@ -1930,9 +1930,9 @@ export const sitePages: Record<string, PageContent> = {
       { title: "Gas Leak Detection & Repair", slug: "gas-leak-detection", description: "Natural gas & propane line testing." }
     ],
     relatedLocations: [
-      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "3320 N Pioneer Way HQ dispatch." },
-      { name: "Centennial Hills (89131)", slug: "centennial-hills", context: "North valley dispatch." },
-      { name: "Spring Valley Core (89103)", slug: "spring-valley-center", context: "West-central Las Vegas dispatch." }
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "6990 Berkshire Pl HQ dispatch." },
+      { name: "The Lakes & Peccole Ranch (89117)", slug: "the-lakes", context: "West Sahara & Lake Sahara dispatch." },
+      { name: "Spanish Trail Estates (89113)", slug: "spanish-trail", context: "Tropicana & Rainbow dispatch." }
     ],
     schemaType: "ContactPage",
     showMap: true
@@ -1945,9 +1945,9 @@ export const sitePages: Record<string, PageContent> = {
     type: "about",
     name: "Leak Detection Blog & Knowledge Base",
     navTitle: "Blog",
-    metaTitle: "Las Vegas Leak Detection Guides & Cost Tips (2026)",
-    metaDescription: "How much does leak detection cost in Las Vegas? See 2026 price ranges, DIY meter checks, bucket test steps, gas safety & LVVWD leak credit guides.",
-    primaryKeyword: "Las Vegas leak detection blog",
+    metaTitle: "Spring Valley Leak Detection Guides & Cost Tips (2026)",
+    metaDescription: "How much does leak detection cost in Spring Valley? See 2026 price ranges, DIY meter checks, bucket test steps, gas safety & LVVWD credit guides.",
+    primaryKeyword: "Spring Valley leak detection blog",
     secondaryKeywords: [
       "slab leak warning signs",
       "pool bucket test guide",
@@ -1960,10 +1960,10 @@ export const sitePages: Record<string, PageContent> = {
       "Combustible natural gas safety",
       "Water meter leak verification"
     ],
-    h1: "Las Vegas Leak Detection Blog & Homeowner Diagnostic Guides",
+    h1: "Spring Valley Leak Detection Blog & Homeowner Diagnostic Guides",
     heroKicker: "Technical Guides • DIY Diagnostics • Emergency Protocols",
-    heroSubheadline: "Practical homeowner guides and technical insights from licensed leak detection specialists serving Las Vegas, Nevada.",
-    directAnswer: "Explore in-depth guides covering slab leak warning signs, the swimming pool bucket test, natural gas safety procedures, water meter checks, and LVVWD 50% leak credit documentation. For 24/7 dispatch in Las Vegas, NV, call (725) 313-0108.",
+    heroSubheadline: "Practical homeowner guides and technical insights from licensed leak detection specialists serving Spring Valley and Las Vegas, Nevada.",
+    directAnswer: "Explore in-depth guides covering slab leak warning signs, the swimming pool bucket test, natural gas safety procedures, water meter checks, and LVVWD 50% leak credit documentation. For 24/7 dispatch in Spring Valley, NV, call (725) 313-0108.",
     sections: [],
     faqs: [],
     schemaType: "Blog"
@@ -1976,12 +1976,12 @@ export const sitePages: Record<string, PageContent> = {
     type: "about",
     name: "Privacy Policy",
     navTitle: "Privacy Policy",
-    metaTitle: "Privacy Policy | Las Vegas Leak Detection Services",
-    metaDescription: "How Las Vegas Leak Detection Services collects, uses and protects your personal information, and the privacy choices available to you.",
-    primaryKeyword: "Las Vegas Leak Detection Services privacy policy",
+    metaTitle: "Privacy Policy | Spring Valley Leak Detection Services",
+    metaDescription: "How Spring Valley Leak Detection Services collects, uses and protects your personal information, and the privacy choices available to you.",
+    primaryKeyword: "Spring Valley Leak Detection Services privacy policy",
     secondaryKeywords: [
       "leak detection privacy policy",
-      "3320 N Pioneer Way privacy Las Vegas",
+      "6990 Berkshire Pl privacy Spring Valley",
       "customer data protection policy"
     ],
     semanticEntities: [
@@ -1989,10 +1989,10 @@ export const sitePages: Record<string, PageContent> = {
       "Consumer data protection protocols",
       "Nevada consumer privacy regulations"
     ],
-    h1: "Privacy Policy for Las Vegas Leak Detection Services",
-    heroKicker: "Effective Date: October 2026 • Office: 3320 N Pioneer Way, Las Vegas, NV 89129, USA",
-    heroSubheadline: "This Privacy Policy describes how Las Vegas Leak Detection Services collects, uses, and safeguards information when you visit our website or contact our Las Vegas service line.",
-    directAnswer: "Las Vegas Leak Detection Services maintains its business office at 3320 N Pioneer Way, Las Vegas, NV 89129, USA. We collect only necessary contact and property information (name, telephone number, Las Vegas service address, and leak description) to coordinate leak detection and repair services.",
+    h1: "Privacy Policy for Spring Valley Leak Detection Services",
+    heroKicker: "Effective Date: October 2026 • Office: 6990 Berkshire Pl, Las Vegas, NV 89147, USA",
+    heroSubheadline: "This Privacy Policy describes how Spring Valley Leak Detection Services collects, uses, and safeguards information when you visit our website or contact our Spring Valley service line.",
+    directAnswer: "Spring Valley Leak Detection Services maintains its business office at 6990 Berkshire Pl, Las Vegas, NV 89147, USA. We collect only necessary contact and property information (name, telephone number, Spring Valley or Las Vegas service address, and leak description) to coordinate leak detection and repair services.",
     sections: [
       {
         heading: "1. Information We Collect",
@@ -2029,7 +2029,7 @@ export const sitePages: Record<string, PageContent> = {
         heading: "5. Contact Information for Privacy Concerns",
         subheading: "How to reach our office",
         paragraphs: [
-          "If you have questions regarding this Privacy Policy or wish to request deletion or correction of your contact records, contact: Las Vegas Leak Detection Services, 3320 N Pioneer Way, Las Vegas, NV 89129, USA, Phone: (725) 313-0108."
+          "If you have questions regarding this Privacy Policy or wish to request deletion or correction of your contact records, contact: Spring Valley Leak Detection Services, 6990 Berkshire Pl, Las Vegas, NV 89147, USA, Phone: (725) 313-0108."
         ]
       }
     ],
@@ -2040,7 +2040,7 @@ export const sitePages: Record<string, PageContent> = {
       },
       {
         question: "How do I request deletion of my contact records?",
-        answer: "Call (725) 313-0108 or write to 3320 N Pioneer Way, Las Vegas, NV 89129, USA."
+        answer: "Call (725) 313-0108 or write to 6990 Berkshire Pl, Las Vegas, NV 89147, USA."
       }
     ],
     relatedServices: [
@@ -2049,8 +2049,8 @@ export const sitePages: Record<string, PageContent> = {
       { title: "Swimming Pool Leak Detection", slug: "pool-leak-detection", description: "Pool shell and plumbing line testing." }
     ],
     relatedLocations: [
-      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "3320 N Pioneer Way HQ service area." },
-      { name: "Spring Valley Core (89103)", slug: "spring-valley-center", context: "Central Spring Valley service area." }
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "6990 Berkshire Pl HQ service area." },
+      { name: "The Lakes & Peccole Ranch (89117)", slug: "the-lakes", context: "West Sahara & Lake Sahara service area." }
     ],
     schemaType: "WebPage"
   },
@@ -2062,12 +2062,12 @@ export const sitePages: Record<string, PageContent> = {
     type: "about",
     name: "Legal Disclaimer & Licensing",
     navTitle: "Disclaimer",
-    metaTitle: "Disclaimer & Licensing | Las Vegas Leak Detection",
-    metaDescription: "Las Vegas Leak Detection Services is a referral service. Work in Las Vegas, NV is performed by independent licensed contractors. Read our service terms.",
-    primaryKeyword: "Las Vegas Leak Detection Services disclaimer licensing",
+    metaTitle: "Disclaimer & Licensing | Spring Valley Leak Detection",
+    metaDescription: "Spring Valley Leak Detection Services is a referral service. Work in Spring Valley, NV is performed by independent NSCB-licensed contractors.",
+    primaryKeyword: "Spring Valley Leak Detection Services disclaimer licensing",
     secondaryKeywords: [
       "leak detection referral service",
-      "independent licensed contractors Las Vegas NV",
+      "independent licensed contractors Spring Valley NV",
       "NSCB plumbing licensing terms",
       "Nevada contractor referral"
     ],
@@ -2075,18 +2075,18 @@ export const sitePages: Record<string, PageContent> = {
       "Nevada State Contractors Board (NSCB)",
       "Independent contractor referral service",
       "Limitation of liability terms",
-      "Las Vegas service agreements"
+      "Spring Valley service agreements"
     ],
     h1: "Legal Disclaimer & Contractor Licensing Information",
-    heroKicker: "Referral Service Terms • Independent Licensed Contractors Serving Las Vegas",
-    heroSubheadline: "Transparency and licensing standards for homeowners and commercial property owners in Las Vegas, Nevada.",
-    directAnswer: "Las Vegas Leak Detection Services is a customer referral and matching service. All leak detection, plumbing, gas piping, slab excavation, and restoration services in Las Vegas, NV are performed exclusively by independent, third-party licensed contractors holding valid Nevada State Contractors Board (NSCB) licenses. Las Vegas Leak Detection Services does not directly employ plumbers or perform plumbing work.",
+    heroKicker: "Referral Service Terms • Independent Licensed Contractors Serving Spring Valley",
+    heroSubheadline: "Transparency and licensing standards for homeowners and commercial property owners in Spring Valley and Las Vegas, Nevada.",
+    directAnswer: "Spring Valley Leak Detection Services is a customer referral and matching service. All leak detection, plumbing, gas piping, slab excavation, and restoration services in Spring Valley and Las Vegas, NV are performed exclusively by independent, third-party licensed contractors holding valid Nevada State Contractors Board (NSCB) licenses. Spring Valley Leak Detection Services does not directly employ plumbers or perform plumbing work.",
     sections: [
       {
         heading: "1. Contractor Matching & Referral Service",
-        subheading: "Independent plumbing and leak specialists serving Las Vegas, NV",
+        subheading: "Independent plumbing and leak specialists serving Spring Valley, NV",
         paragraphs: [
-          "Las Vegas Leak Detection Services operates as an independent lead generation and customer matching portal connecting property owners in Las Vegas, Nevada—including Northwest Las Vegas (89129), Centennial Hills (89131), Summerlin, Spring Valley, Downtown Las Vegas, and Paradise / Enterprise—with pre-screened, independent plumbing contractors.",
+          "Spring Valley Leak Detection Services operates as an independent lead generation and customer matching portal connecting property owners in Spring Valley, Nevada—including Spring Valley Core (89147 / 89103), The Lakes (89117), Spanish Trail (89113), Summerlin South (89135), Rhodes Ranch (89148), Northwest Las Vegas, Centennial Hills, Downtown, and Paradise / Enterprise—with pre-screened, independent plumbing contractors.",
           "When you contact our dispatch line at (725) 313-0108, your request is routed to an independent contractor possessing appropriate Nevada state trade licenses, commercial liability insurance, and electronic leak detection equipment."
         ]
       },
@@ -2094,7 +2094,7 @@ export const sitePages: Record<string, PageContent> = {
         heading: "2. Independent Contractor Responsibility & Licensing",
         subheading: "Nevada State Contractors Board (NSCB) compliance",
         paragraphs: [
-          "Each independent contractor dispatched to your property is solely responsible for evaluating job site conditions, executing technical diagnostics, providing itemized repair estimates, and completing all plumbing or gas repairs in compliance with the Nevada State Contractors Board (NSCB) and Las Vegas / Clark County municipal codes.",
+          "Each independent contractor dispatched to your property is solely responsible for evaluating job site conditions, executing technical diagnostics, providing itemized repair estimates, and completing all plumbing or gas repairs in compliance with the Nevada State Contractors Board (NSCB) and Clark County / Las Vegas municipal codes.",
           "Property owners are encouraged to verify contractor license numbers, bond standing, and insurance coverage directly with the servicing contractor prior to authorizing major excavation or repair work."
         ]
       },
@@ -2102,7 +2102,7 @@ export const sitePages: Record<string, PageContent> = {
         heading: "3. Limitation of Liability & Warranties",
         subheading: "Service terms and guarantees",
         paragraphs: [
-          "Las Vegas Leak Detection Services does not guarantee, warrant, or assume liability for the work, acts, omissions, or representations of independent service providers. Any warranties, guarantees, or service contracts are entered into directly between the property owner and the servicing contractor.",
+          "Spring Valley Leak Detection Services does not guarantee, warrant, or assume liability for the work, acts, omissions, or representations of independent service providers. Any warranties, guarantees, or service contracts are entered into directly between the property owner and the servicing contractor.",
           "Emergency dispatch arrival estimates depend on traffic, weather conditions, distance, and active call volumes."
         ]
       },
@@ -2110,14 +2110,14 @@ export const sitePages: Record<string, PageContent> = {
         heading: "4. Business Office & Questions",
         subheading: "Contact our administrative office",
         paragraphs: [
-          "If you have questions regarding these licensing disclosures or service policies, contact our office at 3320 N Pioneer Way, Las Vegas, NV 89129, USA, or call (725) 313-0108."
+          "If you have questions regarding these licensing disclosures or service policies, contact our office at 6990 Berkshire Pl, Las Vegas, NV 89147, USA, or call (725) 313-0108."
         ]
       }
     ],
     faqs: [
       {
-        question: "Does Las Vegas Leak Detection Services perform plumbing work directly?",
-        answer: "No. Las Vegas Leak Detection Services connects property owners with pre-screened, independent plumbing contractors licensed by the Nevada State Contractors Board (NSCB)."
+        question: "Does Spring Valley Leak Detection Services perform plumbing work directly?",
+        answer: "No. Spring Valley Leak Detection Services connects property owners with pre-screened, independent plumbing contractors licensed by the Nevada State Contractors Board (NSCB)."
       },
       {
         question: "Are dispatched contractors licensed and insured in Nevada?",
@@ -2130,8 +2130,8 @@ export const sitePages: Record<string, PageContent> = {
       { title: "Slab Leak Detection & Repair", slug: "slab-leak-detection", description: "Sub-foundation acoustic diagnostics." }
     ],
     relatedLocations: [
-      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "3320 N Pioneer Way HQ service area." },
-      { name: "Centennial Hills (89131)", slug: "centennial-hills", context: "North Las Vegas Valley service area." }
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "6990 Berkshire Pl HQ service area." },
+      { name: "The Lakes & Peccole Ranch (89117)", slug: "the-lakes", context: "West Sahara & Lake Sahara service area." }
     ],
     schemaType: "WebPage"
   },
@@ -2141,58 +2141,58 @@ export const sitePages: Record<string, PageContent> = {
     slug: "sitemap",
     urlPath: "/sitemap/",
     type: "about",
-    name: "Sitemap | Las Vegas Leak Detection Services",
+    name: "Sitemap | Spring Valley Leak Detection Services",
     navTitle: "Sitemap",
-    metaTitle: "Sitemap | Las Vegas Leak Detection Services Directory",
-    metaDescription: "Browse every Las Vegas Leak Detection Services page: water, gas, slab & pool leak detection, plus Las Vegas, NV neighborhood pages across 89129 & metro.",
-    primaryKeyword: "Las Vegas Leak Detection Services sitemap",
+    metaTitle: "Sitemap | Spring Valley Leak Detection Services Directory",
+    metaDescription: "Browse every Spring Valley Leak Detection Services page: water, gas, slab & pool leak detection, plus Spring Valley & Las Vegas neighborhood pages.",
+    primaryKeyword: "Spring Valley Leak Detection Services sitemap",
     secondaryKeywords: [
-      "Las Vegas leak detection directory",
-      "Las Vegas plumbing site map",
+      "Spring Valley leak detection directory",
+      "Spring Valley plumbing site map",
       "water gas slab pool leak navigation"
     ],
     semanticEntities: [
-      "Las Vegas Leak Detection Services site index",
-      "Las Vegas district navigation directory",
-      "Las Vegas 89129 service pages"
+      "Spring Valley Leak Detection Services site index",
+      "Spring Valley district navigation directory",
+      "Spring Valley 89147 service pages"
     ],
-    h1: "Las Vegas Leak Detection Services Sitemap & Directory",
-    heroKicker: "Complete Directory • Las Vegas, Nevada Services & Districts",
-    heroSubheadline: "Easily navigate every leak detection service page, Las Vegas neighborhood guide, technical article, and company policy.",
-    directAnswer: "Browse every page on Las Vegas Leak Detection Services: water leak detection, 24/7 gas leak testing, slab leak acoustic locating, swimming pool hydrophone testing, cost guides, and dedicated Las Vegas neighborhood pages covering 89129 and the metro valley.",
+    h1: "Spring Valley Leak Detection Services Sitemap & Directory",
+    heroKicker: "Complete Directory • Spring Valley & Las Vegas Valley Services",
+    heroSubheadline: "Easily navigate every leak detection service page, Spring Valley and Las Vegas neighborhood guide, technical article, and company policy.",
+    directAnswer: "Browse every page on Spring Valley Leak Detection Services: water leak detection, 24/7 gas leak testing, slab leak acoustic locating, swimming pool hydrophone testing, cost guides, and dedicated Spring Valley & Las Vegas neighborhood pages covering 89147 and the metro valley.",
     sections: [
       {
         heading: "Core Leak Detection Service Pages",
-        subheading: "Non-invasive electronic diagnostic capabilities in Las Vegas",
+        subheading: "Non-invasive electronic diagnostic capabilities in Spring Valley",
         paragraphs: [
-          "Specialized non-destructive services protecting homes, slabs, yards, irrigation mains, and pools in Las Vegas, NV:"
+          "Specialized non-destructive services protecting homes, slabs, yards, irrigation mains, and pools in Spring Valley, NV:"
         ],
         bulletPoints: [
-          "Home / Main Hub: Las Vegas Water, Gas, Slab & Pool Leak Detection",
+          "Home / Main Hub: Spring Valley Water, Gas, Slab & Pool Leak Detection",
           "Water Leak Detection & Repair: Acoustic & thermal diagnostics for hidden pipes",
           "Gas Leak Detection & Emergency Repair: 24/7 electronic sniffing and Southwest Gas clearances",
           "Slab Leak Detection & Repair: Sub-concrete foundation acoustic geophones & infrared",
           "Pool Leak Detection & Repair: Underwater hydrophones & precision dye testing",
           "Underground & Irrigation Pipe Leaks: Buried potable mains, drip & irrigation lines",
-          "24/7 Emergency Leak Diagnostics: Immediate rapid dispatch in Las Vegas"
+          "24/7 Emergency Leak Diagnostics: Immediate rapid dispatch in Spring Valley"
         ]
       },
       {
-        heading: "Las Vegas, Nevada Neighborhoods & Service Areas",
-        subheading: "Complete coverage across 89129 & metro Las Vegas ZIP codes",
+        heading: "Spring Valley & Las Vegas Neighborhoods & Service Areas",
+        subheading: "Complete coverage across 89147 & Las Vegas Valley ZIP codes",
         paragraphs: [
-          "Dedicated local neighborhood pages addressing Las Vegas's caliche soils, post-tension slabs, hard-water scaling, and high-PSI delivery zones:"
+          "Dedicated local neighborhood pages addressing Southern Nevada's caliche soils, post-tension slabs, hard-water scaling, and high-PSI delivery zones:"
         ],
         bulletPoints: [
-          "Northwest Las Vegas & Lone Mountain (89129 / 89108)",
-          "Centennial Hills & Skye Canyon (89131 / 89149)",
-          "Downtown Las Vegas & Charleston Corridor (89101)",
-          "Paradise, Silverado Ranch & Enterprise (89123)",
-          "Spring Valley Core (89103 / 89147)",
+          "Spring Valley Core (89147 / 89103)",
           "The Lakes & Peccole Ranch (89117)",
           "Spanish Trail Estates (89113)",
           "Summerlin South (89135 / 89148)",
-          "Rhodes Ranch (89148)"
+          "Rhodes Ranch (89148)",
+          "Northwest Las Vegas & Lone Mountain (89129 / 89108)",
+          "Centennial Hills & Skye Canyon (89131 / 89149)",
+          "Downtown Las Vegas & Charleston Corridor (89101)",
+          "Paradise, Silverado Ranch & Enterprise (89123)"
         ]
       },
       {
@@ -2219,10 +2219,10 @@ export const sitePages: Record<string, PageContent> = {
         heading: "Company Information & Legal",
         subheading: "Office details, licensing, and policies",
         paragraphs: [
-          "Transparency and compliance information for Las Vegas Leak Detection Services (office: 3320 N Pioneer Way, Las Vegas, NV 89129, USA; telephone: (725) 313-0108):"
+          "Transparency and compliance information for Spring Valley Leak Detection Services (office: 6990 Berkshire Pl, Las Vegas, NV 89147, USA; telephone: (725) 313-0108):"
         ],
         bulletPoints: [
-          "About Us: Las Vegas Licensed Specialist Network",
+          "About Us: Spring Valley Licensed Specialist Network",
           "Contact & Dispatch: 24/7 Emergency Line & Office Info",
           "How It Works: 5-Step Non-Invasive Diagnostic Process",
           "Privacy Policy: Consumer data protection & TCPA compliance",
@@ -2232,8 +2232,8 @@ export const sitePages: Record<string, PageContent> = {
     ],
     faqs: [
       {
-        question: "Which city does Las Vegas Leak Detection Services serve?",
-        answer: "Las Vegas Leak Detection Services serves Las Vegas, Nevada—covering Northwest Las Vegas (89129 / 89108), Centennial Hills (89131 / 89149), Summerlin South, The Lakes, Spring Valley, Spanish Trail, Rhodes Ranch, Downtown Las Vegas, and Paradise / Enterprise. Call (725) 313-0108."
+        question: "Which areas does Spring Valley Leak Detection Services serve?",
+        answer: "Spring Valley Leak Detection Services serves Spring Valley, Nevada (89147 / 89103) and surrounding Las Vegas Valley neighborhoods—including The Lakes (89117), Spanish Trail (89113), Summerlin South, Rhodes Ranch, Northwest Las Vegas, Centennial Hills, Downtown Las Vegas, and Paradise / Enterprise. Call (725) 313-0108."
       }
     ],
     relatedServices: [
@@ -2241,8 +2241,8 @@ export const sitePages: Record<string, PageContent> = {
       { title: "Gas Leak Detection", slug: "gas-leak-detection", description: "24/7 gas line safety testing." }
     ],
     relatedLocations: [
-      { name: "Northwest Las Vegas (89129)", slug: "las-vegas", context: "3320 N Pioneer Way HQ hub." },
-      { name: "Centennial Hills (89131)", slug: "centennial-hills", context: "North valley hub." }
+      { name: "Spring Valley Core (89147 / 89103)", slug: "spring-valley-center", context: "6990 Berkshire Pl HQ hub." },
+      { name: "The Lakes & Peccole Ranch (89117)", slug: "the-lakes", context: "West Sahara lakefront hub." }
     ],
     schemaType: "WebPage"
   }

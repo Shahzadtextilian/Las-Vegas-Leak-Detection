@@ -8,7 +8,7 @@ interface LinkRule {
 
 const LINK_RULES: LinkRule[] = [
   // Core Brand Hub
-  { phrase: 'Las Vegas Leak Detection Services', targetSlug: '', href: '/' },
+  { phrase: 'Spring Valley Leak Detection Services', targetSlug: '', href: '/' },
 
   // Core Service Pillars
   { phrase: 'swimming pool leak detection', targetSlug: 'pool-leak-detection', href: '/pool-leak-detection/' },

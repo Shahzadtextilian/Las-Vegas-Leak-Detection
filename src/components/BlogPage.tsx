@@ -71,7 +71,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
                 }}
                 className="hover:text-[#1E70B8] transition-colors"
               >
-                Las Vegas, NV
+                Spring Valley, NV
               </a>
               <span className="text-slate-300">&gt;</span>
               <a
@@ -129,11 +129,11 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
             <div className="flex items-center justify-between pt-6 border-t border-slate-100">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-[#0F2942] text-white flex items-center justify-center font-bold text-sm">
-                  NV
+                  SV
                 </div>
                 <div>
                   <div className="text-sm font-bold text-slate-900">{selectedPost.author}</div>
-                  <div className="text-xs text-slate-500">{selectedPost.authorRole} • Las Vegas, NV</div>
+                  <div className="text-xs text-slate-500">{selectedPost.authorRole} • Spring Valley, NV</div>
                 </div>
               </div>
 
@@ -266,7 +266,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
               <div className="p-6 sm:p-8 rounded-2xl bg-[#0F2942] text-white space-y-4 shadow-lg">
                 <div className="flex items-center gap-2 text-amber-400 text-xs font-bold uppercase tracking-wider">
                   <ShieldCheck className="w-4 h-4 text-amber-400" />
-                  <span>Las Vegas Diagnostic Team Conclusion</span>
+                  <span>Spring Valley Diagnostic Team Conclusion</span>
                 </div>
                 <p className="text-sm sm:text-base text-slate-200 leading-relaxed">
                   {linkifyText(selectedPost.content.conclusion, getBlogPostNavSlug(selectedPost), onNavigate, 2)}
@@ -313,7 +313,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
                   Explore More Diagnostic & Prevention Guides
                 </h2>
                 <p className="text-xs text-slate-500 mb-6">
-                  Recommended reading from our leak detection specialists serving Las Vegas, NV:
+                  Recommended reading from our leak detection specialists serving Spring Valley &amp; Las Vegas, NV:
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -359,10 +359,10 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
                   <span>24/7 Leak Assistance</span>
                 </div>
                 <h2 className="text-lg font-bold text-slate-900 font-display">
-                  Have an Active Leak in Las Vegas?
+                  Have an Active Leak in Spring Valley?
                 </h2>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Don't let hidden moisture damage your slab, flooring, or foundation. Connect 24/7 with NSCB-licensed specialists serving Las Vegas, NV.
+                  Don't let hidden moisture damage your slab, flooring, or foundation. Connect 24/7 with NSCB-licensed specialists serving Spring Valley &amp; Las Vegas, NV.
                 </p>
                 <a
                   href={PHONE_HREF}
@@ -376,7 +376,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
               {/* Core Service Pillars (Cluster -> Pillar Authority Links) */}
               <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-xs space-y-3">
                 <h3 className="text-xs font-bold uppercase tracking-wider text-slate-700 font-display">
-                  Las Vegas Service Pillars
+                  Spring Valley Service Pillars
                 </h3>
                 <div className="space-y-2">
                   {[
@@ -468,13 +468,13 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-50 text-amber-900 text-xs font-bold border border-amber-200/80 mb-3 font-display">
               <BookOpen className="w-3.5 h-3.5 text-amber-600" />
-              <span>Las Vegas Leak Knowledge Base</span>
+              <span>Spring Valley Leak Knowledge Base</span>
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950 tracking-tight leading-tight mb-4 font-display">
               Leak Detection Guides &amp; Expert Prevention Tips
             </h1>
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-              Technical insights, DIY diagnostic procedures, and emergency safety protocols for water, gas, slab, and swimming pool leaks in Las Vegas, Nevada.
+              Technical insights, DIY diagnostic procedures, and emergency safety protocols for water, gas, slab, and swimming pool leaks in Spring Valley and Las Vegas, Nevada.
             </p>
           </div>
 
@@ -518,7 +518,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
         <section className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-xs">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
             <h2 className="text-sm font-bold uppercase tracking-wider text-slate-800 font-display">
-              Explore Core Las Vegas Leak Detection Services
+              Explore Core Spring Valley Leak Detection Services
             </h2>
             <a
               href="/how-it-works/"
@@ -660,7 +660,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
               Suspect an Active Leak on Your Property?
             </h2>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Don't wait for moisture to damage foundations or spike your utility bills. Speak directly with our 24/7 Las Vegas dispatch desk today.
+              Don't wait for moisture to damage foundations or spike your utility bills. Speak directly with our 24/7 Spring Valley dispatch desk today.
             </p>
           </div>
 

@@ -73,7 +73,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: '6 min read',
     metaDescription: 'Warm floor tiles or a high LVVWD bill in Las Vegas? Learn the 5 early warning signs of a sub-slab leak and protect your foundation.',
     excerpt: 'Detecting underground copper pipe ruptures beneath concrete foundations before extensive structural damage and mold occur.',
-    author: 'Las Vegas Leak Detection Diagnostic Team',
+    author: 'Spring Valley Leak Detection Diagnostic Team',
     authorRole: 'Master Leak Specialists',
     featuredImage: '/images/slab_leak_inspection_1791566136409.webp',
     featuredImageAlt: 'Technician scanning ceramic tile floor with acoustic ground microphone and FLIR thermal camera for Las Vegas slab leak',
@@ -128,7 +128,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ]
         }
       ],
-      conclusion: 'If you recognize any of these symptoms in your Las Vegas property, shut off your main water valve and call Las Vegas Leak Detection Services immediately at (725) 313-0108 for non-invasive acoustic localization and same-day slab leak repair.',
+      conclusion: 'If you recognize any of these symptoms in your Spring Valley or Las Vegas property, shut off your main water valve and call Spring Valley Leak Detection Services immediately at (725) 313-0108 for non-invasive acoustic localization and same-day slab leak repair.',
       faqs: [
         {
           question: 'Why does a slab leak make my Las Vegas tile floor feel warm?',
@@ -155,7 +155,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: '5 min read',
     metaDescription: 'Learn the 24-hour swimming pool bucket test to separate Las Vegas desert evaporation from underground pipe or skimmer leaks.',
     excerpt: 'Learn the definitive DIY calibration test to distinguish normal desert evaporation from underground pool plumbing ruptures.',
-    author: 'Las Vegas Leak Detection Diagnostic Team',
+    author: 'Spring Valley Leak Detection Diagnostic Team',
     authorRole: 'Pool Hydraulics Specialist',
     featuredImage: '/images/pool_leak_detection_1791567711591.webp',
     featuredImageAlt: 'Pool leak detection technician testing skimmer throat with underwater dye syringe in Las Vegas backyard pool',
@@ -193,7 +193,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ]
         }
       ],
-      conclusion: 'If your bucket test confirms water loss exceeding evaporation, professional electronic hydrophone listening and dye injection can pinpoint underground cracked PVC lines or failing light niches without draining your pool. Call Las Vegas Leak Detection Services at (725) 313-0108.',
+      conclusion: 'If your bucket test confirms water loss exceeding evaporation, professional electronic hydrophone listening and dye injection can pinpoint underground cracked PVC lines or failing light niches without draining your pool. Call Spring Valley Leak Detection Services at (725) 313-0108.',
       faqs: [
         {
           question: 'How much pool evaporation is normal per day in Las Vegas?',
@@ -220,7 +220,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: '4 min read',
     metaDescription: 'Smell rotten eggs or sulfur in Las Vegas? Follow immediate gas evacuation steps, Southwest Gas contact protocols, and safe line testing.',
     excerpt: 'Critical life-safety steps to take immediately when natural gas or propane odors are detected in your Las Vegas residence.',
-    author: 'Las Vegas Leak Detection Diagnostic Team',
+    author: 'Spring Valley Leak Detection Diagnostic Team',
     authorRole: 'Certified Gas Piping Inspector',
     featuredImage: '/images/gas_leak_detection_1791567732913.webp',
     featuredImageAlt: 'Gas technician testing residential natural gas regulator and meter union with electronic PPM detector in Las Vegas',
@@ -263,7 +263,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ]
         }
       ],
-      conclusion: 'For gas leak emergencies in Las Vegas, evacuate immediately and call 911 or Southwest Gas at (877) 860-6020 from outside, then call Las Vegas Leak Detection Services 24/7 at (725) 313-0108 for licensed gas leak detection and code-compliant gas line repair.',
+      conclusion: 'For gas leak emergencies in Spring Valley or Las Vegas, evacuate immediately and call 911 or Southwest Gas at (877) 860-6020 from outside, then call Spring Valley Leak Detection Services 24/7 at (725) 313-0108 for licensed gas leak detection and code-compliant gas line repair.',
       faqs: [
         {
           question: 'Why should I avoid flipping light switches if I smell natural gas?',
@@ -290,7 +290,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: '6 min read',
     metaDescription: 'Understand Las Vegas & Spring Valley desert geology and how dense caliche layers and hard water trigger subterranean plumbing failures.',
     excerpt: 'Understand Las Vegas & Spring Valley desert geology and how dense caliche layers and hard water trigger subterranean plumbing failures.',
-    author: 'Las Vegas Leak Detection Diagnostic Team',
+    author: 'Spring Valley Leak Detection Diagnostic Team',
     authorRole: 'Geological Plumbing Consultant',
     featuredImage: '/images/sprinkler_valve_leak_check.webp',
     featuredImageAlt: 'Technician checking desert soil yard line and irrigation valve box in Las Vegas',
@@ -332,7 +332,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ]
         }
       ],
-      conclusion: 'If your Las Vegas home is over 15 years old and you suspect an underground line or slab leak, call Las Vegas Leak Detection Services at (725) 313-0108 to diagnose your system and discuss durable overhead PEX reroute options.',
+      conclusion: 'If your Spring Valley or Las Vegas home is over 15 years old and you suspect an underground line or slab leak, call Spring Valley Leak Detection Services at (725) 313-0108 to diagnose your system and discuss durable overhead PEX reroute options.',
       faqs: [
         {
           question: 'How hard is Las Vegas municipal tap water from Lake Mead?',
@@ -359,7 +359,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: '5 min read',
     metaDescription: 'Use your front yard LVVWD water meter box to test your home plumbing system for hidden indoor, slab, or yard leaks in under 15 minutes.',
     excerpt: 'Use your front yard LVVWD water meter box to test your home plumbing system for hidden indoor, slab, or yard leaks in under 15 minutes.',
-    author: 'Las Vegas Leak Detection Diagnostic Team',
+    author: 'Spring Valley Leak Detection Diagnostic Team',
     authorRole: 'Water Conservation Specialist',
     featuredImage: '/images/acoustic_meter_inspection.webp',
     featuredImageAlt: 'Technician checking water meter pressure and acoustic leak sensor on residential supply line in Las Vegas',
@@ -402,7 +402,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ]
         }
       ],
-      conclusion: 'Whether your leak is buried in your front yard or hidden beneath your slab foundation in Las Vegas, our non-invasive acoustic locators pinpoint it cleanly. Call Las Vegas Leak Detection Services at (725) 313-0108 for same-day water leak detection or underground leak detection.',
+      conclusion: 'Whether your leak is buried in your front yard or hidden beneath your slab foundation in Spring Valley or Las Vegas, our non-invasive acoustic locators pinpoint it cleanly. Call Spring Valley Leak Detection Services at (725) 313-0108 for same-day water leak detection or underground leak detection.',
       faqs: [
         {
           question: 'What does a flashing faucet icon on an LVVWD digital water meter mean?',
@@ -425,7 +425,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: '7 min read',
     metaDescription: 'Step-by-step instructions for Las Vegas homeowners to claim an LVVWD high water bill leak credit and cut excess water penalties after repairing a leak.',
     excerpt: 'Step-by-step instructions for Las Vegas homeowners to claim an LVVWD high water bill leak credit and cut excess water penalties after repairing a leak.',
-    author: 'Las Vegas Leak Detection Diagnostic Team',
+    author: 'Spring Valley Leak Detection Diagnostic Team',
     authorRole: 'Utility Billing & Leak Specialist',
     featuredImage: '/images/diagnostic_tech_1791662650738.webp',
     featuredImageAlt: 'Technician reviewing LVVWD water consumption data and digital pressure readings in Las Vegas',
@@ -487,7 +487,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ]
         }
       ],
-      conclusion: 'If an unexpected high water bill arrived in your mailbox or LVVWD sent a continuous flow alert, don’t wait. Call Las Vegas Leak Detection Services 24/7 at (725) 313-0108 to coordinate non-invasive leak detection, emergency repairs, and the itemized contractor documentation needed for LVVWD leak credit review.',
+      conclusion: 'If an unexpected high water bill arrived in your mailbox or LVVWD sent a continuous flow alert, don’t wait. Call Spring Valley Leak Detection Services 24/7 at (725) 313-0108 to coordinate non-invasive leak detection, emergency repairs, and the itemized contractor documentation needed for LVVWD leak credit review.',
       faqs: [
         {
           question: 'How long do I have to file for an LVVWD leak credit in Las Vegas?',
@@ -515,7 +515,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: 'November 5, 2026',
     readTime: '6 min read',
     excerpt: 'Rising water bill in Spring Valley, Las Vegas? Learn where desert homes hide leaks, what a pro visit involves, and pricing factors. Call (725) 313-0108.',
-    author: 'Las Vegas Leak Detection Diagnostic Team',
+    author: 'Spring Valley Leak Detection Diagnostic Team',
     authorRole: 'Master Leak Specialists',
     featuredImage: '/images/desert_home_leak_guide.webp',
     featuredImageAlt: 'Spring Valley leak detection specialist with thermal camera and acoustic locator near desert stucco home',
@@ -633,7 +633,7 @@ export const BLOG_POSTS: BlogPost[] = [
           answer: 'Secure all pets, ensure unobstructed access to the main water shutoff valve (garage or front hose bib) and the front yard street water meter box, and have a copy of your recent LVVWD water bill handy.'
         }
       ],
-      conclusion: 'Think You Have a Leak? Don’t wait for a ceiling stain or warped floorboards to appear. Las Vegas Leak Detection Services serves Las Vegas and Southern Nevada homeowners 24 hours a day, 7 days a week. Call (725) 313-0108, visit our office at 3320 N Pioneer Way, Las Vegas, NV 89129, USA, or schedule service online at www.leakdetectionnv.com.'
+      conclusion: 'Think You Have a Leak? Don’t wait for a ceiling stain or warped floorboards to appear. Spring Valley Leak Detection Services serves Spring Valley and Southern Nevada homeowners 24 hours a day, 7 days a week. Call (725) 313-0108, visit our office at 6990 Berkshire Pl, Las Vegas, NV 89147, USA, or schedule service online at www.leakdetectionnv.com.'
     }
   },
   {
@@ -648,7 +648,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: 'November 18, 2026',
     readTime: '5 min read',
     excerpt: 'Sinking pool level or soggy patches in the yard? Learn how to spot pool, sprinkler, and outdoor line leaks in Spring Valley. Call (725) 313-0108.',
-    author: 'Las Vegas Leak Detection Diagnostic Team',
+    author: 'Spring Valley Leak Detection Diagnostic Team',
     authorRole: 'Pool & Irrigation Leak Specialists',
     featuredImage: '/images/pool_backyard_leak_guide.webp',
     featuredImageAlt: 'Uniformed leak detection specialist inspecting a Spring Valley backyard swimming pool deck with an acoustic listening sensor',
@@ -751,7 +751,7 @@ export const BLOG_POSTS: BlogPost[] = [
           answer: 'Shut off your main house water shutoff valve (usually in the garage or near the front wall) and watch the street water meter. If the meter stops moving, the leak is indoors. If it keeps spinning, the leak is in your outdoor supply line or sprinkler manifold.'
         }
       ],
-      conclusion: 'Need Help Finding a Backyard, Pool, or Sprinkler Leak? Contact Las Vegas Leak Detection Services for fast, non-invasive diagnostics. Call (725) 313-0108, visit 3320 N Pioneer Way, Las Vegas, NV 89129, USA, or reach us online at www.leakdetectionnv.com.'
+      conclusion: 'Need Help Finding a Backyard, Pool, or Sprinkler Leak? Contact Spring Valley Leak Detection Services for fast, non-invasive diagnostics. Call (725) 313-0108, visit 6990 Berkshire Pl, Las Vegas, NV 89147, USA, or reach us online at www.leakdetectionnv.com.'
     }
   },
   {
@@ -765,7 +765,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: 'November 24, 2026',
     readTime: '7 min read',
     excerpt: 'Compare surgical slab spot repairs vs. overhead PEX-A rerouting for Las Vegas post-tension concrete foundations and aging copper manifolds.',
-    author: 'Las Vegas Leak Detection Diagnostic Team',
+    author: 'Spring Valley Leak Detection Diagnostic Team',
     authorRole: 'Post-Tension Slab & Repipe Specialists',
     featuredImage: '/images/slab_leak_inspection_1791566136409.webp',
     featuredImageAlt: 'Technician marking a post-tension concrete slab leak location cleanly in a Las Vegas home',
@@ -834,7 +834,7 @@ export const BLOG_POSTS: BlogPost[] = [
           answer: 'Most single-line hot or cold slab reroutes in Las Vegas are completed in one day, leaving only minimal small drywall access points rather than torn-up tile floors.'
         }
       ],
-      conclusion: 'Suspect a sub-slab leak under your Las Vegas home? Call Las Vegas Leak Detection Services 24/7 at (725) 313-0108 from our 3320 N Pioneer Way, Las Vegas, NV 89129 dispatch desk for non-invasive acoustic isolation and upfront spot-repair vs. PEX reroute comparisons.'
+      conclusion: 'Suspect a sub-slab leak under your Spring Valley or Las Vegas home? Call Spring Valley Leak Detection Services 24/7 at (725) 313-0108 from our 6990 Berkshire Pl, Las Vegas, NV 89147 dispatch desk for non-invasive acoustic isolation and upfront spot-repair vs. PEX reroute comparisons.'
     }
   },
   {
@@ -848,7 +848,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: 'November 25, 2026',
     readTime: '6 min read',
     excerpt: 'Did Southwest Gas lock your Las Vegas gas meter? Follow the certified pressure-decay test and city inspection steps to restore gas safely.',
-    author: 'Las Vegas Leak Detection Diagnostic Team',
+    author: 'Spring Valley Leak Detection Diagnostic Team',
     authorRole: 'Certified Gas Piping & Pressure Specialist',
     featuredImage: '/images/gas_leak_detection_1791567732913.webp',
     featuredImageAlt: 'Certified gas technician using electronic PPM gas detector and pressure gauge on Las Vegas gas meter',
@@ -910,7 +910,7 @@ export const BLOG_POSTS: BlogPost[] = [
           answer: 'No. Soap bubbles only spot visible surface leaks on accessible joints; concealed attic, wall, and underground leaks require a calibrated manometer pressure-decay test and electronic PPM sniffing.'
         }
       ],
-      conclusion: 'Locked out by a Southwest Gas red tag in Las Vegas? Call Las Vegas Leak Detection Services 24/7 at (725) 313-0108 (office: 3320 N Pioneer Way, Las Vegas, NV 89129) for immediate gas leak testing, code-compliant repairs, and green-tag pressure certification.'
+      conclusion: 'Locked out by a Southwest Gas red tag in Spring Valley or Las Vegas? Call Spring Valley Leak Detection Services 24/7 at (725) 313-0108 (office: 6990 Berkshire Pl, Las Vegas, NV 89147) for immediate gas leak testing, code-compliant repairs, and green-tag pressure certification.'
     }
   }
 ];

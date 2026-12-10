@@ -8,7 +8,7 @@ interface NotFoundPageProps {
 
 export const NotFoundPage: React.FC<NotFoundPageProps> = ({ onNavigate }) => {
   useEffect(() => {
-    document.title = 'Page Not Found (404) | Las Vegas Leak Detection Services';
+    document.title = 'Page Not Found (404) | Spring Valley Leak Detection Services';
 
     // Set noindex for 404 page to prevent soft-404 and indexing issues
     let metaRobots = document.querySelector('meta[name="robots"]');
@@ -33,15 +33,15 @@ export const NotFoundPage: React.FC<NotFoundPageProps> = ({ onNavigate }) => {
     { name: 'Concrete Slab Leak Detection', slug: 'slab-leak-detection', icon: Wrench, desc: 'Sub-slab acoustic sensor pinpointing' },
     { name: 'Swimming Pool Leak Detection', slug: 'pool-leak-detection', icon: Waves, desc: 'Hydrophone & dye testing for pool shells' },
     { name: 'Underground & Well Leaks', slug: 'underground-leak-detection', icon: ShieldCheck, desc: 'Main line & irrigation line diagnostics' },
-    { name: '24/7 Emergency Leak Diagnostics', slug: 'emergency-leak-repair', icon: AlertTriangle, desc: 'Rapid 24/7 dispatch in Las Vegas, NV' },
+    { name: '24/7 Emergency Leak Diagnostics', slug: 'emergency-leak-repair', icon: AlertTriangle, desc: 'Rapid 24/7 dispatch in Spring Valley, NV' },
   ];
 
   const locationLinks = [
-    { name: 'Northwest & Lone Mtn (89129)', slug: 'las-vegas' },
-    { name: 'Centennial Hills', slug: 'centennial-hills' },
+    { name: 'Spring Valley Core (89147)', slug: 'spring-valley-center' },
+    { name: 'The Lakes', slug: 'the-lakes' },
+    { name: 'Spanish Trail', slug: 'spanish-trail' },
     { name: 'Summerlin South', slug: 'summerlin-south' },
-    { name: 'Spring Valley', slug: 'spring-valley-center' },
-    { name: 'Downtown Las Vegas', slug: 'downtown-las-vegas' },
+    { name: 'Northwest & Lone Mtn (89129)', slug: 'las-vegas' },
   ];
 
   return (
@@ -59,7 +59,7 @@ export const NotFoundPage: React.FC<NotFoundPageProps> = ({ onNavigate }) => {
           </h1>
 
           <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed mb-8">
-            The URL you entered does not exist or has been updated. If you have an active water leak, natural gas odor, slab leak, or pool leak in Las Vegas, Nevada, contact our 24/7 emergency desk immediately.
+            The URL you entered does not exist or has been updated. If you have an active water leak, natural gas odor, slab leak, or pool leak in Spring Valley or Las Vegas, Nevada, contact our 24/7 emergency desk immediately.
           </p>
 
           {/* Emergency Call Box */}
@@ -67,12 +67,12 @@ export const NotFoundPage: React.FC<NotFoundPageProps> = ({ onNavigate }) => {
             <div className="flex items-center justify-center gap-2 mb-2">
               <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
               <span className="text-xs font-bold uppercase tracking-wider text-emerald-800">
-                24/7 Las Vegas, NV Dispatch Active
+                24/7 Spring Valley, NV Dispatch Active
               </span>
             </div>
 
             <p className="text-xs text-slate-500 mb-4">
-              Direct line to licensed leak detection diagnostic specialists serving Las Vegas:
+              Direct line to licensed leak detection diagnostic specialists serving Spring Valley &amp; Las Vegas:
             </p>
 
             <a
@@ -85,7 +85,7 @@ export const NotFoundPage: React.FC<NotFoundPageProps> = ({ onNavigate }) => {
 
             <div className="mt-4 text-xs text-slate-500 flex items-center justify-center gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-amber-600 shrink-0" />
-              <span>Dispatch Headquarters: {BUSINESS_ADDRESS.streetAddress}, {BUSINESS_ADDRESS.addressLocality}, NV {BUSINESS_ADDRESS.postalCode}</span>
+              <span>Main Office: {BUSINESS_ADDRESS.streetAddress}, {BUSINESS_ADDRESS.addressLocality}, NV {BUSINESS_ADDRESS.postalCode}</span>
             </div>
           </div>
         </div>
@@ -93,7 +93,7 @@ export const NotFoundPage: React.FC<NotFoundPageProps> = ({ onNavigate }) => {
         {/* Directory of Valid Target Pages */}
         <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-xs mb-8">
           <h2 className="text-lg font-bold text-slate-950 mb-2 font-display">
-            Looking for a Specific Leak Detection Service in Las Vegas?
+            Looking for a Specific Leak Detection Service in Spring Valley?
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 mb-6">
             Select one of our specialized non-invasive diagnostic capabilities below:
@@ -132,7 +132,7 @@ export const NotFoundPage: React.FC<NotFoundPageProps> = ({ onNavigate }) => {
         {/* Local Service Areas & Home Return */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-slate-200 text-sm">
           <div className="flex flex-wrap items-center gap-2 text-xs text-slate-600">
-            <span className="font-bold text-slate-900">Las Vegas Areas:</span>
+            <span className="font-bold text-slate-900">Service Areas:</span>
             {locationLinks.map((loc, idx) => (
               <React.Fragment key={loc.slug}>
                 <a
@@ -159,7 +159,7 @@ export const NotFoundPage: React.FC<NotFoundPageProps> = ({ onNavigate }) => {
             className="inline-flex items-center gap-2 text-sm font-bold text-[#1E70B8] hover:underline shrink-0"
           >
             <ArrowLeft className="w-4 h-4" />
-            <span>Return to Las Vegas Home</span>
+            <span>Return to Spring Valley Home</span>
           </a>
         </div>
       </div>

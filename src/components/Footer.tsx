@@ -18,14 +18,14 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           {/* Brand & Mission Column */}
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center gap-3">
-              <picture className="shrink-0">
-                <source srcSet="/images/las_vegas_leak_detection_badge.webp" type="image/webp" />
+              <picture className="bg-white rounded-lg px-2 py-1 inline-flex shrink-0">
+                <source srcSet="/images/spring_valley_leak_detection_logo.webp" type="image/webp" />
                 <img
-                  src="/assets/aistudio/Las_Vegas_Leak_Detection_Badge_eed65358.png"
-                  alt="Las Vegas Leak Detection Services Logo"
-                  width={44}
-                  height={44}
-                  className="w-11 h-11 rounded-full object-contain shrink-0"
+                  src="/assets/aistudio/Spring_Valley_Leak_Detection_Logo_2bb06c60.png"
+                  alt="Spring Valley Leak Detection Services Logo"
+                  width={420}
+                  height={263}
+                  className="h-10 w-auto object-contain shrink-0"
                 />
               </picture>
               <span className="text-lg font-bold text-white tracking-tight font-display">
@@ -34,14 +34,14 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             </div>
             
             <p className="text-sm text-slate-400 leading-relaxed max-w-sm">
-              24/7 non-invasive water, gas, slab, and swimming pool leak detection in Las Vegas, Nevada—serving Northwest Las Vegas &amp; Lone Mountain (89129), Centennial Hills, Summerlin, The Lakes, Spring Valley, Spanish Trail, Rhodes Ranch, Paradise, and Downtown Las Vegas.
+              24/7 non-invasive water, gas, slab, and swimming pool leak detection in Spring Valley, NV (89147 / 89103) and across the Las Vegas Valley—including The Lakes, Spanish Trail, Summerlin South, Rhodes Ranch, Northwest Las Vegas, Centennial Hills, Paradise, and Downtown.
             </p>
 
             <div className="pt-2 flex flex-col gap-2 text-xs text-slate-400">
               <div className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-amber-500 shrink-0 mt-0.5" />
                 <span>
-                  <strong>Dispatch HQ:</strong> {BUSINESS_ADDRESS.streetAddress}, {BUSINESS_ADDRESS.addressLocality}, {BUSINESS_ADDRESS.addressRegion} {BUSINESS_ADDRESS.postalCode}
+                  <strong>Main Office:</strong> {BUSINESS_ADDRESS.streetAddress}, {BUSINESS_ADDRESS.addressLocality}, {BUSINESS_ADDRESS.addressRegion} {BUSINESS_ADDRESS.postalCode}
                 </span>
               </div>
               <div className="flex items-center gap-2">
@@ -135,12 +135,57 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             </ul>
           </div>
 
-          {/* Column 3: Las Vegas Areas Served */}
+          {/* Column 3: Spring Valley & Las Vegas Areas Served */}
           <div>
             <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-100 mb-4 font-display">
-              Las Vegas Areas
+              Spring Valley &amp; Areas
             </h2>
             <ul className="space-y-2 text-sm">
+              <li>
+                <a
+                  href="/spring-valley-center/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('spring-valley-center'); }}
+                  className="hover:text-white transition-colors"
+                >
+                  Spring Valley Core (89147)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/the-lakes/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('the-lakes'); }}
+                  className="hover:text-white transition-colors"
+                >
+                  The Lakes &amp; Peccole (89117)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/spanish-trail/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('spanish-trail'); }}
+                  className="hover:text-white transition-colors"
+                >
+                  Spanish Trail (89113)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/summerlin-south/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('summerlin-south'); }}
+                  className="hover:text-white transition-colors"
+                >
+                  Summerlin South (89135)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/rhodes-ranch/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('rhodes-ranch'); }}
+                  className="hover:text-white transition-colors"
+                >
+                  Rhodes Ranch (89148)
+                </a>
+              </li>
               <li>
                 <a
                   href="/las-vegas/"
@@ -157,51 +202,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   className="hover:text-white transition-colors"
                 >
                   Centennial Hills (89131)
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/summerlin-south/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('summerlin-south'); }}
-                  className="hover:text-white transition-colors"
-                >
-                  Summerlin South (89135)
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/the-lakes/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('the-lakes'); }}
-                  className="hover:text-white transition-colors"
-                >
-                  The Lakes &amp; Peccole (89117)
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/spring-valley-center/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('spring-valley-center'); }}
-                  className="hover:text-white transition-colors"
-                >
-                  Spring Valley Core (89103)
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/spanish-trail/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('spanish-trail'); }}
-                  className="hover:text-white transition-colors"
-                >
-                  Spanish Trail (89113)
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/rhodes-ranch/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('rhodes-ranch'); }}
-                  className="hover:text-white transition-colors"
-                >
-                  Rhodes Ranch (89148)
                 </a>
               </li>
               <li>
@@ -365,11 +365,11 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           </div>
         </div>
 
-        {/* Quality Standards & Las Vegas Service Notice */}
+        {/* Quality Standards & Spring Valley Service Notice */}
         <div className="pt-8 space-y-4 text-xs text-slate-400 leading-relaxed">
           <div className="p-4 rounded-xl bg-slate-900/60 border border-slate-800 text-slate-400">
-            <span className="font-semibold text-slate-200">Las Vegas, Nevada Service Notice: </span>
-            {BRAND_NAME} coordinates 24/7 non-invasive leak detection and repair across Las Vegas, Nevada—including Northwest Las Vegas &amp; Lone Mountain (89129), Centennial Hills (89131 / 89149), Summerlin (89135 / 89144), The Lakes (89117), Spring Valley (89103 / 89147), Spanish Trail (89113), Rhodes Ranch (89148), Paradise, and Downtown Las Vegas (89101). Main office located at {BUSINESS_ADDRESS.streetAddress}, {BUSINESS_ADDRESS.addressLocality}, {BUSINESS_ADDRESS.addressRegion} {BUSINESS_ADDRESS.postalCode}, USA. Work is performed by independent licensed contractors adhering to Nevada State Contractors Board (NSCB) standards.
+            <span className="font-semibold text-slate-200">Spring Valley, Nevada Service Notice: </span>
+            {BRAND_NAME} coordinates 24/7 non-invasive leak detection and repair from Spring Valley (89147 / 89103) across West &amp; Metro Las Vegas—including The Lakes (89117), Spanish Trail (89113), Summerlin South (89135 / 89144), Rhodes Ranch (89148), Northwest Las Vegas &amp; Lone Mountain (89129), Centennial Hills (89131 / 89149), Paradise, and Downtown Las Vegas (89101). Main office located at {BUSINESS_ADDRESS.streetAddress}, {BUSINESS_ADDRESS.addressLocality}, {BUSINESS_ADDRESS.addressRegion} {BUSINESS_ADDRESS.postalCode}, USA. Work is performed by independent licensed contractors adhering to Nevada State Contractors Board (NSCB) standards.
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-slate-500 pt-2">
@@ -377,7 +377,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               © 2026 {BRAND_NAME}. All rights reserved.
             </div>
             <div className="flex items-center gap-4">
-              <span>Las Vegas, Nevada (Metro ZIPs 89101–89149)</span>
+              <span>Spring Valley &amp; Las Vegas, NV (ZIPs 89147 &amp; Valley-Wide)</span>
               <span>•</span>
               <span>24/7 Emergency Line: {PHONE_NUMBER}</span>
             </div>
