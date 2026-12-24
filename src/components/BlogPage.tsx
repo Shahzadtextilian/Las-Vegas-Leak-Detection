@@ -152,7 +152,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             {/* Main Article Content */}
-            <div className="lg:col-span-8 space-y-8">
+            <main className="lg:col-span-8 space-y-8">
               {/* Featured Image */}
               {selectedPost.featuredImage && (
                 <div className="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-slate-100">
@@ -348,7 +348,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
                   ))}
                 </div>
               </div>
-            </div>
+            </main>
 
             {/* Sidebar */}
             <aside className="lg:col-span-4 space-y-6">
@@ -513,7 +513,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
       </header>
 
       {/* Blog Cards Grid */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 space-y-12">
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 space-y-12">
         {/* Core Topic Cluster Service Pillars Strip */}
         <section className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-xs">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
@@ -680,7 +680,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
             </button>
           </div>
         </section>
-      </div>
+      </main>
     </article>
   );
 };

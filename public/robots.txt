@@ -4,6 +4,7 @@
 
 User-agent: *
 Allow: /
+Disallow: /assets/aistudio/*.csv
 
 # XML Sitemap Location
 Sitemap: https://www.leakdetectionnv.com/sitemap.xml

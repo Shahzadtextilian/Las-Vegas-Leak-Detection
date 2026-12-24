@@ -99,19 +99,31 @@ for (const post of BLOG_POSTS) {
 
 console.log(`Prerendering ${routesToPrerender.length} static routes for GitHub Pages...`);
 
+function escapeHtml(str: string): string {
+  return str
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
 for (const route of routesToPrerender) {
   let html = templateHtml;
+  const escapedTitle = escapeHtml(route.metaTitle);
+  const escapedDesc = escapeHtml(route.metaDescription);
+  const rawImage = route.blogPost?.featuredImage || route.pageData.featuredImage || '/images/hero_emergency_plumbing_1791566119640.webp';
+  const absoluteImageUrl = rawImage.startsWith('http') ? rawImage : `${DOMAIN_URL}${rawImage}`;
 
   // Replace Title
   html = html.replace(
     /<title>.*?<\/title>/i,
-    `<title>${route.metaTitle}</title>`
+    `<title>${escapedTitle}</title>`
   );
 
   // Replace Meta Description
   html = html.replace(
     /<meta name="description" content=".*?" \/>/i,
-    `<meta name="description" content="${route.metaDescription.replace(/"/g, '&quot;')}" />`
+    `<meta name="description" content="${escapedDesc}" />`
   );
 
   // Replace Canonical Link
@@ -123,25 +135,33 @@ for (const route of routesToPrerender) {
   // Replace Open Graph Tags
   html = html.replace(
     /<meta property="og:title" content=".*?" \/>/i,
-    `<meta property="og:title" content="${route.metaTitle.replace(/"/g, '&quot;')}" />`
+    `<meta property="og:title" content="${escapedTitle}" />`
   );
   html = html.replace(
     /<meta property="og:description" content=".*?" \/>/i,
-    `<meta property="og:description" content="${route.metaDescription.replace(/"/g, '&quot;')}" />`
+    `<meta property="og:description" content="${escapedDesc}" />`
   );
   html = html.replace(
     /<meta property="og:url" content=".*?" \/>/i,
     `<meta property="og:url" content="${route.canonicalUrl}" />`
   );
+  html = html.replace(
+    /<meta property="og:image" content=".*?" \/>/i,
+    `<meta property="og:image" content="${absoluteImageUrl}" />`
+  );
 
   // Replace Twitter Tags
   html = html.replace(
     /<meta name="twitter:title" content=".*?" \/>/i,
-    `<meta name="twitter:title" content="${route.metaTitle.replace(/"/g, '&quot;')}" />`
+    `<meta name="twitter:title" content="${escapedTitle}" />`
   );
   html = html.replace(
     /<meta name="twitter:description" content=".*?" \/>/i,
-    `<meta name="twitter:description" content="${route.metaDescription.replace(/"/g, '&quot;')}" />`
+    `<meta name="twitter:description" content="${escapedDesc}" />`
+  );
+  html = html.replace(
+    /<meta name="twitter:image" content=".*?" \/>/i,
+    `<meta name="twitter:image" content="${absoluteImageUrl}" />`
   );
 
   // Inject or Replace Structured Data Schema Script
@@ -243,12 +263,22 @@ for (const alias of redirectAliases) {
 let notFoundHtml = templateHtml;
 notFoundHtml = notFoundHtml.replace(
   /<title>.*?<\/title>/i,
-  `<title>Page Not Found (404) | ${BRAND_NAME}</title>`
+  `<title>${escapeHtml(`Page Not Found (404) | ${BRAND_NAME}`)}</title>`
 );
+// Replace existing robots meta with noindex, follow and remove homepage canonical & site schema
 notFoundHtml = notFoundHtml.replace(
-  /<\/head>/i,
-  `\n    <meta name="robots" content="noindex, follow" />\n  </head>`
+  /<meta name="robots" content=".*?" \/>/i,
+  `<meta name="robots" content="noindex, follow" />`
 );
+notFoundHtml = notFoundHtml.replace(/\s*<link rel="canonical" href=".*?" \/>\s*/i, '\n    ');
+notFoundHtml = notFoundHtml.replace(/\s*<meta property="og:url" content=".*?" \/>\s*/i, '\n    ');
+notFoundHtml = notFoundHtml.replace(/<script type="application\/ld\+json" id="site-schema">[\s\S]*?<\/script>/i, '');
+if (!/meta name="robots"/i.test(notFoundHtml)) {
+  notFoundHtml = notFoundHtml.replace(
+    /<\/head>/i,
+    `\n    <meta name="robots" content="noindex, follow" />\n  </head>`
+  );
+}
 const notFoundBody = `
   <div style="min-height: 80vh; background: #0F2942; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2rem; text-align: center; font-family: system-ui, sans-serif;">
     <div style="max-width: 520px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 1.25rem; padding: 2.5rem;">
@@ -278,5 +308,18 @@ const notFoundDir = path.join(distDir, '404');
 fs.mkdirSync(notFoundDir, { recursive: true });
 fs.writeFileSync(path.join(notFoundDir, 'index.html'), notFoundHtml, 'utf8');
 console.log('✓ Generated dist/404.html and dist/404/index.html');
+
+// 5. Remove private CSV exports and obsolete unused badge from dist/assets/aistudio/
+const distAssetsDir = path.join(distDir, 'assets', 'aistudio');
+if (fs.existsSync(distAssetsDir)) {
+  let removedCount = 0;
+  for (const file of fs.readdirSync(distAssetsDir)) {
+    if (file.endsWith('.csv') || file === 'Las_Vegas_Leak_Detection_Badge_eed65358.png') {
+      fs.unlinkSync(path.join(distAssetsDir, file));
+      removedCount++;
+    }
+  }
+  console.log(`✓ Cleaned ${removedCount} internal CSV/unused files from dist/assets/aistudio/`);
+}
 
 console.log('All static routes, pre-rendered semantic bodies, and alias redirects generated successfully!');
