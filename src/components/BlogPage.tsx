@@ -17,7 +17,8 @@ import {
   Droplets,
   AlertTriangle,
   Flame,
-  Waves
+  Waves,
+  ExternalLink
 } from 'lucide-react';
 
 interface BlogPageProps {
@@ -201,6 +202,33 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
                     </ul>
                   )}
 
+                  {section.subsections && section.subsections.length > 0 && (
+                    <div className="space-y-5 pt-2">
+                      {section.subsections.map((sub, subIdx) => (
+                        <div key={subIdx} className="space-y-2.5 border-l-2 border-[#1E70B8]/25 pl-4">
+                          <h3 className="text-base sm:text-lg font-bold text-slate-900 font-display">
+                            {sub.heading}
+                          </h3>
+                          <div className="space-y-2.5 text-slate-700 leading-relaxed text-sm sm:text-base">
+                            {sub.body.map((sb, sbIdx) => (
+                              <p key={sbIdx}>{linkifyText(sb, getBlogPostNavSlug(selectedPost), onNavigate, 2)}</p>
+                            ))}
+                          </div>
+                          {sub.bulletPoints && (
+                            <ul className="space-y-2 my-2 text-sm sm:text-base text-slate-700">
+                              {sub.bulletPoints.map((sbp, sbpIdx) => (
+                                <li key={sbpIdx} className="flex items-start gap-2.5">
+                                  <CheckCircle className="w-4 h-4 text-[#1E70B8] shrink-0 mt-1" />
+                                  <span>{linkifyText(sbp, getBlogPostNavSlug(selectedPost), onNavigate, 2)}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+
                   {section.image && (
                     <figure className="my-5 rounded-xl overflow-hidden border border-slate-200 bg-slate-50">
                       <img
@@ -262,17 +290,49 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
                 </div>
               )}
 
+              {/* Verified External References if present */}
+              {selectedPost.content.references && selectedPost.content.references.length > 0 && (
+                <div className="bg-slate-50 rounded-2xl p-6 sm:p-7 border border-slate-200 space-y-3">
+                  <h2 className="text-lg font-bold text-slate-900 font-display">
+                    Verified Technical &amp; Local References
+                  </h2>
+                  <ul className="space-y-2.5 text-sm text-slate-700">
+                    {selectedPost.content.references.map((ref, rIdx) => (
+                      <li key={rIdx} className="flex items-start gap-2">
+                        <ExternalLink className="w-4 h-4 text-[#1E70B8] shrink-0 mt-0.5" />
+                        <span>
+                          <a
+                            href={ref.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="font-semibold text-[#1E70B8] hover:text-[#0F2942] underline underline-offset-2"
+                          >
+                            {ref.source}: {ref.title}
+                          </a>
+                          {ref.note ? <span className="text-slate-600"> — {ref.note}</span> : null}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
               {/* Conclusion and Urgent Call to Action */}
               <div className="p-6 sm:p-8 rounded-2xl bg-[#0F2942] text-white space-y-4 shadow-lg">
                 <div className="flex items-center gap-2 text-amber-400 text-xs font-bold uppercase tracking-wider">
                   <ShieldCheck className="w-4 h-4 text-amber-400" />
-                  <span>Spring Valley Diagnostic Team Conclusion</span>
+                  <span>{selectedPost.content.cta?.heading || 'Spring Valley Diagnostic Team Conclusion'}</span>
                 </div>
                 <p className="text-sm sm:text-base text-slate-200 leading-relaxed">
                   {linkifyText(selectedPost.content.conclusion, getBlogPostNavSlug(selectedPost), onNavigate, 2)}
                 </p>
+                {selectedPost.content.cta?.body && (
+                  <p className="text-sm text-slate-300 leading-relaxed">
+                    {selectedPost.content.cta.body}
+                  </p>
+                )}
 
-                <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                <div className="pt-2 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3">
                   <a
                     href={PHONE_HREF}
                     className="px-6 py-3.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm rounded-xl flex items-center justify-center gap-2 transition-colors shadow-sm"
@@ -280,15 +340,30 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate, activePostSlug }
                     <Phone className="w-4 h-4" />
                     <span>Call 24/7: {PHONE_NUMBER}</span>
                   </a>
-                  <button
-                    onClick={() => {
-                      setSelectedPost(null);
-                      onNavigate('contact');
-                    }}
-                    className="px-6 py-3.5 bg-white/10 hover:bg-white/20 text-white font-semibold text-sm rounded-xl border border-white/20 transition-colors"
-                  >
-                    Contact & Location Details
-                  </button>
+                  {selectedPost.content.cta ? (
+                    <a
+                      href={`/${selectedPost.content.cta.targetSlug}/`}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        setSelectedPost(null);
+                        onNavigate(selectedPost.content.cta!.targetSlug);
+                      }}
+                      className="px-6 py-3.5 bg-[#1E70B8] hover:bg-[#195e9c] text-white font-semibold text-sm rounded-xl flex items-center justify-center gap-2 transition-colors no-underline"
+                    >
+                      <span>{selectedPost.content.cta.buttonLabel}</span>
+                      <ArrowRight className="w-4 h-4" />
+                    </a>
+                  ) : (
+                    <button
+                      onClick={() => {
+                        setSelectedPost(null);
+                        onNavigate('contact');
+                      }}
+                      className="px-6 py-3.5 bg-white/10 hover:bg-white/20 text-white font-semibold text-sm rounded-xl border border-white/20 transition-colors"
+                    >
+                      Contact & Location Details
+                    </button>
+                  )}
                 </div>
               </div>
 

@@ -237,7 +237,9 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
       "name": blogPost.metaTitle || blogPost.title,
       "description": blogPost.metaDescription || blogPost.excerpt,
       "image": blogPost.featuredImage ? `${DOMAIN_URL}${blogPost.featuredImage}` : `${DOMAIN_URL}/images/hero_emergency_plumbing_1791566119640.webp`,
-      "datePublished": blogPost.slug === 'southwest-gas-meter-red-tag-pressure-test-las-vegas'
+      "datePublished": blogPost.slug === 'hidden-wall-ceiling-water-heater-leaks-spring-valley'
+        ? "2026-12-27T08:00:00-08:00"
+        : blogPost.slug === 'southwest-gas-meter-red-tag-pressure-test-las-vegas'
         ? "2026-11-25T08:00:00-08:00"
         : blogPost.slug === 'post-tension-slab-leak-repair-las-vegas-pex-reroute'
         ? "2026-11-24T08:00:00-08:00"
@@ -256,7 +258,9 @@ export function generateSchemaForPage(page: PageContent, blogPost?: BlogPost | n
         : blogPost.slug === 'desert-caliche-soil-pipe-damage'
         ? "2026-09-26T08:00:00-07:00"
         : "2026-09-20T08:00:00-07:00",
-      "dateModified": "2026-12-10T08:00:00-08:00",
+      "dateModified": blogPost.slug === 'hidden-wall-ceiling-water-heater-leaks-spring-valley'
+        ? "2026-12-27T08:00:00-08:00"
+        : "2026-12-10T08:00:00-08:00",
       "author": {
         "@type": "Organization",
         "name": blogPost.author,

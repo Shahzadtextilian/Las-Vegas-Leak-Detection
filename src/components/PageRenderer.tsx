@@ -1349,6 +1349,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                 {(() => {
                   const clusterSlugsMap: Record<string, string[]> = {
                     'water-leak-detection': [
+                      'hidden-wall-ceiling-water-heater-leaks-spring-valley',
                       'how-to-read-water-meter-for-hidden-leaks',
                       'how-to-get-lvvwd-leak-credit-water-bill',
                       'desert-caliche-soil-pipe-damage',
@@ -1391,7 +1392,7 @@ export const PageRenderer: React.FC<PageRendererProps> = ({
                   if (matchedPosts.length === 0) return null;
 
                   return (
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div className={`grid grid-cols-1 ${matchedPosts.length === 4 ? 'md:grid-cols-2' : 'md:grid-cols-3'} gap-4`}>
                       {matchedPosts.map((matchedPost) => (
                         <a
                           key={matchedPost.id}

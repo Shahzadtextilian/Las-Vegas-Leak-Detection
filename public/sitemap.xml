@@ -125,12 +125,18 @@
   </url>
   <url>
     <loc>https://www.leakdetectionnv.com/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Knowledge Base & Leak Diagnostic Guides -->
+  <url>
+    <loc>https://www.leakdetectionnv.com/blog/hidden-wall-ceiling-water-heater-leaks-spring-valley/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url>
     <loc>https://www.leakdetectionnv.com/blog/post-tension-slab-leak-repair-las-vegas-pex-reroute/</loc>
     <lastmod>2026-12-24</lastmod>
